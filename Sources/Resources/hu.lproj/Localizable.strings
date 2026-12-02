@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Hálózat";
 "cloud_setting_network_status_success_value" = "Internetkapcsolat elérhető";
 "cloud_setting_network_status_error_value" = "Nincs internetkapcsolat";
+
 "cloud_setting_account_status_title" = "iCloud-fiók";
 "cloud_setting_account_status_success_value" = "Bejelentkezve az iCloudba";
 "cloud_setting_account_status_error_value" = "Nincs bejelentkezve az iCloudba";
+
 "cloud_setting_low_power_mode_status_title" = "Energiatakarékos mód";
 "cloud_setting_low_power_mode_status_enabled_value" = "Bekapcsolva (Szinkronizálás szünetelhet)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Kikapcsolva";
+
 "cloud_setting_upload_status_title" = "Utoljára feltöltve";
 "cloud_setting_download_status_title" = "Utolsó letöltés";
+
 "cloud_setting_number_of_transactions_title" = "Tranzakciók";
-"cloud_setting_number_of_transactions_value" = "Eszközön: %d\nAz iCloudban: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Kérjük, várjon...";
+"cloud_setting_number_of_transactions_on_device_value" = "Eszközön: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "Az iCloudban: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Frissítve: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Hiba";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Tranzakciók újraszámlálása";
 "import_from_cloud_button" = "Letöltés iCloudból";
 
 /* Footer */

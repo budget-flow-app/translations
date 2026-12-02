@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Netwerk";
 "cloud_setting_network_status_success_value" = "Internetverbinding beschikbaar";
 "cloud_setting_network_status_error_value" = "Geen internetverbinding";
+
 "cloud_setting_account_status_title" = "iCloud-account";
 "cloud_setting_account_status_success_value" = "Ingelogd op iCloud";
 "cloud_setting_account_status_error_value" = "Niet ingelogd op iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Energiezuinige modus";
 "cloud_setting_low_power_mode_status_enabled_value" = "Ingeschakeld (Synchronisatie kan gepauzeerd zijn)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Uitgeschakeld";
+
 "cloud_setting_upload_status_title" = "Laatst geüpload";
 "cloud_setting_download_status_title" = "Laatst gedownload";
+
 "cloud_setting_number_of_transactions_title" = "Transacties";
-"cloud_setting_number_of_transactions_value" = "Op apparaat: %d\nIn iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Even geduld...";
+"cloud_setting_number_of_transactions_on_device_value" = "Op apparaat: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "In iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Bijgewerkt: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Fout";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Transacties opnieuw tellen";
 "import_from_cloud_button" = "Download van iCloud";
 
 /* Footer */

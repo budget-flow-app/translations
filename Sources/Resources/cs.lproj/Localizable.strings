@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Síť";
 "cloud_setting_network_status_success_value" = "Připojení k internetu dostupné";
 "cloud_setting_network_status_error_value" = "Žádné připojení k internetu";
+
 "cloud_setting_account_status_title" = "Účet iCloud";
 "cloud_setting_account_status_success_value" = "Přihlášeno do iCloudu";
 "cloud_setting_account_status_error_value" = "Nepřihlášeno do iCloudu";
+
 "cloud_setting_low_power_mode_status_title" = "Režim nízké spotřeby";
 "cloud_setting_low_power_mode_status_enabled_value" = "Zapnuto (synchronizace může být pozastavena)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Vypnuto";
+
 "cloud_setting_upload_status_title" = "Naposledy nahráno";
 "cloud_setting_download_status_title" = "Naposledy staženo";
+
 "cloud_setting_number_of_transactions_title" = "Transakce";
-"cloud_setting_number_of_transactions_value" = "Na zařízení: %d\nV iCloudu: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Čekejte prosím...";
+"cloud_setting_number_of_transactions_on_device_value" = "Na zařízení: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "V iCloudu: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Stav k: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Chyba";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Přepočítat transakce";
 "import_from_cloud_button" = "Stáhnout z iCloudu";
 
 /* Footer */

@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Netværk";
 "cloud_setting_network_status_success_value" = "Internetforbindelse tilgængelig";
 "cloud_setting_network_status_error_value" = "Ingen internetforbindelse";
+
 "cloud_setting_account_status_title" = "iCloud-konto";
 "cloud_setting_account_status_success_value" = "Logget ind på iCloud";
 "cloud_setting_account_status_error_value" = "Ikke logget ind på iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Strømbesparende tilstand";
 "cloud_setting_low_power_mode_status_enabled_value" = "Aktiveret (Synkronisering kan være sat på pause)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Deaktiveret";
+
 "cloud_setting_upload_status_title" = "Sidst uploadet";
 "cloud_setting_download_status_title" = "Sidst downloadet";
+
 "cloud_setting_number_of_transactions_title" = "Transaktioner";
-"cloud_setting_number_of_transactions_value" = "På enhed: %d\nI iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Vent venligst...";
+"cloud_setting_number_of_transactions_on_device_value" = "På enhed: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "I iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Opdateret: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Fejl";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Tæl transaktioner igen";
 "import_from_cloud_button" = "Hent fra iCloud";
 
 /* Footer */

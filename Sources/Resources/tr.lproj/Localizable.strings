@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Ağ";
 "cloud_setting_network_status_success_value" = "İnternet bağlantısı mevcut";
 "cloud_setting_network_status_error_value" = "İnternet bağlantısı yok";
+
 "cloud_setting_account_status_title" = "iCloud Hesabı";
 "cloud_setting_account_status_success_value" = "iCloud'a giriş yapıldı";
 "cloud_setting_account_status_error_value" = "iCloud'a giriş yapılmadı";
+
 "cloud_setting_low_power_mode_status_title" = "Düşük Güç Modu";
 "cloud_setting_low_power_mode_status_enabled_value" = "Etkin (Senkronizasyon duraklatılabilir)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Devre Dışı";
+
 "cloud_setting_upload_status_title" = "Son yüklenen";
 "cloud_setting_download_status_title" = "Son indirilen";
+
 "cloud_setting_number_of_transactions_title" = "İşlemler";
-"cloud_setting_number_of_transactions_value" = "Cihazda: %d\niCloud'da: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Lütfen bekleyin...";
+"cloud_setting_number_of_transactions_on_device_value" = "Cihazda: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "iCloud'da: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Güncellendi: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Hata";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "İşlemleri yeniden say";
 "import_from_cloud_button" = "iCloud'dan indir";
 
 /* Footer */

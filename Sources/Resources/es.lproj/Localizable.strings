@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Red";
 "cloud_setting_network_status_success_value" = "Conexión a Internet disponible";
 "cloud_setting_network_status_error_value" = "Sin conexión a Internet";
+
 "cloud_setting_account_status_title" = "Cuenta de iCloud";
 "cloud_setting_account_status_success_value" = "Conectado a iCloud";
 "cloud_setting_account_status_error_value" = "No conectado a iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Modo de bajo consumo";
 "cloud_setting_low_power_mode_status_enabled_value" = "Activado (la sincronización puede estar en pausa)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Desactivado";
+
 "cloud_setting_upload_status_title" = "Última carga";
 "cloud_setting_download_status_title" = "Última descarga";
+
 "cloud_setting_number_of_transactions_title" = "Transacciones";
-"cloud_setting_number_of_transactions_value" = "En el dispositivo: %d\nEn iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Por favor, espere...";
+"cloud_setting_number_of_transactions_on_device_value" = "En el dispositivo: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "En iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Actualizado: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Error";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Volver a contar las transacciones";
 "import_from_cloud_button" = "Descargar desde iCloud";
 
 /* Footer */

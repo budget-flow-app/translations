@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Sieć";
 "cloud_setting_network_status_success_value" = "Dostępne połączenie z Internetem";
 "cloud_setting_network_status_error_value" = "Brak połączenia z Internetem";
+
 "cloud_setting_account_status_title" = "Konto iCloud";
 "cloud_setting_account_status_success_value" = "Zalogowano do iCloud";
 "cloud_setting_account_status_error_value" = "Nie zalogowano do iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Tryb oszczędzania energii";
 "cloud_setting_low_power_mode_status_enabled_value" = "Włączony (synchronizacja może być wstrzymana)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Wyłączony";
+
 "cloud_setting_upload_status_title" = "Ostatnio przesłane";
 "cloud_setting_download_status_title" = "Ostatnio pobrane";
+
 "cloud_setting_number_of_transactions_title" = "Transakcje";
-"cloud_setting_number_of_transactions_value" = "Na urządzeniu: %d\nW iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Proszę czekać...";
+"cloud_setting_number_of_transactions_on_device_value" = "Na urządzeniu: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "W iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Stan na: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Błąd";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Przelicz transakcje";
 "import_from_cloud_button" = "Pobierz z iCloud";
 
 /* Footer */

@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "ネットワーク";
 "cloud_setting_network_status_success_value" = "インターネット接続が利用可能";
 "cloud_setting_network_status_error_value" = "インターネット接続がありません";
+
 "cloud_setting_account_status_title" = "iCloud アカウント";
 "cloud_setting_account_status_success_value" = "iCloud にサインイン済み";
 "cloud_setting_account_status_error_value" = "iCloud にサインインしていません";
+
 "cloud_setting_low_power_mode_status_title" = "低電力モード";
 "cloud_setting_low_power_mode_status_enabled_value" = "有効（同期が一時停止する場合があります）";
 "cloud_setting_low_power_mode_status_disabled_value" = "無効";
+
 "cloud_setting_upload_status_title" = "最終アップロード";
 "cloud_setting_download_status_title" = "最終ダウンロード";
+
 "cloud_setting_number_of_transactions_title" = "トランザクション";
-"cloud_setting_number_of_transactions_value" = "デバイス上: %d\niCloud 内: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "お待ちください...";
+"cloud_setting_number_of_transactions_on_device_value" = "デバイス上: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "iCloud 内: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "更新日時：%1$@ %2$@";
 "cloud_setting_number_of_transactions_error_title" = "エラー";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "取引を再集計";
 "import_from_cloud_button" = "iCloudからダウンロード";
 
 /* Footer */

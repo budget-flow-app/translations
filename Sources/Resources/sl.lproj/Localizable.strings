@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Omrežje";
 "cloud_setting_network_status_success_value" = "Internetna povezava je na voljo";
 "cloud_setting_network_status_error_value" = "Ni internetne povezave";
+
 "cloud_setting_account_status_title" = "iCloud Račun";
 "cloud_setting_account_status_success_value" = "Prijavljen v iCloud";
 "cloud_setting_account_status_error_value" = "Ni prijavljen v iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Način varčevanja z energijo";
 "cloud_setting_low_power_mode_status_enabled_value" = "Omogočeno (sinhronizacija je morda začasno ustavljena)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Onemogočeno";
+
 "cloud_setting_upload_status_title" = "Zadnjič naloženo";
 "cloud_setting_download_status_title" = "Zadnjič preneseno";
+
 "cloud_setting_number_of_transactions_title" = "Transakcije";
-"cloud_setting_number_of_transactions_value" = "Na napravi: %d\nV iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Prosimo, počakajte...";
+"cloud_setting_number_of_transactions_on_device_value" = "Na napravi: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "V iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Posodobljeno: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Napaka";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Ponovno preštej transakcije";
 "import_from_cloud_button" = "Prenesi iz iClouda";
 
 /* Footer */

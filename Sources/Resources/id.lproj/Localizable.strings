@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Jaringan";
 "cloud_setting_network_status_success_value" = "Koneksi internet tersedia";
 "cloud_setting_network_status_error_value" = "Tidak ada koneksi internet";
+
 "cloud_setting_account_status_title" = "Akun iCloud";
 "cloud_setting_account_status_success_value" = "Masuk ke iCloud";
 "cloud_setting_account_status_error_value" = "Belum masuk ke iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Mode Hemat Daya";
 "cloud_setting_low_power_mode_status_enabled_value" = "Aktif (Sinkronisasi mungkin dijeda)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Nonaktif";
+
 "cloud_setting_upload_status_title" = "Terakhir diunggah";
 "cloud_setting_download_status_title" = "Terakhir diunduh";
+
 "cloud_setting_number_of_transactions_title" = "Transaksi";
-"cloud_setting_number_of_transactions_value" = "Di perangkat: %d\nDi iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Mohon tunggu...";
+"cloud_setting_number_of_transactions_on_device_value" = "Di perangkat: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "Di iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Diperbarui: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Kesalahan";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Hitung ulang transaksi";
 "import_from_cloud_button" = "Unduh dari iCloud";
 
 /* Footer */

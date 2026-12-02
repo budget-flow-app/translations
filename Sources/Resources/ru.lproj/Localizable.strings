@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Сеть";
 "cloud_setting_network_status_success_value" = "Доступно подключение к интернету";
 "cloud_setting_network_status_error_value" = "Нет подключения к интернету";
+
 "cloud_setting_account_status_title" = "Аккаунт iCloud";
 "cloud_setting_account_status_success_value" = "Вошли в iCloud";
 "cloud_setting_account_status_error_value" = "Не вошли в iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Режим энергосбережения";
 "cloud_setting_low_power_mode_status_enabled_value" = "Включено (синхронизация может быть приостановлена)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Отключено";
+
 "cloud_setting_upload_status_title" = "Последняя выгрузка";
 "cloud_setting_download_status_title" = "Последняя загрузка";
+
 "cloud_setting_number_of_transactions_title" = "Транзакции";
-"cloud_setting_number_of_transactions_value" = "На устройстве: %d\nВ iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Пожалуйста, подождите...";
+"cloud_setting_number_of_transactions_on_device_value" = "На устройстве: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "В iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Обновлено: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Ошибка";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Пересчитать транзакции";
 "import_from_cloud_button" = "Загрузить из iCloud";
 
 /* Footer */

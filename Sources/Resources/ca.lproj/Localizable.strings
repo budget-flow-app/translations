@@ -775,20 +775,26 @@
 "cloud_setting_network_status_title" = "Xarxa";
 "cloud_setting_network_status_success_value" = "Connexió a Internet disponible";
 "cloud_setting_network_status_error_value" = "Sense connexió a Internet";
+
 "cloud_setting_account_status_title" = "Compte d'iCloud";
 "cloud_setting_account_status_success_value" = "Connectat a iCloud";
 "cloud_setting_account_status_error_value" = "No connectat a iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Mode de baix consum";
 "cloud_setting_low_power_mode_status_enabled_value" = "Activat (la sincronització pot estar en pausa)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Desactivat";
+
 "cloud_setting_upload_status_title" = "Última càrrega";
 "cloud_setting_download_status_title" = "Última descàrrega";
+
 "cloud_setting_number_of_transactions_title" = "Transaccions";
-"cloud_setting_number_of_transactions_value" = "Al dispositiu: %d\nA iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Si us plau, espereu...";
+"cloud_setting_number_of_transactions_on_device_value" = "Al dispositiu: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "A iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Actualitzat: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Error";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Torna a comptar les transaccions";
 "import_from_cloud_button" = "Descarregar des d'iCloud";
 
 /* Footer */
