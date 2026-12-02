@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Es gibt ${count} Optionen, die zu 'Aktuelles Jahr' passen.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Öffne Budget Flow einmal, um das Update abzuschließen, und führe diesen Kurzbefehl dann erneut aus.";
+
 /* Types */
 "PrcHew" = "Haushaltsbuch";
 "RfTeQa" = "Konto";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Soll die Transaktion in die Statistik aufgenommen werden?";
 "zZSQvt" = "Welches Haushaltsbuch soll verwendet werden?";
 "Y5Nex5" = "Welches Konto soll verwendet werden?";
+"tFc3Pa" = "Von welchem Konto möchtest du umbuchen?";
+"tTc3Pa" = "Auf welches Konto möchtest du umbuchen?";
 "0HLNLH" = "Welche Kategorie soll verwendet werden?";
 "wqsAJE" = "Welcher Empfänger soll verwendet werden?";
 "X8ocGF" = "Welche Tags sollen verwendet werden?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Wiederholen";
 "aXdf7M" = "Haushaltsbuch";
 "ozYI0G" = "Konto";
+"bF7F2a" = "Von";
+"bF7T2a" = "Nach";
 "tBBc2U" = "Kategorie";
 "8zofwJ" = "Empfänger";
 "QLnzaL" = "Tags";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Einnahme";
 "KDwsQL" = "Ausgabe";
+"bF7T3r" = "Umbuchung";
 
 "EmPlTq" = "Nie";
 "yNgckQ" = "Täglich";

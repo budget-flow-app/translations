@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Suma";
 "total_sum_title" = "Suma całkowita";
+
 "recurring_transactions_title" = "Powtarzające się";
 "upcoming_transactions_title" = "Planowane";
 "reminded_transactions_title" = "Z przypomnieniem";
+
+"budget_transactions_available_subtitle" = "Dostępne: %@ z %@";
+"budget_transactions_exceeded_subtitle" = "Budżet przekroczony o %@ (limit: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Opis";

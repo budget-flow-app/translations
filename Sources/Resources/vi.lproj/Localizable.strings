@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Tổng";
 "total_sum_title" = "Tổng số tiền";
+
 "recurring_transactions_title" = "Định kỳ";
 "upcoming_transactions_title" = "Đã lên kế hoạch";
 "reminded_transactions_title" = "Kèm nhắc nhở";
+
+"budget_transactions_available_subtitle" = "Còn %@ trên tổng số %@";
+"budget_transactions_exceeded_subtitle" = "Vượt ngân sách %@ (giới hạn: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Mô tả";

@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Ci sono ${count} opzioni corrispondenti ad 'anno corrente'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Apri Budget Flow una volta per completare l’aggiornamento, poi esegui di nuovo questo comando rapido.";
+
 /* Types */
 "PrcHew" = "Registro contabile";
 "RfTeQa" = "Conto";
@@ -159,6 +162,8 @@
 "lTy5qN" = "La transazione deve essere inclusa nelle statistiche?";
 "zZSQvt" = "Quale registro contabile deve essere utilizzato?";
 "Y5Nex5" = "Quale conto deve essere utilizzato?";
+"tFc3Pa" = "Da quale conto vuoi trasferire il denaro?";
+"tTc3Pa" = "Su quale conto vuoi trasferire il denaro?";
 "0HLNLH" = "Quale categoria deve essere utilizzata?";
 "wqsAJE" = "Quale beneficiario deve essere assegnato?";
 "X8ocGF" = "Quali tag devono essere utilizzati?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Ripeti";
 "aXdf7M" = "Registro contabile";
 "ozYI0G" = "Conto";
+"bF7F2a" = "Da";
+"bF7T2a" = "A";
 "tBBc2U" = "Categoria";
 "8zofwJ" = "Beneficiario";
 "QLnzaL" = "Tag";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Ingresso";
 "KDwsQL" = "Uscita";
+"bF7T3r" = "Trasferimento";
 
 "EmPlTq" = "Mai";
 "yNgckQ" = "Ogni giorno";

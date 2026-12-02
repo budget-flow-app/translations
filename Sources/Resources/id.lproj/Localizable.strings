@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Jumlah";
 "total_sum_title" = "Total Jumlah";
+
 "recurring_transactions_title" = "Berulang";
 "upcoming_transactions_title" = "Terencana";
 "reminded_transactions_title" = "Dengan Pengingat";
+
+"budget_transactions_available_subtitle" = "%@ dari %@ tersedia";
+"budget_transactions_exceeded_subtitle" = "Anggaran terlampaui sebesar %@ (batas %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Deskripsi";

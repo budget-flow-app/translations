@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Er zijn ${count} opties die overeenkomen met 'huidig ​​jaar'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Open Budget Flow één keer om de update te voltooien en voer deze opdracht daarna opnieuw uit.";
+
 /* Types */
 "PrcHew" = "Budgetboek";
 "RfTeQa" = "Rekening";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Moet de transactie worden opgenomen in de statistieken?";
 "zZSQvt" = "Welk budgetboek moet worden gebruikt?";
 "Y5Nex5" = "Welk account moet worden gebruikt?";
+"tFc3Pa" = "Van welke rekening wil je geld overboeken?";
+"tTc3Pa" = "Naar welke rekening wil je geld overboeken?";
 "0HLNLH" = "Welke categorie moet worden gebruikt?";
 "wqsAJE" = "Welke begunstigde moet worden toegewezen?";
 "X8ocGF" = "Welke tags moeten worden gebruikt?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Herhalen";
 "aXdf7M" = "Budgetboek";
 "ozYI0G" = "Rekening";
+"bF7F2a" = "Van";
+"bF7T2a" = "Aan";
 "tBBc2U" = "Categorie";
 "8zofwJ" = "Begunstigde";
 "QLnzaL" = "Tags";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Inkomen";
 "KDwsQL" = "Onkosten";
+"bF7T3r" = "Overboeking";
 
 "EmPlTq" = "Nooit";
 "yNgckQ" = "Dagelijks";

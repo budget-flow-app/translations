@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Toplam";
 "total_sum_title" = "Toplam Toplam";
+
 "recurring_transactions_title" = "Yinelenen";
 "upcoming_transactions_title" = "Planlanan";
 "reminded_transactions_title" = "Hatırlatıcılı";
+
+"budget_transactions_available_subtitle" = "%@ kullanılabilir (bütçe: %@)";
+"budget_transactions_exceeded_subtitle" = "Bütçe %@ aşıldı (limit: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Açıklama";

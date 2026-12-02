@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Άθροισμα";
 "total_sum_title" = "Συνολικό άθροισμα";
+
 "recurring_transactions_title" = "Επαναλαμβανόμενο";
 "upcoming_transactions_title" = "Σχεδιασμένο";
 "reminded_transactions_title" = "Με υπενθύμιση";
+
+"budget_transactions_available_subtitle" = "%@ από %@ διαθέσιμα";
+"budget_transactions_exceeded_subtitle" = "Υπέρβαση προϋπολογισμού κατά %@ (όριο %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Περιγραφή";

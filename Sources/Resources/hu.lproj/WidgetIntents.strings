@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "${count} opció felel meg az 'aktuális évnek'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Nyisd meg egyszer a Budget Flow-t a frissítés befejezéséhez, majd futtasd újra ezt a parancsot.";
+
 /* Types */
 "PrcHew" = "Költségvetési könyv";
 "RfTeQa" = "Számla";
@@ -159,6 +162,8 @@
 "lTy5qN" = "A tranzakciót bele kell foglalni a statisztikákba?";
 "zZSQvt" = "Melyik költségvetési könyvet kell használni?";
 "Y5Nex5" = "Melyik számlát kell használni?";
+"tFc3Pa" = "Melyik számláról szeretnél átvezetni?";
+"tTc3Pa" = "Melyik számlára szeretnél átvezetni?";
 "0HLNLH" = "Melyik kategóriát kell használni?";
 "wqsAJE" = "Melyik kedvezményezettet kell hozzárendelni?";
 "X8ocGF" = "Mely címkéket kell használni?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Ismétlés";
 "aXdf7M" = "Költségvetési könyv";
 "ozYI0G" = "Számla";
+"bF7F2a" = "Feladó";
+"bF7T2a" = "Címzett";
 "tBBc2U" = "Kategória";
 "8zofwJ" = "Kedvezményezett";
 "QLnzaL" = "Címkék";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Jövedelem";
 "KDwsQL" = "Költség";
+"bF7T3r" = "Átutalás";
 
 "EmPlTq" = "Soha";
 "yNgckQ" = "Napi";

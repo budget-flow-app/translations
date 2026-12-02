@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "합계";
 "total_sum_title" = "총 합계";
+
 "recurring_transactions_title" = "반복";
 "upcoming_transactions_title" = "계획됨";
 "reminded_transactions_title" = "알림 포함";
+
+"budget_transactions_available_subtitle" = "%@ 남음 (예산 %@)";
+"budget_transactions_exceeded_subtitle" = "%@ 초과 (예산 %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "설명";

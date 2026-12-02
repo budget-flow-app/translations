@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Sum";
 "total_sum_title" = "Total sum";
+
 "recurring_transactions_title" = "Gjentakende";
 "upcoming_transactions_title" = "Kommende";
 "reminded_transactions_title" = "Med påminnelse";
+
+"budget_transactions_available_subtitle" = "%@ av %@ tilgjengelig";
+"budget_transactions_exceeded_subtitle" = "Budsjettet er overskredet med %@ (grense på %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Beskrivelse";

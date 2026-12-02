@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "المجموع";
 "total_sum_title" = "المجموع الإجمالي";
+
 "recurring_transactions_title" = "متكرر";
 "upcoming_transactions_title" = "مجدول";
 "reminded_transactions_title" = "مع تذكير";
+
+"budget_transactions_available_subtitle" = "%@ متاح من أصل %@";
+"budget_transactions_exceeded_subtitle" = "تم تجاوز الميزانية بمقدار %@ (الحد %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "الوصف";

@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Há ${count} opções correspondentes a 'ano atual'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Abra o Budget Flow uma vez para concluir a atualização e execute este atalho novamente.";
+
 /* Types */
 "PrcHew" = "Caderno de Orçamento";
 "RfTeQa" = "Conta";
@@ -159,6 +162,8 @@
 "lTy5qN" = "A transação deve ser incluída nas estatísticas?";
 "zZSQvt" = "Qual caderno de orçamento deve ser utilizado?";
 "Y5Nex5" = "Qual conta deve ser usada?";
+"tFc3Pa" = "De qual conta você quer transferir o dinheiro?";
+"tTc3Pa" = "Para qual conta você quer transferir o dinheiro?";
 "0HLNLH" = "Qual categoria deve ser utilizada?";
 "wqsAJE" = "Qual beneficiário deve ser atribuído?";
 "X8ocGF" = "Quais são as etiquetas que devem ser utilizadas?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Repetir";
 "aXdf7M" = "Caderno de Orçamento";
 "ozYI0G" = "Conta";
+"bF7F2a" = "De";
+"bF7T2a" = "Para";
 "tBBc2U" = "Categoria";
 "8zofwJ" = "Beneficiário";
 "QLnzaL" = "Tags";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Receita";
 "KDwsQL" = "Despesa";
+"bF7T3r" = "Transferência";
 
 "EmPlTq" = "Nunca";
 "yNgckQ" = "Diariamente";

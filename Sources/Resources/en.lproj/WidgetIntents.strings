@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "There are ${count} options matching 'current year'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Open Budget Flow once to finish the update, then run this shortcut again.";
+
 /* Types */
 "PrcHew" = "Budget Book";
 "RfTeQa" = "Account";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Should the transaction be included in the statistics?";
 "zZSQvt" = "Which budget book should be used?";
 "Y5Nex5" = "Which account should be used?";
+"tFc3Pa" = "Which account are you transferring from?";
+"tTc3Pa" = "Which account are you transferring to?";
 "0HLNLH" = "Which category should be used?";
 "wqsAJE" = "Which payee should be used?";
 "X8ocGF" = "Which tags should be used?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Repeat";
 "aXdf7M" = "Budget Book";
 "ozYI0G" = "Account";
+"bF7F2a" = "From";
+"bF7T2a" = "To";
 "tBBc2U" = "Category";
 "8zofwJ" = "Payee";
 "QLnzaL" = "Tags";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Income";
 "KDwsQL" = "Expense";
+"bF7T3r" = "Transfer";
 
 "EmPlTq" = "Never";
 "yNgckQ" = "Daily";

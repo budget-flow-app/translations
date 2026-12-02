@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "合計";
 "total_sum_title" = "合計金額";
+
 "recurring_transactions_title" = "定期的";
 "upcoming_transactions_title" = "計画中";
 "reminded_transactions_title" = "リマインダー付き";
+
+"budget_transactions_available_subtitle" = "残り%@（予算%@）";
+"budget_transactions_exceeded_subtitle" = "%@超過（予算%@）";
 
 /* Info */
 "recurring_transactions_info_title" = "説明";

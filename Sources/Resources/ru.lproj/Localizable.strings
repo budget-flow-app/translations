@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Сумма";
 "total_sum_title" = "Общая сумма";
+
 "recurring_transactions_title" = "Повторяющиеся";
 "upcoming_transactions_title" = "Планируется";
 "reminded_transactions_title" = "С напоминаниями";
+
+"budget_transactions_available_subtitle" = "Доступно %@ из %@";
+"budget_transactions_exceeded_subtitle" = "Бюджет превышен на %@ (лимит: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Описание";

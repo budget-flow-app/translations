@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Zbroj";
 "total_sum_title" = "Ukupni zbroj";
+
 "recurring_transactions_title" = "Ponavljajuće";
 "upcoming_transactions_title" = "Planirano";
 "reminded_transactions_title" = "S podsjetnikom";
+
+"budget_transactions_available_subtitle" = "%@ od %@ dostupno";
+"budget_transactions_exceeded_subtitle" = "Proračun premašen za %@ (ograničenje %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Opis";

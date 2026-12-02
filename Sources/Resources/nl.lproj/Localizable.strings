@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Som";
 "total_sum_title" = "Totale som";
+
 "recurring_transactions_title" = "Terugkerend";
 "upcoming_transactions_title" = "Gepland";
 "reminded_transactions_title" = "Met herinnering";
+
+"budget_transactions_available_subtitle" = "%@ van %@ beschikbaar";
+"budget_transactions_exceeded_subtitle" = "%@ boven budget (limiet: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Beschrijving";

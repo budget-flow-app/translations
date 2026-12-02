@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Summa";
 "total_sum_title" = "Kokonaissumma";
+
 "recurring_transactions_title" = "Toistuva";
 "upcoming_transactions_title" = "Suunniteltu";
 "reminded_transactions_title" = "Muistutuksen kanssa";
+
+"budget_transactions_available_subtitle" = "%@ / %@ käytettävissä";
+"budget_transactions_exceeded_subtitle" = "Budjetti ylitetty %@:lla (raja %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Kuvaus";

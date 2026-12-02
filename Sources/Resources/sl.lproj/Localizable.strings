@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Vsota";
 "total_sum_title" = "Skupna vsota";
+
 "recurring_transactions_title" = "Ponavljajoče";
 "upcoming_transactions_title" = "Načrtovane";
 "reminded_transactions_title" = "Z opomnikom";
+
+"budget_transactions_available_subtitle" = "%@ od %@ na voljo";
+"budget_transactions_exceeded_subtitle" = "Proračun presežen za %@ (omejitev: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Opis";

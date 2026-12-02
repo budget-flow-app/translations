@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "有 ${count} 個選項與'本年'匹配";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "請先開啟一次 Budget Flow 以完成更新，然後重新執行此捷徑。";
+
 /* Types */
 "PrcHew" = "預算帳本";
 "RfTeQa" = "帳號";
@@ -159,6 +162,8 @@
 "lTy5qN" = "該交易是否應該納入統計？";
 "zZSQvt" = "要使用哪一個預算帳本？";
 "Y5Nex5" = "應使用哪一個帳戶？";
+"tFc3Pa" = "你想從哪個帳戶轉出？";
+"tTc3Pa" = "你想轉入哪個帳戶？";
 "0HLNLH" = "應使用哪一個分類？";
 "wqsAJE" = "應指定哪一位收款人？";
 "X8ocGF" = "應該使用哪些標籤？";
@@ -180,6 +185,8 @@
 "v08W8X" = "重複";
 "aXdf7M" = "預算帳本";
 "ozYI0G" = "帳戶";
+"bF7F2a" = "來自";
+"bF7T2a" = "到";
 "tBBc2U" = "分類";
 "8zofwJ" = "收款人";
 "QLnzaL" = "標籤";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "收入";
 "KDwsQL" = "支出";
+"bF7T3r" = "轉帳";
 
 "EmPlTq" = "從不";
 "yNgckQ" = "每天";

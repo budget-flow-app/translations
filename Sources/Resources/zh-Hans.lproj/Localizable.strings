@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "总计";
 "total_sum_title" = "总和";
+
 "recurring_transactions_title" = "定期";
 "upcoming_transactions_title" = "计划中";
 "reminded_transactions_title" = "带提醒";
+
+"budget_transactions_available_subtitle" = "剩余 %@，预算 %@";
+"budget_transactions_exceeded_subtitle" = "超出预算 %@（预算 %@）";
 
 /* Info */
 "recurring_transactions_info_title" = "描述";

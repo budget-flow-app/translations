@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Il y a ${count} options correspondant à 'l'année en cours'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Ouvrez Budget Flow une fois pour terminer la mise à jour, puis exécutez à nouveau ce raccourci.";
+
 /* Types */
 "PrcHew" = "Livre budgétaire";
 "RfTeQa" = "Compte";
@@ -159,6 +162,8 @@
 "lTy5qN" = "La transaction doit-elle être incluse dans les statistiques ?";
 "zZSQvt" = "Quel livre budgétaire doit-on utiliser ?";
 "Y5Nex5" = "Quel compte doit-on utiliser ?";
+"tFc3Pa" = "Depuis quel compte veux-tu effectuer le virement ?";
+"tTc3Pa" = "Vers quel compte veux-tu effectuer le virement ?";
 "0HLNLH" = "Quelle catégorie doit être utilisée ?";
 "wqsAJE" = "Quel bénéficiaire doit être utilisé ?";
 "X8ocGF" = "Quelles balises doivent être utilisées ?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Répéter";
 "aXdf7M" = "Livre budgétaire";
 "ozYI0G" = "Compte";
+"bF7F2a" = "De";
+"bF7T2a" = "À";
 "tBBc2U" = "Catégorie";
 "8zofwJ" = "Bénéficiaire";
 "QLnzaL" = "Mots-clés";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Revenu";
 "KDwsQL" = "Dépense";
+"bF7T3r" = "Transfert";
 
 "EmPlTq" = "Jamais";
 "yNgckQ" = "Quotidiennement";

@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Postoji ${count} opcija koje odgovaraju 'tekućoj godini'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Otvorite Budget Flow jednom da dovršite ažuriranje, a zatim ponovo pokrenite ovu prečicu.";
+
 /* Types */
 "PrcHew" = "Knjiga budžeta";
 "RfTeQa" = "Račun";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Da li transakcija treba da bude uključena u statistiku?";
 "zZSQvt" = "Koju knjigu budžeta treba koristiti?";
 "Y5Nex5" = "Koji račun treba koristiti?";
+"tFc3Pa" = "S kojeg računa želiš prenijeti novac?";
+"tTc3Pa" = "Na koji račun želiš prenijeti novac?";
 "0HLNLH" = "Koju kategoriju treba koristiti?";
 "wqsAJE" = "Koji primalac plaćanja treba biti dodijeljen?";
 "X8ocGF" = "Koje oznake treba koristiti?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Ponovi";
 "aXdf7M" = "Knjiga budžeta";
 "ozYI0G" = "Račun";
+"bF7F2a" = "Od";
+"bF7T2a" = "Prima";
 "tBBc2U" = "Kategorija";
 "8zofwJ" = "Primalac uplate";
 "QLnzaL" = "Oznake";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Prihod";
 "KDwsQL" = "Trošak";
+"bF7T3r" = "Prijenos";
 
 "EmPlTq" = "Nikad";
 "yNgckQ" = "Dnevno";

@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Összeg";
 "total_sum_title" = "Teljes összeg";
+
 "recurring_transactions_title" = "Ismétlődő";
 "upcoming_transactions_title" = "Tervezett";
 "reminded_transactions_title" = "Emlékeztetővel";
+
+"budget_transactions_available_subtitle" = "%@ áll rendelkezésre (keret: %@)";
+"budget_transactions_exceeded_subtitle" = "A keretet %@ összeggel túllépted (keret: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Leírás";

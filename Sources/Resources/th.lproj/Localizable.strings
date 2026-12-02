@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "ผลรวม";
 "total_sum_title" = "ผลรวมทั้งหมด";
+
 "recurring_transactions_title" = "เกิดซ้ำ";
 "upcoming_transactions_title" = "วางแผนไว้";
 "reminded_transactions_title" = "พร้อมตัวเตือน";
+
+"budget_transactions_available_subtitle" = "เหลือ %@ จาก %@";
+"budget_transactions_exceeded_subtitle" = "เกินงบ %@ (วงเงิน %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "คำอธิบาย";

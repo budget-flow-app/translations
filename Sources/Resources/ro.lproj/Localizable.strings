@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Suma";
 "total_sum_title" = "Suma totală";
+
 "recurring_transactions_title" = "Recurente";
 "upcoming_transactions_title" = "Planificat";
 "reminded_transactions_title" = "Cu memento";
+
+"budget_transactions_available_subtitle" = "%@ din %@ disponibil";
+"budget_transactions_exceeded_subtitle" = "Buget depășit cu %@ (limită: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Descriere";

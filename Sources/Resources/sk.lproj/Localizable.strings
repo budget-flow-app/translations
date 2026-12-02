@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Suma";
 "total_sum_title" = "Celková suma";
+
 "recurring_transactions_title" = "Opakujúce sa";
 "upcoming_transactions_title" = "Plánované";
 "reminded_transactions_title" = "S pripomenutím";
+
+"budget_transactions_available_subtitle" = "%@ z %@ k dispozícii";
+"budget_transactions_exceeded_subtitle" = "Rozpočet prekročený o %@ (limit %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Popis";
