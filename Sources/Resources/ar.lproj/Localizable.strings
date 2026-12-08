@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "ميزات جديدة";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "Budget Flow لأجهزة أخرى";
+"join_beta_program_setting" = "الانضمام إلى الإصدار التجريبي";
 "apple_pay_setting" = "تكامل  Pay";
 "appearance_setting" = "التخصيص";
 "advanced_setting" = "متقدم";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "من أوائل المستخدمين";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "جارٍ تفعيل التذكيرات";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "تم فتح جميع الميزات";
+"onboarding_early_adopter_view_description" = "بصفتك من المستخدمين الأوائل لإصدار Android، يمكنك استخدام جميع ميزات Budget Flow مجانًا على هذا الجهاز.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "ميزات جديدة";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "الإصدار الكامل";
+"upgrade_features_unlocked_title" = "تم فتح جميع الميزات";
+"upgrade_early_adopter_access_title" = "من أوائل المستخدمين";
 
 /* Info */
 "upgrade_info_description" = "هذه الميزة متاحة فقط في الإصدار الكامل:";
 "upgrade_sharing_info_text" = "يدعم مشاركة العائلة من Apple";
 "upgrade_sharing_info_highlighted_text" = "مشاركة العائلة من Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "عرض خاص 🌟";
+"upgrade_welcome_offer_title" = "عرض الترحيب 🌟";
+"upgrade_early_adopter_offer_title" = "عرض المستخدمين الأوائل 🌟";
+"upgrade_early_adopter_offer_subtitle" = "احصل على النسخة الكاملة بالسعر التمهيدي!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "وفّر حتى %@!";
 "upgrade_discount_montly_subscription_title" = "وفّر %@ على اشتراكك الشهري!";
 "upgrade_discount_yearly_subscription_title" = "وفّر %@ على اشتراكك السنوي!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "شراء";
 "upgrade_subscribe_button" = "الاشتراك";
 "upgrade_free_trial_button" = "الفترة التجريبية";
+"upgrade_continue_for_free_button" = "المتابعة مجانًا";
+"upgrade_support_development_button" = "دعم التطوير";
 "upgrade_restore_button" = "استعادة المشتريات";
 "upgrade_restore_in_progress_button" = "الرجاء الانتظار...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "عمليات الشراء غير مسموح بها على هذا الجهاز.";
 "alert_upgrade_view_purchase_error_invalid_message" = "تحقق من طريقة الدفع الخاصة بك وحاول مرة أخرى لاحقًا. إذا استمر الخطأ، يرجى الاتصال بالدعم.";
 "alert_upgrade_view_purchase_error_network_message" = "تحقق من اتصالك بالإنترنت وحاول مرة أخرى لاحقًا. إذا استمر الخطأ، يرجى الاتصال بالدعم.";
+"alert_upgrade_view_early_adopter_offer_title" = "عرض المستخدمين الأوائل";
+"upgrade_early_adopter_offer_message" = "بصفتك من أوائل المستخدمين، يمكنك حاليًا استخدام جميع الميزات مجانًا ✨\n\nإذا أعجبك Budget Flow، فسيسعدني كثيرًا دعمك. تتوفر النسخة الكاملة حاليًا بسعر تمهيدي مخفّض، سواء بالشراء لمرة واحدة أو بالاشتراك.\n\nبهذا تساعدني على مواصلة تحسين Budget Flow وتطويره 😊";
 "alert_upgrade_view_load_products_error_message" = "تعذر تحميل المنتجات. الرجاء التحقق من اتصالك بالإنترنت والمحاولة مرة أخرى لاحقًا. إذا استمر الخطأ، يرجى الاتصال بالدعم";
 
 "alert_upgrade_view_restore_success_title" = "تمت استعادة عمليات الشراء";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "نعم، يمكنك استخدام الإصدار الكامل من Budget Flow على جميع أجهزة Apple الخاصة بك باستخدام نفس حساب Apple. ونظرًا لأن التطبيق تتم مزامنته عبر iCloud، يمكنك التبديل بسهولة بين أجهزتك وستتمكن دائمًا من الوصول إلى بياناتك المالية. والإعدادات.";
 "upgrade_faq_multiple_people_title" = "هل يمكنني استخدام الإصدار الكامل مع عدة أشخاص؟";
 "upgrade_faq_multiple_people_value" = "نعم، يمكنك مشاركة عملية شراء لمرة واحدة بالإضافة إلى اشتراك الإصدار الكامل مع ما يصل إلى خمسة أشخاص في مجموعة عائلية. كل ما عليك فعله هو تشغيل مشاركة العائلة في إعدادات النظام لديك وإضافة أشخاص آخرين إلى المجموعة دعوة.";
+"upgrade_faq_cross_platform_purchase_title" = "هل يسري شرائي على نسختَي Apple وAndroid؟";
+"upgrade_faq_cross_platform_purchase_value" = "يظل الشراء لمرة واحدة أو الاشتراك مرتبطًا حاليًا بالمتجر الذي تم الشراء منه، سواء كان App Store أو Google Play. من المخطط مستقبلًا أن تتيح المزامنة بين المنصات الوصول إلى النسخة الكاملة على أجهزة Apple وAndroid بالشراء لمرة واحدة أو الاشتراك نفسه.";
 "upgrade_faq_cancel_subscription_title" = "كيفية إلغاء الاشتراك؟";
 "upgrade_faq_cancel_subscription_value" = "يمكنك إلغاء اشتراكك في أي وقت باستخدام معرف %@ الخاص بك في تفضيلات النظام.";
 "upgrade_faq_subscription_data_loss_title" = "هل سيتم فقدان بياناتي إذا قمت بإلغاء اشتراكي؟";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "دفتر الميزانية الجديد";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "نقل البيانات";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "يتم نقل الحسابات والفئات والمستفيدين والوسوم. تُستخدم الأرصدة الحالية كأرصدة افتتاحية. تبقى المعاملات والميزانيات في دفتر الميزانية الأصلي.";
+
 /* Items */
 "form_budgetbook_currency_title" = "العملة";
+"form_budgetbook_copy_setup_title" = "الحسابات والبيانات الأساسية";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "نسخة من %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "حذف دفتر الميزانية";

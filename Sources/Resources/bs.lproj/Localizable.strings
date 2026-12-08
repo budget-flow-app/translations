@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Nove karakteristike";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow za druge uređaje";
+"join_beta_program_setting" = "Pridruži se beta programu";
 "apple_pay_setting" = " Pay integracija";
 "appearance_setting" = "Personalizacija";
 "advanced_setting" = "Napredne postavke";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Rani korisnik";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Aktiviranje podsjetnika";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Sve funkcije su otključane";
+"onboarding_early_adopter_view_description" = "Kao jedan od prvih korisnika verzije za Android, možeš besplatno koristiti sve funkcije Budget Flowa na ovom uređaju.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Nove funkcije";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Puna verzija";
+"upgrade_features_unlocked_title" = "Sve funkcije su otključane";
+"upgrade_early_adopter_access_title" = "Rani korisnik";
 
 /* Info */
 "upgrade_info_description" = "Ova je značajka dostupna samo u punoj verziji:";
 "upgrade_sharing_info_text" = "Podržava Apple Porodično dijeljenje";
 "upgrade_sharing_info_highlighted_text" = "Apple Porodično dijeljenje";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Posebna ponuda 🌟";
+"upgrade_welcome_offer_title" = "Ponuda dobrodošlice 🌟";
+"upgrade_early_adopter_offer_title" = "Ponuda za rane korisnike 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Otključaj punu verziju po uvodnoj cijeni!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Uštedite do %@!";
 "upgrade_discount_montly_subscription_title" = "Uštedite %@ na mjesečnoj pretplati!";
 "upgrade_discount_yearly_subscription_title" = "Uštedite %@ na godišnjoj pretplati!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "Kupnja";
 "upgrade_subscribe_button" = "Pretplatite se";
 "upgrade_free_trial_button" = "Probajte besplatno";
+"upgrade_continue_for_free_button" = "Nastavi besplatno";
+"upgrade_support_development_button" = "Podrži razvoj";
 "upgrade_restore_button" = "Vrati kupnje";
 "upgrade_restore_in_progress_button" = "Molimo pričekajte...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Kupnje nisu dopuštene na ovom uređaju.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Provjerite način plaćanja i pokušajte ponovno kasnije. Ako se pogreška nastavi pojavljivati, kontaktirajte podršku.";
 "alert_upgrade_view_purchase_error_network_message" = "Provjerite svoju internetsku vezu i pokušajte ponovno kasnije. Ako se pogreška nastavi, kontaktirajte podršku.";
+"alert_upgrade_view_early_adopter_offer_title" = "Ponuda za rane korisnike";
+"upgrade_early_adopter_offer_message" = "Kao jedan od prvih korisnika, trenutno možeš besplatno koristiti sve funkcije ✨\n\nAko ti se Budget Flow sviđa, bilo bi mi jako drago da me podržiš. Puna verzija trenutno je dostupna po sniženoj uvodnoj cijeni uz jednokratnu kupovinu ili pretplatu.\n\nTako mi pomažeš da stalno poboljšavam i dalje razvijam Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Proizvodi se ne mogu učitati. Provjerite svoju internetsku vezu i pokušajte ponovno kasnije. Ako se pogreška nastavi, kontaktirajte podršku.";
 
 "alert_upgrade_view_restore_success_title" = "Kupnje vraćene";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Da, možete koristiti punu verziju Budget Flow-a na svim svojim Apple uređajima s istim Apple računom. Budući da je aplikacija sinkronizirana putem iClouda, možete se neprimjetno prebacivati između svojih uređaja i uvijek imati pristup svojim financijskim podacima i postavkama.";
 "upgrade_faq_multiple_people_title" = "Mogu li koristiti punu verziju s više osoba?";
 "upgrade_faq_multiple_people_value" = "Da, možete podijeliti jednokratnu kupnju kao i pretplatu na punu verziju s do pet osoba unutar obiteljske grupe. Sve što trebate učiniti je uključiti obiteljsko dijeljenje u postavkama sustava i pozvati druge osobe u grupu.";
+"upgrade_faq_cross_platform_purchase_title" = "Važi li moja kupovina i za Apple i za Android verziju?";
+"upgrade_faq_cross_platform_purchase_value" = "Jednokratna kupovina ili pretplata trenutno važi samo u prodavnici u kojoj je kupljena, bilo da je to App Store ili Google Play. U budućnosti je planirano da sinhronizacija između platformi omogući pristup punoj verziji na Apple i Android uređajima uz istu jednokratnu kupovinu ili pretplatu.";
 "upgrade_faq_cancel_subscription_title" = "Kako mogu otkazati svoju pretplatu?";
 "upgrade_faq_cancel_subscription_value" = "Možete otkazati svoju pretplatu u bilo kojem trenutku koristeći svoj %@ račun u postavkama sustava.";
 "upgrade_faq_subscription_data_loss_title" = "Hoće li moji podaci biti izgubljeni ako otkažem svoju pretplatu?";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Nova budžetska knjiga";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Prenesi";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Prenose se računi, kategorije, primaoci i oznake. Trenutna stanja računa postaju početna stanja. Transakcije i budžeti ostaju u originalnoj budžetskoj knjizi.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Valuta";
+"form_budgetbook_copy_setup_title" = "Računi i osnovni podaci";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – kopija";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Izbriši budžetsku knjigu";

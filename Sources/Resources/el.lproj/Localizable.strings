@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Νέες δυνατότητες";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow για άλλες συσκευές";
+"join_beta_program_setting" = "Συμμετοχή στην έκδοση beta";
 "apple_pay_setting" = "Ενσωμάτωση  Pay";
 "appearance_setting" = "Εξατομίκευση";
 "advanced_setting" = "Προηγμένες ρυθμίσεις";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Πρώιμος χρήστης";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Ενεργοποίηση υπενθυμίσεων";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Όλες οι λειτουργίες έχουν ξεκλειδωθεί";
+"onboarding_early_adopter_view_description" = "Ως ένας από τους πρώτους χρήστες της έκδοσης για Android, μπορείς να χρησιμοποιείς δωρεάν όλες τις λειτουργίες του Budget Flow σε αυτή τη συσκευή.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Νέες δυνατότητες";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Πλήρης έκδοση";
+"upgrade_features_unlocked_title" = "Όλες οι λειτουργίες έχουν ξεκλειδωθεί";
+"upgrade_early_adopter_access_title" = "Πρώιμος χρήστης";
 
 /* Info */
 "upgrade_info_description" = "Αυτή η δυνατότητα είναι διαθέσιμη μόνο στην πλήρη έκδοση:";
 "upgrade_sharing_info_text" = "Υποστηρίζει την Οικογενειακή κοινή χρήση της Apple";
 "upgrade_sharing_info_highlighted_text" = "Οικογενειακή κοινή χρήση της Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Ειδική Προσφορά 🌟";
+"upgrade_welcome_offer_title" = "Προσφορά καλωσορίσματος 🌟";
+"upgrade_early_adopter_offer_title" = "Προσφορά για πρώιμους χρήστες 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Ξεκλείδωσε την πλήρη έκδοση στην τιμή γνωριμίας!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Εξοικονόμηση έως και %@!";
 "upgrade_discount_montly_subscription_title" = "Εξοικονομήστε %@ στη μηνιαία συνδρομή!";
 "upgrade_discount_yearly_subscription_title" = "Εξοικονομήστε %@ στην ετήσια συνδρομή!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "Αγορά";
 "upgrade_subscribe_button" = "Εγγραφή";
 "upgrade_free_trial_button" = "Δωρεάν δοκιμή";
+"upgrade_continue_for_free_button" = "Συνέχεια δωρεάν";
+"upgrade_support_development_button" = "Υποστήριξη ανάπτυξης";
 "upgrade_restore_button" = "Επαναφορά αγορών";
 "upgrade_restore_in_progress_button" = "Παρακαλώ περιμένετε...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Δεν επιτρέπονται αγορές σε αυτήν τη συσκευή.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Ελέγξτε τον τρόπο πληρωμής σας και δοκιμάστε ξανά αργότερα. Εάν το σφάλμα επιμένει, επικοινωνήστε με την υποστήριξη.";
 "alert_upgrade_view_purchase_error_network_message" = "Ελέγξτε τη σύνδεσή σας στο Διαδίκτυο και δοκιμάστε ξανά αργότερα. Εάν το σφάλμα επιμένει, επικοινωνήστε με την υποστήριξη.";
+"alert_upgrade_view_early_adopter_offer_title" = "Προσφορά για πρώιμους χρήστες";
+"upgrade_early_adopter_offer_message" = "Ως ένας από τους πρώτους χρήστες, μπορείς προς το παρόν να χρησιμοποιείς όλες τις λειτουργίες δωρεάν ✨\n\nΑν σου αρέσει το Budget Flow, θα χαιρόμουν πολύ για τη στήριξή σου. Η πλήρης έκδοση διατίθεται αυτή τη στιγμή σε μειωμένη τιμή γνωριμίας με εφάπαξ αγορά ή συνδρομή.\n\nΈτσι με βοηθάς να συνεχίσω να βελτιώνω και να αναπτύσσω το Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Δεν ήταν δυνατή η φόρτωση των προϊόντων. Ελέγξτε τη σύνδεσή σας στο Διαδίκτυο και δοκιμάστε ξανά αργότερα. Εάν το σφάλμα παραμένει, επικοινωνήστε με την υποστήριξη.";
 
 "alert_upgrade_view_restore_success_title" = "Αποκαταστάθηκαν οι αγορές";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Ναι, μπορείτε να χρησιμοποιήσετε την πλήρη έκδοση του Budget Flow σε όλες τις συσκευές Apple με τον ίδιο Λογαριασμό Apple. Επειδή η εφαρμογή συγχρονίζεται μέσω iCloud, μπορείτε να κάνετε εναλλαγή μεταξύ των συσκευών σας και να έχετε πάντα πρόσβαση στα οικονομικά σας δεδομένα και ρυθμίσεις.";
 "upgrade_faq_multiple_people_title" = "Μπορώ να χρησιμοποιήσω την πλήρη έκδοση με πολλά άτομα;";
 "upgrade_faq_multiple_people_value" = "Ναι, μπορείτε να μοιραστείτε την εφάπαξ αγορά και τη συνδρομή της πλήρους έκδοσης με έως και πέντε άτομα σε μια οικογενειακή ομάδα. Ενεργοποιήστε την Οικογενειακή κοινή χρήση στις ρυθμίσεις συστήματος και προσκαλέστε τα άλλα άτομα στην ομάδα.";
+"upgrade_faq_cross_platform_purchase_title" = "Ισχύει η αγορά μου τόσο για την έκδοση Apple όσο και για την έκδοση Android;";
+"upgrade_faq_cross_platform_purchase_value" = "Η εφάπαξ αγορά ή η συνδρομή σου ισχύει προς το παρόν μόνο στο κατάστημα όπου την έκανες, δηλαδή στο App Store ή στο Google Play. Με τον προγραμματισμένο συγχρονισμό μεταξύ πλατφορμών, στόχος είναι να μπορείς στο μέλλον να χρησιμοποιείς την πλήρη έκδοση σε συσκευές Apple και Android με την ίδια εφάπαξ αγορά ή συνδρομή.";
 "upgrade_faq_cancel_subscription_title" = "Πώς μπορώ να ακυρώσω τη συνδρομή μου;";
 "upgrade_faq_cancel_subscription_value" = "Μπορείτε να ακυρώσετε τη συνδρομή σας ανά πάσα στιγμή χρησιμοποιώντας τον Λογαριασμό %@ σας στις Προτιμήσεις συστήματος.";
 "upgrade_faq_subscription_data_loss_title" = "Θα χαθούν τα δεδομένα μου εάν ακυρώσω τη συνδρομή μου;";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Νέο βιβλίο προϋπολογισμού";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Μεταφορά";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Αντιγράφονται οι λογαριασμοί, οι κατηγορίες, οι δικαιούχοι και οι ετικέτες. Τα τρέχοντα υπόλοιπα χρησιμοποιούνται ως αρχικά υπόλοιπα. Οι συναλλαγές και οι προϋπολογισμοί παραμένουν στο αρχικό βιβλίο.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Νόμισμα";
+"form_budgetbook_copy_setup_title" = "Λογαριασμοί και βασικά στοιχεία";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – αντίγραφο";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Διαγραφή βιβλίου προϋπολογισμού";

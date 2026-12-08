@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Fitur Baru";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "Budget Flow di perangkat lain";
+"join_beta_program_setting" = "Ikuti program beta";
 "apple_pay_setting" = "Integrasi  Pay";
 "appearance_setting" = "Personalisasi";
 "advanced_setting" = "Pengaturan Lanjutan";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Pengguna awal";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Mengaktifkan pengingat";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Semua fitur sudah terbuka";
+"onboarding_early_adopter_view_description" = "Sebagai pengguna awal versi Android, kamu bisa menggunakan semua fitur Budget Flow secara gratis di perangkat ini.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Fitur Baru";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Versi Lengkap";
+"upgrade_features_unlocked_title" = "Semua fitur sudah terbuka";
+"upgrade_early_adopter_access_title" = "Pengguna awal";
 
 /* Info */
 "upgrade_info_description" = "Fitur ini hanya tersedia dalam versi lengkap:";
 "upgrade_sharing_info_text" = "Mendukung Apple Family Sharing";
 "upgrade_sharing_info_highlighted_text" = "Apple Family Sharing";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Penawaran Spesial 🌟";
+"upgrade_welcome_offer_title" = "Penawaran sambutan 🌟";
+"upgrade_early_adopter_offer_title" = "Penawaran pengguna awal 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Buka versi lengkap dengan harga perkenalan!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Hemat hingga %@!";
 "upgrade_discount_montly_subscription_title" = "Hemat %@ untuk langganan bulanan!";
 "upgrade_discount_yearly_subscription_title" = "Hemat %@ untuk langganan tahunan!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "Beli";
 "upgrade_subscribe_button" = "Berlangganan";
 "upgrade_free_trial_button" = "Uji Coba Gratis";
+"upgrade_continue_for_free_button" = "Lanjutkan gratis";
+"upgrade_support_development_button" = "Dukung pengembangan";
 "upgrade_restore_button" = "Pulihkan pembelian";
 "upgrade_restore_in_progress_button" = "Mohon tunggu...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Pembelian tidak diizinkan di perangkat ini.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Periksa metode pembayaran Anda dan coba lagi nanti. Jika kesalahan berlanjut, hubungi dukungan.";
 "alert_upgrade_view_purchase_error_network_message" = "Periksa koneksi internet Anda dan coba lagi nanti. Jika kesalahan berlanjut, hubungi dukungan.";
+"alert_upgrade_view_early_adopter_offer_title" = "Penawaran pengguna awal";
+"upgrade_early_adopter_offer_message" = "Sebagai salah satu pengguna awal, saat ini Anda bisa menggunakan semua fitur secara gratis ✨\n\nJika Anda menyukai Budget Flow, saya akan sangat menghargai dukungan Anda. Versi lengkap saat ini tersedia dengan harga perkenalan yang lebih rendah melalui pembelian sekali bayar atau langganan.\n\nDengan begitu, Anda membantu saya terus menyempurnakan dan mengembangkan Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Produk tidak dapat dimuat. Periksa koneksi internet Anda dan coba lagi nanti. Jika kesalahan berlanjut, hubungi dukungan.";
 
 "alert_upgrade_view_restore_success_title" = "Pembelian Dipulihkan";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Ya, Anda dapat menggunakan versi lengkap Budget Flow di semua perangkat Apple Anda dengan Akun Apple yang sama. Karena aplikasi disinkronkan melalui iCloud, Anda dapat beralih dari satu perangkat ke perangkat lain dengan lancar serta selalu dapat mengakses data keuangan dan pengaturan Anda.";
 "upgrade_faq_multiple_people_title" = "Dapatkah saya menggunakan versi lengkap dengan banyak orang?";
 "upgrade_faq_multiple_people_value" = "Ya, Anda dapat berbagi pembelian satu kali serta langganan versi lengkap dengan maksimal lima orang dalam satu grup keluarga. Hal yang harus Anda lakukan adalah mengaktifkan keluarga berbagi di pengaturan sistem dan menambahkan orang lain ke grup.";
+"upgrade_faq_cross_platform_purchase_title" = "Apakah pembelianku berlaku untuk versi Apple dan Android?";
+"upgrade_faq_cross_platform_purchase_value" = "Pembelian sekali bayar atau langgananmu saat ini hanya berlaku di toko tempat kamu membelinya, yaitu App Store atau Google Play. Ke depannya, sinkronisasi lintas platform direncanakan agar kamu bisa menggunakan versi lengkap di perangkat Apple dan Android dengan pembelian sekali bayar atau langganan yang sama.";
 "upgrade_faq_cancel_subscription_title" = "Bagaimana cara membatalkan langganan saya?";
 "upgrade_faq_cancel_subscription_value" = "Anda dapat membatalkan langganan kapan saja menggunakan Akun %@ Anda di Preferensi Sistem.";
 "upgrade_faq_subscription_data_loss_title" = "Apakah data saya akan hilang jika saya membatalkan langganan?";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Buku Anggaran Baru";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Salin Data";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Menyalin akun, kategori, penerima pembayaran, dan tag. Saldo saat ini menjadi saldo awal. Transaksi dan anggaran tetap berada di buku anggaran asli.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Mata Uang";
+"form_budgetbook_copy_setup_title" = "Akun dan Data Dasar";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Salinan %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Hapus Buku Anggaran";

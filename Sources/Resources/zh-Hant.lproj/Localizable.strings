@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "新功能";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "在其他裝置上使用 Budget Flow";
+"join_beta_program_setting" = "加入 Beta 測試";
 "apple_pay_setting" = " Pay 整合";
 "appearance_setting" = "個人化";
 "advanced_setting" = "進階設定";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "早期使用者";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "正在啟用提醒";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "所有功能均已解鎖";
+"onboarding_early_adopter_view_description" = "身為 Android 版的早期使用者，你可以在這部裝置上免費使用 Budget Flow 的所有功能。";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "新功能";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "完整版";
+"upgrade_features_unlocked_title" = "所有功能均已解鎖";
+"upgrade_early_adopter_access_title" = "早期使用者";
 
 /* Info */
 "upgrade_info_description" = "以下功能僅在完整版中可用：";
 "upgrade_sharing_info_text" = "支援 Apple 家庭共享";
 "upgrade_sharing_info_highlighted_text" = "Apple 家庭共享";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "特別優惠 🌟";
+"upgrade_welcome_offer_title" = "新手優惠 🌟";
+"upgrade_early_adopter_offer_title" = "早期使用者優惠 🌟";
+"upgrade_early_adopter_offer_subtitle" = "以首發價解鎖完整版！";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "最高節省 %@！";
 "upgrade_discount_montly_subscription_title" = "每月訂閱節省 %@！";
 "upgrade_discount_yearly_subscription_title" = "年訂閱節省 %@！";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "購買";
 "upgrade_subscribe_button" = "訂閱";
 "upgrade_free_trial_button" = "免費試用";
+"upgrade_continue_for_free_button" = "免費繼續";
+"upgrade_support_development_button" = "支持開發";
 "upgrade_restore_button" = "恢復購買";
 "upgrade_restore_in_progress_button" = "請稍候...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "此裝置不允許購買";
 "alert_upgrade_view_purchase_error_invalid_message" = "檢查您的付款方式並稍後重試。如果問題仍然存在，請聯絡支援人員。";
 "alert_upgrade_view_purchase_error_network_message" = "檢查您的網路連線並稍後重試。如果問題仍然存在，請聯絡支援人員。";
+"alert_upgrade_view_early_adopter_offer_title" = "早期使用者優惠";
+"upgrade_early_adopter_offer_message" = "身為首批使用者，你目前可以免費使用所有功能 ✨\n\n如果你喜歡 Budget Flow，我會很高興得到你的支持。完整版目前提供首發優惠價，可以單次購買，也可以訂閱。\n\n你的支持能幫助我持續改進和開發 Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "無法載入產品。檢查您的網路連線並稍後重試。如果問題仍然存在，請聯絡支援人員。";
 
 "alert_upgrade_view_restore_success_title" = "恢復購買";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "是的，您可以在所有登入相同 Apple 帳號 的Apple 裝置上使用Budget Flow 的完整版。因為該應用程式透過iCloud 同步，您可以在您的裝置之間無縫切換，並隨時存取您 的財務數據和設定。";
 "upgrade_faq_multiple_people_title" = "我可以與其他人一起使用完整版嗎？";
 "upgrade_faq_multiple_people_value" = "是的，您可以在\"家人共享\"中與最多五人共享一次性購買和完整版的訂閱。您所需要做的就是在系統設定中打開家庭共享，並將其他人 添加進其中";
+"upgrade_faq_cross_platform_purchase_title" = "我的購買同時適用於 Apple 版和 Android 版嗎？";
+"upgrade_faq_cross_platform_purchase_value" = "目前，單次購買或訂閱僅在購買時使用的商店有效，也就是 App Store 或 Google Play。未來計劃透過跨平台同步功能支援使用同一筆單次購買或同一項訂閱，在 Apple 和 Android 裝置上解鎖完整版。";
 "upgrade_faq_cancel_subscription_title" = "我如何取消我的訂閱？";
 "upgrade_faq_cancel_subscription_value" = "您可以隨時使用您的 %@ 帳號 在系統首選項中取消您的訂閱。";
 "upgrade_faq_subscription_data_loss_title" = "如果我取消我的訂閱，我的資料會遺失嗎？";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "新預算帳本";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "複製設定";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "複製帳戶、類別、交易對象和標籤。目前的帳戶餘額會用作期初餘額。交易和預算會保留在原帳本中。";
+
 /* Items */
 "form_budgetbook_currency_title" = "貨幣";
+"form_budgetbook_copy_setup_title" = "帳戶和基本資料";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@的副本";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "刪除預算帳本";

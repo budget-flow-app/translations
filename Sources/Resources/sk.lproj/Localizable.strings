@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Nové funkcie";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow pre ďalšie zariadenia";
+"join_beta_program_setting" = "Zapojiť sa do beta programu";
 "apple_pay_setting" = " Pay integrácia";
 "appearance_setting" = "Prispôsobenie";
 "advanced_setting" = "Rozšírené nastavenia";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Prvý používateľ";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Aktivujú sa pripomienky";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Všetky funkcie sú odomknuté";
+"onboarding_early_adopter_view_description" = "Ako jeden z prvých používateľov verzie pre Android môžeš na tomto zariadení bezplatne používať všetky funkcie Budget Flow.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Nové funkcie";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Plná verzia";
+"upgrade_features_unlocked_title" = "Všetky funkcie sú odomknuté";
+"upgrade_early_adopter_access_title" = "Prvý používateľ";
 
 /* Info */
 "upgrade_info_description" = "Táto funkcia je dostupná iba v plnej verzii:";
 "upgrade_sharing_info_text" = "Podporuje Apple Rodinné zdieľanie";
 "upgrade_sharing_info_highlighted_text" = "Apple Rodinné zdieľanie";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Špeciálna ponuka 🌟";
+"upgrade_welcome_offer_title" = "Uvítacia ponuka 🌟";
+"upgrade_early_adopter_offer_title" = "Ponuka pre prvých používateľov 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Získajte plnú verziu za úvodnú cenu!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Ušetrite až %@!";
 "upgrade_discount_montly_subscription_title" = "Ušetrite %@ na mesačnom predplatnom!";
 "upgrade_discount_yearly_subscription_title" = "Ušetrite %@ na ročnom predplatnom!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "Kúpiť";
 "upgrade_subscribe_button" = "Prihlásiť sa na odber";
 "upgrade_free_trial_button" = "Skúste zadarmo";
+"upgrade_continue_for_free_button" = "Pokračovať zadarmo";
+"upgrade_support_development_button" = "Podporiť vývoj";
 "upgrade_restore_button" = "Obnoviť nákupy";
 "upgrade_restore_in_progress_button" = "Čakajte, prosím...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Na tomto zariadení nie sú povolené nákupy.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Skontrolujte spôsob platby a skúste to znova neskôr. Ak chyba pretrváva, kontaktujte podporu.";
 "alert_upgrade_view_purchase_error_network_message" = "Skontrolujte svoje internetové pripojenie a skúste to znova neskôr. Ak chyba pretrváva, kontaktujte podporu.";
+"alert_upgrade_view_early_adopter_offer_title" = "Ponuka pre prvých používateľov";
+"upgrade_early_adopter_offer_message" = "Keďže patríte medzi prvých používateľov, zatiaľ môžete využívať všetky funkcie zadarmo ✨\n\nAk sa vám Budget Flow páči, veľmi ma poteší vaša podpora. Plná verzia je teraz dostupná za zvýhodnenú úvodnú cenu ako jednorazový nákup alebo predplatné.\n\nPomôžete mi tak Budget Flow neustále zlepšovať a ďalej vyvíjať 😊";
 "alert_upgrade_view_load_products_error_message" = "Produkty sa nepodarilo načítať. Skontrolujte internetové pripojenie a skúste to znova neskôr. Ak chyba pretrváva, kontaktujte podporu.";
 
 "alert_upgrade_view_restore_success_title" = "Nákupy obnovené";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Áno, plnú verziu Budget Flow môžete používať na všetkých svojich zariadeniach Apple s rovnakým účtom Apple. Pretože je aplikácia synchronizovaná cez iCloud, môžete medzi svojimi zariadeniami bez problémov prepínať a mať vždy prístup k svojim finančným údajom a nastaveniam.";
 "upgrade_faq_multiple_people_title" = "Môžem použiť plnú verziu s viacerými ľuďmi?";
 "upgrade_faq_multiple_people_value" = "Áno, jednorazový nákup, ako aj predplatné plnej verzie môžete zdieľať až s piatimi ľuďmi v rámci rodinnej skupiny. Stačí zapnúť rodinné zdieľanie v systémových nastaveniach a pozvať ostatných ľudí do skupiny.";
+"upgrade_faq_cross_platform_purchase_title" = "Platí môj nákup pre verzie pre Apple aj Android?";
+"upgrade_faq_cross_platform_purchase_value" = "Jednorazový nákup alebo predplatné zatiaľ platí len v obchode, kde si ho získal, teda v App Store alebo na Google Play. Plánovaná synchronizácia medzi platformami má v budúcnosti umožniť používanie plnej verzie na zariadeniach Apple aj Android s tým istým jednorazovým nákupom alebo predplatným.";
 "upgrade_faq_cancel_subscription_title" = "Ako zruším svoje predplatné?";
 "upgrade_faq_cancel_subscription_value" = "Svoje predplatné môžete kedykoľvek zrušiť pomocou svojho účtu %@ v Predvoľbách systému.";
 "upgrade_faq_subscription_data_loss_title" = "Ak zruším svoje predplatné, stratia sa moje údaje?";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Nová rozpočtová kniha";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Preniesť údaje";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Skopírujú sa účty, kategórie, príjemcovia a štítky. Aktuálne zostatky sa použijú ako počiatočné. Transakcie a rozpočty zostanú v pôvodnej rozpočtovej knihe.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Mena";
+"form_budgetbook_copy_setup_title" = "Účty a základné údaje";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – kópia";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Odstrániť rozpočtovú knihu";

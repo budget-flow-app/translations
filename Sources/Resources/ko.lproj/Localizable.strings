@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "새로운 기능";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "다른 기기에서 Budget Flow 사용하기";
+"join_beta_program_setting" = "베타에 참여";
 "apple_pay_setting" = " Pay 통합";
 "appearance_setting" = "개인 설정";
 "advanced_setting" = "고급 설정";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "초기 사용자";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "미리 알림 활성화 중";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "모든 기능을 사용할 수 있어요";
+"onboarding_early_adopter_view_description" = "Android 버전의 초기 사용자로서 이 기기에서 Budget Flow의 모든 기능을 무료로 이용할 수 있어요.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "새로운 기능";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "정식 버전";
+"upgrade_features_unlocked_title" = "모든 기능을 사용할 수 있어요";
+"upgrade_early_adopter_access_title" = "초기 사용자";
 
 /* Info */
 "upgrade_info_description" = "이 기능은 정식 버전에서만 사용할 수 있습니다.";
 "upgrade_sharing_info_text" = "Apple 가족 공유 지원";
 "upgrade_sharing_info_highlighted_text" = "Apple 가족 공유";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "특별 제안 🌟";
+"upgrade_welcome_offer_title" = "환영 혜택 🌟";
+"upgrade_early_adopter_offer_title" = "초기 사용자 혜택 🌟";
+"upgrade_early_adopter_offer_subtitle" = "출시 기념 가격으로 정식 버전을 이용해 보세요!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "최대 %@까지 절약하세요!";
 "upgrade_discount_montly_subscription_title" = "월간 구독료 %@ 할인!";
 "upgrade_discount_yearly_subscription_title" = "연간 구독 시 %@ 할인을 받으세요!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "구입";
 "upgrade_subscribe_button" = "구독";
 "upgrade_free_trial_button" = "무료 체험";
+"upgrade_continue_for_free_button" = "무료로 계속하기";
+"upgrade_support_development_button" = "개발 지원하기";
 "upgrade_restore_button" = "구매 복원";
 "upgrade_restore_in_progress_button" = "기다려주세요...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "이 장치에서는 구매가 허용되지 않습니다.";
 "alert_upgrade_view_purchase_error_invalid_message" = "결제 방법을 확인하고 나중에 다시 시도하십시오. 오류가 지속되면 지원팀에 문의하십시오.";
 "alert_upgrade_view_purchase_error_network_message" = "인터넷 연결을 확인하고 나중에 다시 시도하십시오. 오류가 지속되면 지원팀에 문의하십시오.";
+"alert_upgrade_view_early_adopter_offer_title" = "초기 사용자 혜택";
+"upgrade_early_adopter_offer_message" = "초기 사용자라면 현재 모든 기능을 무료로 이용할 수 있어요 ✨\n\nBudget Flow가 마음에 든다면 응원해 주시면 정말 기쁠 거예요. 정식 버전은 현재 일회성 구매나 구독으로 할인된 출시 기념 가격에 이용할 수 있어요.\n\n여러분의 응원은 제가 Budget Flow를 꾸준히 개선하고 개발하는 데 도움이 돼요 😊";
 "alert_upgrade_view_load_products_error_message" = "제품을 로드할 수 없습니다. 인터넷 연결을 확인하고 나중에 다시 시도하십시오. 오류가 지속되면 지원팀에 문의하십시오.";
 
 "alert_upgrade_view_restore_success_title" = "구매가 복원됨";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "예, 동일한 Apple 계정으로 모든 Apple 기기에서 전체 버전의 Budget Flow를 사용할 수 있습니다. 앱이 iCloud를 통해 동기화되기 때문에 기기 간에 원활하게 전환하고 항상 재무 데이터와 설정에 액세스할 수 있습니다.";
 "upgrade_faq_multiple_people_title" = "정식 버전을 여러 사람과 함께 사용할 수 있나요?";
 "upgrade_faq_multiple_people_value" = "예, 가족 그룹 내에서 최대 5명까지 정식 버전 구독뿐만 아니라 평생소장 구매를 공유할 수 있습니다. 시스템 설정에서 가족 공유를 켜고 추가하기만 하면 됩니다. 다른 사람들을 그룹에 초대합니다.";
+"upgrade_faq_cross_platform_purchase_title" = "구매한 항목은 Apple 버전과 Android 버전 모두에 적용되나요?";
+"upgrade_faq_cross_platform_purchase_value" = "현재 일회성 구매나 구독은 결제한 스토어(App Store 또는 Google Play)에서만 유효해요. 앞으로 플랫폼 간 동기화 기능을 통해 동일한 일회성 구매나 구독으로 Apple과 Android 기기에서 모두 정식 버전을 사용할 수 있도록 할 예정이에요.";
 "upgrade_faq_cancel_subscription_title" = "내 구독을 어떻게 취소합니까?";
 "upgrade_faq_cancel_subscription_value" = "시스템 환경설정에서 %@ 계정을 사용하여 언제든지 구독을 취소할 수 있습니다.";
 "upgrade_faq_subscription_data_loss_title" = "구독을 취소하면 데이터가 손실되나요?";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "새 가계장부";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "설정 복사";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "계좌, 카테고리, 거래처 및 태그를 복사합니다. 현재 계좌 잔액이 시작 잔액으로 설정됩니다. 거래와 예산은 원래 가계부에 남습니다.";
+
 /* Items */
 "form_budgetbook_currency_title" = "통화";
+"form_budgetbook_copy_setup_title" = "계좌 및 기본 데이터";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ 사본";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "가계장부 삭제";

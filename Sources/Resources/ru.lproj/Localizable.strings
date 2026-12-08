@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Новые функции";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow на других устройствах";
+"join_beta_program_setting" = "Присоединиться к бета-тестированию";
 "apple_pay_setting" = " Pay интеграция";
 "appearance_setting" = "Персонализация";
 "advanced_setting" = "Дополнительно";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Ранний пользователь";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Включение напоминаний";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Все функции разблокированы";
+"onboarding_early_adopter_view_description" = "Как один из первых пользователей версии для Android, вы можете бесплатно пользоваться всеми функциями Budget Flow на этом устройстве.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Новые функции";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Полная версия";
+"upgrade_features_unlocked_title" = "Все функции разблокированы";
+"upgrade_early_adopter_access_title" = "Ранний пользователь";
 
 /* Info */
 "upgrade_info_description" = "Эта функция доступна только в полной версии:";
 "upgrade_sharing_info_text" = "Поддерживает семейный доступ Apple";
 "upgrade_sharing_info_highlighted_text" = "Семейный доступ Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Специальное предложение 🌟";
+"upgrade_welcome_offer_title" = "Приветственное предложение 🌟";
+"upgrade_early_adopter_offer_title" = "Предложение для первых пользователей 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Откройте полную версию по стартовой цене!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Сэкономьте до %@!";
 "upgrade_discount_montly_subscription_title" = "Сэкономьте %@ на ежемесячной подписке!";
 "upgrade_discount_yearly_subscription_title" = "Сэкономьте %@ на годовой подписке!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "Купить";
 "upgrade_subscribe_button" = "Подписаться";
 "upgrade_free_trial_button" = "Пробный период";
+"upgrade_continue_for_free_button" = "Продолжить бесплатно";
+"upgrade_support_development_button" = "Поддержать разработку";
 "upgrade_restore_button" = "Восстановить покупки";
 "upgrade_restore_in_progress_button" = "Подождите...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Покупки на этом устройстве запрещены.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Проверьте способ оплаты и повторите попытку позже. Если ошибка повторится, обратитесь в службу поддержки.";
 "alert_upgrade_view_purchase_error_network_message" = "Проверьте подключение к Интернету и повторите попытку позже. Если ошибка повторится, обратитесь в службу поддержки.";
+"alert_upgrade_view_early_adopter_offer_title" = "Предложение для первых пользователей";
+"upgrade_early_adopter_offer_message" = "Вы в числе первых пользователей Budget Flow, поэтому пока можете бесплатно пользоваться всеми функциями ✨\n\nЕсли вам нравится Budget Flow, я буду очень рад вашей поддержке. Полная версия сейчас доступна по сниженной стартовой цене при разовой покупке или оформлении подписки.\n\nТак вы помогаете мне и дальше улучшать и развивать Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Не удалось загрузить продукты. Проверьте подключение к Интернету и повторите попытку позже. Если ошибка повторится, обратитесь в службу поддержки";
 
 "alert_upgrade_view_restore_success_title" = "Покупки восстановлены";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Да, вы можете использовать полную версию Budget Flow на всех своих устройствах Apple с одной и той же учетной записью Apple. Поскольку приложение синхронизируется через iCloud, вы можете легко переключаться между своими устройствами и всегда иметь доступ к своим финансовым данным и настройкам.";
 "upgrade_faq_multiple_people_title" = "Могу ли я использовать полную версию с несколькими людьми?";
 "upgrade_faq_multiple_people_value" = "Да, вы можете поделиться разовой покупкой, а также подпиской на полную версию с пятью людьми в семейной группе. Все, что вам нужно сделать, это включить семейный доступ в настройках системы и пригласить других людей в группу.";
+"upgrade_faq_cross_platform_purchase_title" = "Действует ли моя покупка и в версии для Apple, и в версии для Android?";
+"upgrade_faq_cross_platform_purchase_value" = "Разовая покупка или подписка пока действует только в том магазине, где она оформлена, — в App Store или Google Play. В рамках запланированной синхронизации между платформами в будущем планируется открыть доступ к полной версии на устройствах Apple и Android по одной и той же разовой покупке или подписке.";
 "upgrade_faq_cancel_subscription_title" = "Как отменить подписку?";
 "upgrade_faq_cancel_subscription_value" = "Вы можете отменить подписку в любое время, используя свою учетную запись %@ в Системных настройках.";
 "upgrade_faq_subscription_data_loss_title" = "Мои данные будут потеряны, если я отменю подписку?";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Новая книга бюджета";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Копировать данные";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Копируются счета, категории, получатели и теги. Текущие остатки становятся начальными. Операции и бюджеты остаются в исходной книге.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Валюта";
+"form_budgetbook_copy_setup_title" = "Счета и основные данные";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Копия «%@»";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Удалить книгу бюджета";

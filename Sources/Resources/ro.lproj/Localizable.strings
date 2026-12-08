@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Funcții noi";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow pe alte dispozitive";
+"join_beta_program_setting" = "Participă la programul beta";
 "apple_pay_setting" = " Pay integrare";
 "appearance_setting" = "Personalizare";
 "advanced_setting" = "Setări avansate";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Utilizator timpuriu";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Se activează mementourile";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Toate funcțiile sunt deblocate";
+"onboarding_early_adopter_view_description" = "Fiind printre primii utilizatori ai versiunii pentru Android, poți folosi gratuit toate funcțiile Budget Flow pe acest dispozitiv.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Funcții noi";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Versiune completă";
+"upgrade_features_unlocked_title" = "Toate funcțiile sunt deblocate";
+"upgrade_early_adopter_access_title" = "Utilizator timpuriu";
 
 /* Info */
 "upgrade_info_description" = "Această caracteristică este disponibilă numai în versiunea completă:";
 "upgrade_sharing_info_text" = "Acceptă Partajarea Familială Apple";
 "upgrade_sharing_info_highlighted_text" = "Partajarea Familială Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Ofertă specială 🌟";
+"upgrade_welcome_offer_title" = "Ofertă de bun venit 🌟";
+"upgrade_early_adopter_offer_title" = "Ofertă pentru utilizatorii timpurii 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Deblochează versiunea completă la prețul de lansare!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Economisiți până la %@!";
 "upgrade_discount_montly_subscription_title" = "Economisiți %@ la abonamentul lunar!";
 "upgrade_discount_yearly_subscription_title" = "Economisiți %@ la abonamentul anual!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "Cumpărare";
 "upgrade_subscribe_button" = "Abonare";
 "upgrade_free_trial_button" = "Probă gratuită";
+"upgrade_continue_for_free_button" = "Continuă gratuit";
+"upgrade_support_development_button" = "Susține dezvoltarea";
 "upgrade_restore_button" = "Restabiliți achizițiile";
 "upgrade_restore_in_progress_button" = "Vă rugăm să așteptați...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Achizițiile nu sunt permise pe acest dispozitiv.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Verificați metoda de plată și încercați din nou mai târziu. Dacă eroarea persistă, contactați asistența.";
 "alert_upgrade_view_purchase_error_network_message" = "Verificați-vă conexiunea la internet și încercați din nou mai târziu. Dacă eroarea persistă, contactați asistența.";
+"alert_upgrade_view_early_adopter_offer_title" = "Ofertă pentru utilizatorii timpurii";
+"upgrade_early_adopter_offer_message" = "Fiind printre primii utilizatori, poți folosi deocamdată toate funcțiile gratuit ✨\n\nDacă îți place Budget Flow, m-aș bucura mult de sprijinul tău. Versiunea completă este disponibilă acum la un preț de lansare redus, printr-o achiziție unică sau un abonament.\n\nAstfel, mă ajuți să îmbunătățesc și să dezvolt în continuare Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Produsele nu au putut fi încărcate. Verificați-vă conexiunea la internet și încercați din nou mai târziu. Dacă eroarea persistă, contactați asistența.";
 
 "alert_upgrade_view_restore_success_title" = "Achiziții restaurate";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Da, puteți utiliza versiunea completă a Budget Flow pe toate dispozitivele Apple cu același ID Apple. Deoarece aplicația este sincronizată prin iCloud, puteți comuta fără probleme între dispozitive și aveți întotdeauna acces la datele dvs. financiare și setări.";
 "upgrade_faq_multiple_people_title" = "Pot folosi versiunea completă cu mai multe persoane?";
 "upgrade_faq_multiple_people_value" = "Da, puteți partaja achiziția unică, precum și abonamentul versiunii complete cu până la cinci persoane dintr-un grup de familie. Tot ce trebuie să faceți este să activați partajarea în familie în setările sistemului și să invitați celelalte persoane în grup.";
+"upgrade_faq_cross_platform_purchase_title" = "Achiziția mea este valabilă atât pentru versiunea Apple, cât și pentru cea de Android?";
+"upgrade_faq_cross_platform_purchase_value" = "Achiziția unică sau abonamentul sunt valabile momentan doar în magazinul în care le-ai cumpărat, fie App Store, fie Google Play. Sincronizarea între platforme este planificată astfel încât pe viitor să poți folosi versiunea completă pe dispozitive Apple și Android cu aceeași achiziție unică sau cu același abonament.";
 "upgrade_faq_cancel_subscription_title" = "Cum îmi anulez abonamentul?";
 "upgrade_faq_cancel_subscription_value" = "Puteți anula oricând abonamentul folosind ID-ul %@ din Preferințe de sistem.";
 "upgrade_faq_subscription_data_loss_title" = "Se vor pierde datele mele dacă îmi anulez abonamentul?";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Carte nouă de buget";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Copiază datele";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Copiază conturile, categoriile, beneficiarii și etichetele. Soldurile curente devin solduri inițiale. Tranzacțiile și bugetele rămân în registrul original.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Moneda";
+"form_budgetbook_copy_setup_title" = "Conturi și date de bază";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Copie a %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Ștergeți cartea bugetului";

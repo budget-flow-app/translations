@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "คุณสมบัติใหม่";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "Budget Flow บนอุปกรณ์อื่น";
+"join_beta_program_setting" = "เข้าร่วมการทดสอบเบต้า";
 "apple_pay_setting" = " Pay การรวมระบบ";
 "appearance_setting" = "การตั้งค่าส่วนบุคคล";
 "advanced_setting" = "การตั้งค่าขั้นสูง";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "ผู้ใช้กลุ่มแรก";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "กำลังเปิดใช้การเตือน";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "ปลดล็อกทุกฟีเจอร์แล้ว";
+"onboarding_early_adopter_view_description" = "ในฐานะผู้ใช้กลุ่มแรกของเวอร์ชัน Android คุณสามารถใช้ฟีเจอร์ทั้งหมดของ Budget Flow ได้ฟรีบนอุปกรณ์นี้";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "คุณสมบัติใหม่";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "เวอร์ชันเต็ม";
+"upgrade_features_unlocked_title" = "ปลดล็อกทุกฟีเจอร์แล้ว";
+"upgrade_early_adopter_access_title" = "ผู้ใช้กลุ่มแรก";
 
 /* Info */
 "upgrade_info_description" = "คุณสมบัตินี้มีเฉพาะในเวอร์ชันเต็มเท่านั้น:";
 "upgrade_sharing_info_text" = "รองรับการแชร์ในครอบครัวของ Apple";
 "upgrade_sharing_info_highlighted_text" = "การแชร์ในครอบครัวของ Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "ข้อเสนอพิเศษ 🌟";
+"upgrade_welcome_offer_title" = "ข้อเสนอต้อนรับ 🌟";
+"upgrade_early_adopter_offer_title" = "ข้อเสนอสำหรับผู้ใช้กลุ่มแรก 🌟";
+"upgrade_early_adopter_offer_subtitle" = "ปลดล็อกเวอร์ชันเต็มในราคาเปิดตัว!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "ประหยัดได้ถึง %@!";
 "upgrade_discount_montly_subscription_title" = "ประหยัด %@ ในการสมัครสมาชิกรายเดือน!";
 "upgrade_discount_yearly_subscription_title" = "ประหยัด %@ ในการสมัครสมาชิกรายปี!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "ซื้อ";
 "upgrade_subscribe_button" = "สมัครสมาชิก";
 "upgrade_free_trial_button" = "ทดลองใช้งานฟรี";
+"upgrade_continue_for_free_button" = "ใช้งานฟรีต่อ";
+"upgrade_support_development_button" = "สนับสนุนการพัฒนา";
 "upgrade_restore_button" = "กู้คืนการซื้อ";
 "upgrade_restore_in_progress_button" = "โปรดรอสักครู่...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "ไม่อนุญาตให้ซื้อบนอุปกรณ์นี้";
 "alert_upgrade_view_purchase_error_invalid_message" = "ตรวจสอบวิธีการชำระเงินของคุณแล้วลองอีกครั้งในภายหลัง หากข้อผิดพลาดยังคงอยู่ โปรดติดต่อฝ่ายสนับสนุน";
 "alert_upgrade_view_purchase_error_network_message" = "ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณแล้วลองอีกครั้งในภายหลัง หากข้อผิดพลาดยังคงอยู่ โปรดติดต่อฝ่ายสนับสนุน";
+"alert_upgrade_view_early_adopter_offer_title" = "ข้อเสนอสำหรับผู้ใช้กลุ่มแรก";
+"upgrade_early_adopter_offer_message" = "ในฐานะผู้ใช้กลุ่มแรก ตอนนี้คุณสามารถใช้งานทุกฟีเจอร์ได้ฟรี ✨\n\nถ้าคุณชอบ Budget Flow ผมจะดีใจมากหากคุณสนับสนุน ตอนนี้เวอร์ชันเต็มมีราคาเปิดตัวแบบลดราคา ทั้งสำหรับการซื้อครั้งเดียวและการสมัครสมาชิก\n\nการสนับสนุนของคุณช่วยให้ผมปรับปรุงและพัฒนา Budget Flow ต่อไปได้ 😊";
 "alert_upgrade_view_load_products_error_message" = "ไม่สามารถโหลดผลิตภัณฑ์ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณแล้วลองอีกครั้งในภายหลัง หากข้อผิดพลาดยังคงอยู่ โปรดติดต่อฝ่ายสนับสนุน";
 
 "alert_upgrade_view_restore_success_title" = "กู้คืนการซื้อแล้ว";
@@ -1188,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "ใช่ คุณสามารถใช้ Budget Flow เวอร์ชันเต็มบนอุปกรณ์ Apple ทั้งหมดของคุณด้วย บัญชี Apple เดียวกันได้ เนื่องจากแอปเชื่อมข้อมูลผ่าน iCloud คุณจึงสามารถสลับไปมาระหว่างอุปกรณ์ของคุณได้อย่างราบรื่นและเข้าถึงข้อมูลทางการเงินของคุณได้ตลอดเวลา และการตั้งค่า";
 "upgrade_faq_multiple_people_title" = "ฉันสามารถใช้เวอร์ชันเต็มกับหลายคนได้หรือไม่";
 "upgrade_faq_multiple_people_value" = "ใช่ คุณสามารถแชร์การซื้อครั้งเดียวและการสมัครรับข้อมูลเวอร์ชันเต็มกับสมาชิกในครอบครัวได้สูงสุดห้าคน สิ่งที่คุณต้องทำคือเปิดใช้การแชร์กันในครอบครัวในการตั้งค่าระบบและเพิ่ม คนอื่นเชิญเข้ากลุ่ม";
+"upgrade_faq_cross_platform_purchase_title" = "การซื้อของฉันใช้ได้กับทั้งเวอร์ชัน Apple และ Android ไหม";
+"upgrade_faq_cross_platform_purchase_value" = "ตอนนี้การซื้อแบบครั้งเดียวหรือการสมัครสมาชิกจะใช้ได้เฉพาะในร้านค้าที่คุณซื้อ ไม่ว่าจะเป็น App Store หรือ Google Play ในอนาคต มีแผนให้คุณใช้การซื้อแบบครั้งเดียวหรือการสมัครสมาชิกเดียวกันเพื่อปลดล็อกเวอร์ชันเต็มบนอุปกรณ์ Apple และ Android ผ่านฟีเจอร์ซิงค์ข้ามแพลตฟอร์ม";
 "upgrade_faq_cancel_subscription_title" = "ฉันจะยกเลิกการสมัครของฉันได้อย่างไร";
 "upgrade_faq_cancel_subscription_value" = "คุณสามารถยกเลิกการสมัครรับข้อมูลของคุณได้ตลอดเวลาโดยใช้ บัญชี %@ ของคุณในการตั้งค่าระบบ";
 "upgrade_faq_subscription_data_loss_title" = "ข้อมูลของฉันจะสูญหายหรือไม่หากฉันยกเลิกการสมัคร";
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "สมุดงบประมาณใหม่";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "คัดลอกข้อมูล";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "คัดลอกบัญชี หมวดหมู่ ผู้รับเงิน และแท็ก โดยใช้ยอดคงเหลือปัจจุบันเป็นยอดยกมา รายการและงบประมาณจะอยู่ในสมุดงบประมาณเดิม";
+
 /* Items */
 "form_budgetbook_currency_title" = "สกุลเงิน";
+"form_budgetbook_copy_setup_title" = "บัญชีและข้อมูลพื้นฐาน";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "สำเนาของ %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "ลบสมุดงบประมาณ";

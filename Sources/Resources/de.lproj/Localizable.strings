@@ -609,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Neue Funktionen";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "Budget Flow für weitere Geräte";
+"join_beta_program_setting" = "An der Beta teilnehmen";
 "apple_pay_setting" = " Pay Integration";
 "appearance_setting" = "Personalisierung";
 "advanced_setting" = "Weitere Einstellungen";
@@ -632,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "Vollversion";
+"contact_developer_mail_subject_early_adopter" = "Early Adopter";
 
 
 /* MARK: - Appearance Settings View */
@@ -1030,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Erinnerungen werden aktiviert";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Alle Funktionen sind freigeschaltet";
+"onboarding_early_adopter_view_description" = "Als Early Adopter der Android-Version kannst du alle Funktionen von Budget Flow auf diesem Gerät kostenlos nutzen.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Neue Funktionen";
@@ -1042,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Vollversion";
+"upgrade_features_unlocked_title" = "Alle Funktionen sind freigeschaltet";
+"upgrade_early_adopter_access_title" = "Early Adopter";
 
 /* Info */
 "upgrade_info_description" = "Diese Funktion ist nur in der Vollversion verfügbar:";
 "upgrade_sharing_info_text" = "Unterstützt die Apple Familienfreigabe";
 "upgrade_sharing_info_highlighted_text" = "Apple Familienfreigabe";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Sonderangebot 🌟";
+"upgrade_welcome_offer_title" = "Willkommensangebot 🌟";
+"upgrade_early_adopter_offer_title" = "Early-Adopter-Angebot 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Schalte die Vollversion zum Einstiegspreis frei!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Spare bis zu %@!";
 "upgrade_discount_montly_subscription_title" = "Spare %@ beim Monatsabo!";
 "upgrade_discount_yearly_subscription_title" = "Spare %@ beim Jahresabo!";
@@ -1137,6 +1151,8 @@
 "upgrade_purchase_button" = "Kaufen";
 "upgrade_subscribe_button" = "Abonnieren";
 "upgrade_free_trial_button" = "Gratis Testen";
+"upgrade_continue_for_free_button" = "Kostenlos fortfahren";
+"upgrade_support_development_button" = "Entwicklung unterstützen";
 "upgrade_restore_button" = "Käufe wiederherstellen";
 "upgrade_restore_in_progress_button" = "Bitte warten...";
 
@@ -1155,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Käufe sind auf diesem Gerät nicht erlaubt.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Überprüfe deine Zahlungsmethode und versuche es später noch einmal. Wenn der Fehler weiterhin auftritt, wende dich bitte an den Support.";
 "alert_upgrade_view_purchase_error_network_message" = "Überprüfe deine Internetverbindung und versuche es später noch einmal. Wenn der Fehler weiterhin auftritt, wende dich bitte an den Support.";
+"alert_upgrade_view_early_adopter_offer_title" = "Early-Adopter-Angebot";
+"upgrade_early_adopter_offer_message" = "Als Early Adopter kannst du derzeit alle Funktionen kostenlos nutzen ✨\n\nWenn dir Budget Flow gefällt, würde ich mich sehr über deine Unterstützung freuen. Die Vollversion ist aktuell zum vergünstigten Einstiegspreis als Einmalkauf oder Abo erhältlich.\n\nDamit hilfst du mir, Budget Flow kontinuierlich zu verbessern und weiterzuentwickeln 😊";
 "alert_upgrade_view_load_products_error_message" = "Die Produkte konnten nicht geladen werden. Überprüfe deine Internetverbindung und versuche es später noch einmal. Wenn der Fehler weiterhin auftritt, wende dich bitte an den Support.";
 
 "alert_upgrade_view_restore_success_title" = "Käufe wiederhergestellt";
@@ -1178,24 +1196,26 @@
 "upgrade_faq_developer_title" = "Wer hat die App entwickelt?";
 "upgrade_faq_developer_value" = "Budget Flow wird als Indie-App vollständig von mir, Fabian Hasse, entworfen, entwickelt und gepflegt. Ich bin Softwareentwickler mit über 10 Jahren Erfahrung und arbeite mit viel Leidenschaft daran, die beste Haushaltsbuch-App für dich zu entwickeln.";
 "upgrade_faq_free_use_title" = "Kann die App auch kostenlos verwendet werden?";
-"upgrade_faq_free_use_value" = "Ja, du kannst die grundlegenden Funktionen der App, wie das Anlegen von Transaktionen, völlig kostenlos nutzen.\n\nZusätzlich bietet die App eine Testphase für die Vollversion an, damit du sie im Vorfeld ausprobieren kannst, bevor du dich für den Kauf oder ein Abonnement der Vollversion entscheidest.";
+"upgrade_faq_free_use_value" = "Ja, du kannst die grundlegenden Funktionen der App, wie das Anlegen von Transaktionen, völlig kostenlos nutzen.\n\nZusätzlich bietet die App eine Testphase für die Vollversion an, damit du sie im Vorfeld ausprobieren kannst, bevor du dich für einen Einmalkauf oder ein Abo entscheidest.";
 "upgrade_faq_security_title" = "Sind meine Daten geschützt?";
 "upgrade_faq_security_value" = "Deine Finanzen sind privat, und das soll auch so bleiben. Daher werden deine Daten ausschließlich auf deinem Gerät gespeichert.";
 "upgrade_faq_security_value_icloud_suffix" = " oder (optional) in deiner persönlichen iCloud.";
-"upgrade_faq_why_subscription_title" = "Warum wird die Vollversion primär als ein Abonnement angeboten?";
+"upgrade_faq_why_subscription_title" = "Warum wird die Vollversion primär als Abo angeboten?";
 "upgrade_faq_why_subscription_value" = "Budget Flow wird laufend weiterentwickelt, verbessert und an neue Betriebssystemversionen angepasst. Ein Abo hilft dabei, diese Arbeit langfristig zu finanzieren und dir regelmäßig Updates, neue Funktionen und guten Support zu bieten.\n\nWenn du keine Abos magst, kannst du die Vollversion alternativ auch einmalig kaufen. Der Einmalkauf ist bewusst höher angesetzt, weil er alle zukünftigen Updates und Support ohne weitere Zahlungen abdeckt.\n\nDu kannst die Vollversion vorher kostenlos testen und dein Abo jederzeit kündigen. Wenn dir Budget Flow gefällt, unterstützt du mit deinem Kauf die unabhängige Weiterentwicklung der App.";
 "upgrade_faq_multiple_devices_title" = "Kann ich die Vollversion auf mehreren Geräten verwenden?";
 "upgrade_faq_multiple_devices_value" = "Ja, du kannst die Vollversion von Budget Flow auf all deinen Apple-Geräten mit demselben Apple Account verwenden. Da die App über iCloud synchronisiert wird, kannst du nahtlos zwischen deinen Geräten wechseln und hast immer Zugriff auf deine Finanzdaten und Einstellungen.";
 "upgrade_faq_multiple_people_title" = "Kann ich die Vollversion mit mehreren Personen nutzen?";
-"upgrade_faq_multiple_people_value" = "Ja, du kannst sowohl den Einmalkauf als auch das Abonnement der Vollversion mit bis zu fünf Personen innerhalb einer Familiengruppe teilen. Dafür musst du nur die Familienfreigabe in den Systemeinstellungen aktivieren und die anderen Personen zu der Gruppe einladen.";
-"upgrade_faq_cancel_subscription_title" = "Wie kann ich mein Abonnement kündigen?";
-"upgrade_faq_cancel_subscription_value" = "Du kannst dein Abonnement jederzeit über deinen %@ Account in den Systemeinstellungen kündigen.";
-"upgrade_faq_subscription_data_loss_title" = "Gehen meine Daten verloren, wenn ich mein Abonnement kündige?";
+"upgrade_faq_multiple_people_value" = "Ja, du kannst sowohl den Einmalkauf als auch das Abo der Vollversion mit bis zu fünf Personen innerhalb einer Familiengruppe teilen. Dafür musst du nur die Familienfreigabe in den Systemeinstellungen aktivieren und die anderen Personen zu der Gruppe einladen.";
+"upgrade_faq_cross_platform_purchase_title" = "Gilt mein Kauf für die Apple- und die Android-Version?";
+"upgrade_faq_cross_platform_purchase_value" = "Dein Einmalkauf oder Abo gilt derzeit nur im jeweiligen Store, also im App Store oder bei Google Play. Im Rahmen der plattformübergreifenden Synchronisierung ist zukünftig geplant, dass du die Vollversion mit demselben Einmalkauf oder Abo auf Apple und Android nutzen kannst.";
+"upgrade_faq_cancel_subscription_title" = "Wie kann ich mein Abo kündigen?";
+"upgrade_faq_cancel_subscription_value" = "Du kannst dein Abo jederzeit über deinen %@ Account in den Systemeinstellungen kündigen.";
+"upgrade_faq_subscription_data_loss_title" = "Gehen meine Daten verloren, wenn ich mein Abo kündige?";
 "upgrade_faq_subscription_data_loss_value" = "Nein. Alles, was du während deiner Vollversion-Nutzung erstellt hast, bleibt erhalten, wenn du zur kostenlosen Variante zurückkehrst.";
 "upgrade_faq_refund_title" = "Wie kann ich eine Rückerstattung erhalten?";
 "upgrade_faq_refund_value" = "Über den %1$@ getätigte Zahlungen können nur von %2$@ zurückerstattet werden. Um eine Rückerstattung zu erhalten, musst du dich innerhalb von 14 Tagen nach dem Kauf an den %2$@ Support wenden.";
-"upgrade_faq_switch_plan_title" = "Ist es möglich, nachträglich von einem Abonnement auf den Einmalkauf umzusteigen?";
-"upgrade_faq_switch_plan_value" = "Ja, du kannst jederzeit von einem aktiven Abonnement zu dem Einmalkauf wechseln, indem du das entsprechende Produkt in der App erwirbst. Vergiss aber bitte nicht, dein vorheriges Abonnement danach zu kündigen, damit du nicht mehrfach bezahlst.";
+"upgrade_faq_switch_plan_title" = "Ist es möglich, nachträglich von einem Abo auf den Einmalkauf umzusteigen?";
+"upgrade_faq_switch_plan_value" = "Ja, du kannst jederzeit von einem aktiven Abo zum Einmalkauf wechseln, indem du das entsprechende Produkt in der App erwirbst. Vergiss aber bitte nicht, dein vorheriges Abo danach zu kündigen, damit du nicht mehrfach bezahlst.";
 
 
 /* MARK: - User Feedback */
@@ -1493,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Neues Haushaltsbuch";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Übernehmen";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Übernimmt Konten, Kategorien, Zahlungsempfänger und Tags. Die aktuellen Kontostände werden als Anfangssalden eingetragen. Buchungen und Budgets bleiben im ursprünglichen Haushaltsbuch.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Währung";
+"form_budgetbook_copy_setup_title" = "Konten und Stammdaten";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – Kopie";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Haushaltsbuch löschen";
