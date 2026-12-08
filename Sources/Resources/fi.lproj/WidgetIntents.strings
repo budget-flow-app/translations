@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "On ${count} vaihtoehtoa, jotka vastaavat 'kuluvaa vuotta'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Viimeistele päivitys avaamalla Budget Flow kerran ja suorita sitten tämä pikakomento uudelleen.";
+
 /* Types */
 "PrcHew" = "Budjettikirja";
 "RfTeQa" = "Tili";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Pitäisikö tapahtuma sisällyttää tilastoihin?";
 "zZSQvt" = "Mitä budjettikirjaa tulisi käyttää?";
 "Y5Nex5" = "Mitä tiliä tulisi käyttää?";
+"tFc3Pa" = "Miltä tililtä haluat siirtää rahaa?";
+"tTc3Pa" = "Mille tilille haluat siirtää rahaa?";
 "0HLNLH" = "Mitä luokkaa tulisi käyttää?";
 "wqsAJE" = "Mikä maksunsaaja pitäisi määrittää?";
 "X8ocGF" = "Mitä tunnisteita tulisi käyttää?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Toista";
 "aXdf7M" = "Budjettikirja";
 "ozYI0G" = "Tili";
+"bF7F2a" = "Lähettäjä";
+"bF7T2a" = "Vastaanottaja";
 "tBBc2U" = "Luokka";
 "8zofwJ" = "Maksunsaaja";
 "QLnzaL" = "Tunnisteet";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Tulot";
 "KDwsQL" = "Kulu";
+"bF7T3r" = "Siirto";
 
 "EmPlTq" = "Ei koskaan";
 "yNgckQ" = "Päivittäin";

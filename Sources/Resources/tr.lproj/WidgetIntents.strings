@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "'Cari yıl' ile eşleşen ${count} seçenek var.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Güncellemeyi tamamlamak için Budget Flow’u bir kez aç, ardından bu kestirmeyi tekrar çalıştır.";
+
 /* Types */
 "PrcHew" = "Bütçe Defteri";
 "RfTeQa" = "Hesap";
@@ -159,6 +162,8 @@
 "lTy5qN" = "İşlem istatistiklere dahil edilmeli mi?";
 "zZSQvt" = "Hangi bütçe defteri kullanılmalı?";
 "Y5Nex5" = "Hangi hesap kullanılmalı?";
+"tFc3Pa" = "Hangi hesaptan para aktarmak istiyorsun?";
+"tTc3Pa" = "Hangi hesaba para aktarmak istiyorsun?";
 "0HLNLH" = "Hangi kategori kullanılmalı?";
 "wqsAJE" = "Hangi alacaklı atanmalı?";
 "X8ocGF" = "Hangi etiketler kullanılmalı?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Tekrarla";
 "aXdf7M" = "Bütçe Defteri";
 "ozYI0G" = "Hesap";
+"bF7F2a" = "Kaynak hesap";
+"bF7T2a" = "Hedef hesap";
 "tBBc2U" = "Kategori";
 "8zofwJ" = "Alacaklı";
 "QLnzaL" = "Etiketler";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Gelir";
 "KDwsQL" = "Gider";
+"bF7T3r" = "Aktar";
 
 "EmPlTq" = "Asla";
 "yNgckQ" = "Günlük";

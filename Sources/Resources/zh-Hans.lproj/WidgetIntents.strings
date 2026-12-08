@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "有 ${count} 个选项与'本年'匹配";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "请先打开一次 Budget Flow 以完成更新，然后重新运行此快捷指令。";
+
 /* Types */
 "PrcHew" = "预算账本";
 "RfTeQa" = "账户";
@@ -159,6 +162,8 @@
 "lTy5qN" = "该交易是否应纳入统计？";
 "zZSQvt" = "应使用哪个预算账本？";
 "Y5Nex5" = "应使用哪个账户？";
+"tFc3Pa" = "你想从哪个账户转出？";
+"tTc3Pa" = "你想转入哪个账户？";
 "0HLNLH" = "应使用哪个分类？";
 "wqsAJE" = "应指定哪个收款人？";
 "X8ocGF" = "应该使用哪些标签？";
@@ -180,6 +185,8 @@
 "v08W8X" = "重复";
 "aXdf7M" = "预算账本";
 "ozYI0G" = "账户";
+"bF7F2a" = "来自";
+"bF7T2a" = "到";
 "tBBc2U" = "分类";
 "8zofwJ" = "收款人";
 "QLnzaL" = "标签";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "收入";
 "KDwsQL" = "支出";
+"bF7T3r" = "转账";
 
 "EmPlTq" = "从不";
 "yNgckQ" = "每天";

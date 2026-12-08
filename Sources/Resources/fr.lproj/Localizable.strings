@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Somme";
 "total_sum_title" = "Somme totale";
+
 "recurring_transactions_title" = "Récurrent";
 "upcoming_transactions_title" = "Planifié";
 "reminded_transactions_title" = "Avec rappel";
+
+"budget_transactions_available_subtitle" = "%@ disponibles sur %@";
+"budget_transactions_exceeded_subtitle" = "Budget dépassé de %@ (plafond de %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Description";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Nouvelles fonctionnalités";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow sur d’autres appareils";
+"join_beta_program_setting" = "Participer à la bêta";
 "apple_pay_setting" = " Pay intégration";
 "appearance_setting" = "Personnalisation";
 "advanced_setting" = "Plus de réglages";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Premier utilisateur";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Réseau";
 "cloud_setting_network_status_success_value" = "Connexion Internet disponible";
 "cloud_setting_network_status_error_value" = "Pas de connexion Internet";
+
 "cloud_setting_account_status_title" = "Compte iCloud";
 "cloud_setting_account_status_success_value" = "Connecté à iCloud";
 "cloud_setting_account_status_error_value" = "Non connecté à iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Mode économie d’énergie";
 "cloud_setting_low_power_mode_status_enabled_value" = "Activé (la synchronisation peut être en pause)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Désactivé";
+
 "cloud_setting_upload_status_title" = "Dernier envoi";
 "cloud_setting_download_status_title" = "Dernier téléchargement";
+
 "cloud_setting_number_of_transactions_title" = "Transactions";
-"cloud_setting_number_of_transactions_value" = "Sur l'appareil : %d\nDans iCloud : %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Veuillez patienter...";
+"cloud_setting_number_of_transactions_on_device_value" = "Sur l'appareil : %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "Dans iCloud : %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Mis à jour : %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Erreur";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Recompter les transactions";
 "import_from_cloud_button" = "Télécharger depuis iCloud";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Activation des rappels";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Toutes les fonctionnalités sont débloquées";
+"onboarding_early_adopter_view_description" = "Comme tu fais partie des premiers utilisateurs de la version Android, tu peux utiliser gratuitement toutes les fonctionnalités de Budget Flow sur cet appareil.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Nouvelles fonctionnalités";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Version complète";
+"upgrade_features_unlocked_title" = "Toutes les fonctionnalités sont débloquées";
+"upgrade_early_adopter_access_title" = "Premier utilisateur";
 
 /* Info */
 "upgrade_info_description" = "Cette fonctionnalité n'est disponible que dans la version complète:";
 "upgrade_sharing_info_text" = "Compatible avec le partage familial Apple";
 "upgrade_sharing_info_highlighted_text" = "partage familial Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Offre spéciale 🌟";
+"upgrade_welcome_offer_title" = "Offre de bienvenue 🌟";
+"upgrade_early_adopter_offer_title" = "Offre de lancement 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Débloquez la version complète au tarif de lancement !";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Économisez jusqu'à %@ !";
 "upgrade_discount_montly_subscription_title" = "Économisez %@ sur l'abonnement mensuel !";
 "upgrade_discount_yearly_subscription_title" = "Économisez %@ sur l'abonnement annuel !";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Acheter";
 "upgrade_subscribe_button" = "S'abonner";
 "upgrade_free_trial_button" = "Essai gratuit";
+"upgrade_continue_for_free_button" = "Continuer gratuitement";
+"upgrade_support_development_button" = "Soutenir le développement";
 "upgrade_restore_button" = "Restaurer les achats";
 "upgrade_restore_in_progress_button" = "Veuillez patienter...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Les achats ne sont pas autorisés sur cet appareil.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Vérifiez votre mode de paiement et réessayez plus tard. Si l'erreur persiste, veuillez contacter l'assistance.";
 "alert_upgrade_view_purchase_error_network_message" = "Vérifiez votre connexion Internet et réessayez plus tard. Si l'erreur persiste, veuillez contacter l'assistance.";
+"alert_upgrade_view_early_adopter_offer_title" = "Offre de lancement";
+"upgrade_early_adopter_offer_message" = "Vous faites partie des premiers utilisateurs et pouvez pour l’instant utiliser toutes les fonctionnalités gratuitement ✨\n\nSi Budget Flow vous plaît, votre soutien me ferait très plaisir. La version complète est actuellement proposée à un tarif de lancement réduit, en achat unique ou par abonnement.\n\nVous m’aidez ainsi à continuer d’améliorer et de développer Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Les produits n'ont pas pu être chargés. Vérifiez votre connexion Internet et réessayez plus tard. Si l'erreur persiste, veuillez contacter l'assistance.";
 
 "alert_upgrade_view_restore_success_title" = "Achats restaurés";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Oui, vous pouvez utiliser la version complète de Budget Flow sur tous vos appareils Apple avec le même identifiant Apple. Étant donné que l'app est synchronisée via iCloud, vous pouvez facilement basculer entre vos appareils et avoir toujours accès à vos données financières et réglages.";
 "upgrade_faq_multiple_people_title" = "Puis-je utiliser la version complète avec plusieurs personnes ?";
 "upgrade_faq_multiple_people_value" = "Oui, vous pouvez partager l'achat unique ainsi que l'abonnement de la version complète avec jusqu'à cinq personnes au sein d'un groupe familial. Il vous suffit d'activer le partage familial dans les réglages système et d'ajouter les autres personnes du groupe à inviter.";
+"upgrade_faq_cross_platform_purchase_title" = "Mon achat est-il valable pour les versions Apple et Android ?";
+"upgrade_faq_cross_platform_purchase_value" = "Ton achat unique ou ton abonnement est pour l’instant lié à la boutique où tu l’as souscrit, l’App Store ou Google Play. Il est prévu que la synchronisation multiplateforme te permette à terme d’utiliser la version complète sur tes appareils Apple et Android avec le même achat unique ou abonnement.";
 "upgrade_faq_cancel_subscription_title" = "Comment puis-je annuler mon abonnement ?";
 "upgrade_faq_cancel_subscription_value" = "Vous pouvez annuler votre abonnement à tout moment en utilisant votre identifiant %@ dans les Préférences Système.";
 "upgrade_faq_subscription_data_loss_title" = "Mes données seront-elles perdues si j'annule mon abonnement ?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Nouveau livre budgétaire";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Copier les données";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Les comptes, catégories, bénéficiaires et étiquettes sont copiés. Les soldes actuels deviennent les soldes initiaux. Les transactions et les budgets restent dans le livre de budget d’origine.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Devise";
+"form_budgetbook_copy_setup_title" = "Comptes et données de base";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Copie de %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Supprimer le livre budgétaire";

@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Summa";
 "total_sum_title" = "Kokonaissumma";
+
 "recurring_transactions_title" = "Toistuva";
 "upcoming_transactions_title" = "Suunniteltu";
 "reminded_transactions_title" = "Muistutuksen kanssa";
+
+"budget_transactions_available_subtitle" = "%@ / %@ käytettävissä";
+"budget_transactions_exceeded_subtitle" = "Budjetti ylitetty %@:lla (raja %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Kuvaus";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Uudet ominaisuudet";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow muille laitteille";
+"join_beta_program_setting" = "Liity beetaversioon";
 "apple_pay_setting" = " Pay integrointi";
 "appearance_setting" = "Personointi";
 "advanced_setting" = "Lisäasetukset";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Varhainen käyttäjä";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Verkko";
 "cloud_setting_network_status_success_value" = "Internet-yhteys käytettävissä";
 "cloud_setting_network_status_error_value" = "Ei internet-yhteyttä";
+
 "cloud_setting_account_status_title" = "iCloud-tili";
 "cloud_setting_account_status_success_value" = "Kirjautunut iCloudiin";
 "cloud_setting_account_status_error_value" = "Ei kirjautunut iCloudiin";
+
 "cloud_setting_low_power_mode_status_title" = "Virransäästötila";
 "cloud_setting_low_power_mode_status_enabled_value" = "Käytössä (synkronointi saattaa olla keskeytetty)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Pois käytöstä";
+
 "cloud_setting_upload_status_title" = "Viimeksi lähetetty";
 "cloud_setting_download_status_title" = "Viimeksi ladattu";
+
 "cloud_setting_number_of_transactions_title" = "Tapahtumat";
-"cloud_setting_number_of_transactions_value" = "Laitteessa: %d\niCloudissa: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Odota...";
+"cloud_setting_number_of_transactions_on_device_value" = "Laitteessa: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "iCloudissa: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Päivitetty: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Virhe";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Laske tapahtumat uudelleen";
 "import_from_cloud_button" = "Lataa iCloudista";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Muistutuksia aktivoidaan";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Kaikki ominaisuudet ovat käytössä";
+"onboarding_early_adopter_view_description" = "Android-version ensikäyttäjänä voit käyttää kaikkia Budget Flown ominaisuuksia ilmaiseksi tällä laitteella.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Uudet ominaisuudet";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Täysi versio";
+"upgrade_features_unlocked_title" = "Kaikki ominaisuudet ovat käytössä";
+"upgrade_early_adopter_access_title" = "Varhainen käyttäjä";
 
 /* Info */
 "upgrade_info_description" = "Tämä ominaisuus on saatavilla vain täysversiossa:";
 "upgrade_sharing_info_text" = "Yhteensopiva Applen perhejako-toiminnon kanssa";
 "upgrade_sharing_info_highlighted_text" = "Applen perhejako";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Erikoistarjous 🌟";
+"upgrade_welcome_offer_title" = "Tervetulotarjous 🌟";
+"upgrade_early_adopter_offer_title" = "Tarjous varhaisille käyttäjille 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Hanki täysversio tutustumishintaan!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Säästä jopa %@!";
 "upgrade_discount_montly_subscription_title" = "Säästä %@ kuukausitilauksesta!";
 "upgrade_discount_yearly_subscription_title" = "Säästä %@ vuositilauksesta!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Osta";
 "upgrade_subscribe_button" = "Tilaa";
 "upgrade_free_trial_button" = "Ilmainen kokeilu";
+"upgrade_continue_for_free_button" = "Jatka maksutta";
+"upgrade_support_development_button" = "Tue kehitystä";
 "upgrade_restore_button" = "Palauta ostokset";
 "upgrade_restore_in_progress_button" = "Odota...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Ostokset eivät ole sallittuja tällä laitteella.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Tarkista maksutapasi ja yritä myöhemmin uudelleen. Jos virhe jatkuu, ota yhteyttä tukeen.";
 "alert_upgrade_view_purchase_error_network_message" = "Tarkista Internet-yhteytesi ja yritä myöhemmin uudelleen. Jos virhe jatkuu, ota yhteyttä tukeen.";
+"alert_upgrade_view_early_adopter_offer_title" = "Tarjous varhaisille käyttäjille";
+"upgrade_early_adopter_offer_message" = "Yhtenä ensimmäisistä käyttäjistä voit tällä hetkellä käyttää kaikkia ominaisuuksia maksutta ✨\n\nJos pidät Budget Flowsta, olisin todella iloinen tuestasi. Täysversio on tällä hetkellä saatavilla alennettuun tutustumishintaan joko kertaostoksena tai tilauksena.\n\nNäin autat minua parantamaan ja kehittämään Budget Flowta jatkuvasti 😊";
 "alert_upgrade_view_load_products_error_message" = "Tuotteita ei voitu ladata. Tarkista Internet-yhteytesi ja yritä myöhemmin uudelleen. Jos virhe jatkuu, ota yhteyttä tukeen.";
 
 "alert_upgrade_view_restore_success_title" = "Ostokset palautettu";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Kyllä, voit käyttää Budget Flow'n täyttä versiota kaikissa Apple-laitteissasi samalla Apple-tilillä. Koska sovellus synkronoidaan iCloudin kautta, voit vaihtaa saumattomasti laitteidesi välillä ja saada aina pääsyn taloustietoihisi ja asetuksiisi.";
 "upgrade_faq_multiple_people_title" = "Voinko käyttää täyttä versiota useiden ihmisten kanssa?";
 "upgrade_faq_multiple_people_value" = "Kyllä, voit jakaa kertaostoksen sekä täysversion tilauksen jopa viiden henkilön kanssa perheryhmässä. Ota perhejako käyttöön järjestelmäasetuksissa ja kutsu muut henkilöt ryhmään.";
+"upgrade_faq_cross_platform_purchase_title" = "Onko ostokseni voimassa sekä Apple- että Android-versiossa?";
+"upgrade_faq_cross_platform_purchase_value" = "Kertaostos tai tilaus on tällä hetkellä sidottu kauppaan, josta hankit sen, eli App Storeen tai Google Playhin. Suunnitteilla olevan alustojen välisen synkronoinnin tavoitteena on, että voit jatkossa käyttää täysversiota sekä Apple- että Android-laitteilla samalla kertaostoksella tai tilauksella.";
 "upgrade_faq_cancel_subscription_title" = "Kuinka peruutan tilaukseni?";
 "upgrade_faq_cancel_subscription_value" = "Voit peruuttaa tilauksesi milloin tahansa käyttämällä %@-tiliäsi Järjestelmäasetuksissa.";
 "upgrade_faq_subscription_data_loss_title" = "Menetänkö tietoni, jos peruutan tilaukseni?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Uusi budjettikirja";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Kopioi tiedot";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Tilit, kategoriat, maksunsaajat ja tunnisteet kopioidaan. Nykyisistä saldoista tulee alkusaldot. Tapahtumat ja budjetit jäävät alkuperäiseen budjettikirjaan.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Valuutta";
+"form_budgetbook_copy_setup_title" = "Tilit ja perustiedot";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – kopio";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Poista budjettikirja";

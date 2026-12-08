@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Součet";
 "total_sum_title" = "Celkový součet";
+
 "recurring_transactions_title" = "Opakující se";
 "upcoming_transactions_title" = "Plánováno";
 "reminded_transactions_title" = "S připomenutím";
+
+"budget_transactions_available_subtitle" = "%@ z %@ k dispozici";
+"budget_transactions_exceeded_subtitle" = "Rozpočet překročen o %@ (limit %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Popis";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Nové funkce";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow pro další zařízení";
+"join_beta_program_setting" = "Zapojit se do betaverze";
 "apple_pay_setting" = " Pay integrace";
 "appearance_setting" = "Přizpůsobení";
 "advanced_setting" = "Pokročilá nastavení";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "První uživatel";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Síť";
 "cloud_setting_network_status_success_value" = "Připojení k internetu dostupné";
 "cloud_setting_network_status_error_value" = "Žádné připojení k internetu";
+
 "cloud_setting_account_status_title" = "Účet iCloud";
 "cloud_setting_account_status_success_value" = "Přihlášeno do iCloudu";
 "cloud_setting_account_status_error_value" = "Nepřihlášeno do iCloudu";
+
 "cloud_setting_low_power_mode_status_title" = "Režim nízké spotřeby";
 "cloud_setting_low_power_mode_status_enabled_value" = "Zapnuto (synchronizace může být pozastavena)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Vypnuto";
+
 "cloud_setting_upload_status_title" = "Naposledy nahráno";
 "cloud_setting_download_status_title" = "Naposledy staženo";
+
 "cloud_setting_number_of_transactions_title" = "Transakce";
-"cloud_setting_number_of_transactions_value" = "Na zařízení: %d\nV iCloudu: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Čekejte prosím...";
+"cloud_setting_number_of_transactions_on_device_value" = "Na zařízení: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "V iCloudu: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Stav k: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Chyba";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Přepočítat transakce";
 "import_from_cloud_button" = "Stáhnout z iCloudu";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Aktivují se připomínky";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Všechny funkce jsou odemčené";
+"onboarding_early_adopter_view_description" = "Jako jeden z prvních uživatelů verze pro Android můžeš na tomto zařízení zdarma používat všechny funkce Budget Flow.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Nové funkce";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Plná verze";
+"upgrade_features_unlocked_title" = "Všechny funkce jsou odemčené";
+"upgrade_early_adopter_access_title" = "První uživatel";
 
 /* Info */
 "upgrade_info_description" = "Tato funkce je dostupná pouze v plné verzi:";
 "upgrade_sharing_info_text" = "Podporuje Apple Rodinné sdílení";
 "upgrade_sharing_info_highlighted_text" = "Apple Rodinné sdílení";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Speciální nabídka 🌟";
+"upgrade_welcome_offer_title" = "Uvítací nabídka 🌟";
+"upgrade_early_adopter_offer_title" = "Nabídka pro první uživatele 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Získejte plnou verzi za zaváděcí cenu!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Ušetřete až %@!";
 "upgrade_discount_montly_subscription_title" = "Ušetřete %@ na měsíčním předplatném!";
 "upgrade_discount_yearly_subscription_title" = "Ušetřete %@ na ročním předplatném!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Koupit";
 "upgrade_subscribe_button" = "Předplatit";
 "upgrade_free_trial_button" = "Test zdarma";
+"upgrade_continue_for_free_button" = "Pokračovat zdarma";
+"upgrade_support_development_button" = "Podpořit vývoj";
 "upgrade_restore_button" = "Obnovit nákupy";
 "upgrade_restore_in_progress_button" = "Čekejte prosím...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Na tomto zařízení nejsou povoleny nákupy.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Zkontrolujte způsob platby a zkuste to znovu později. Pokud chyba přetrvává, kontaktujte podporu.";
 "alert_upgrade_view_purchase_error_network_message" = "Zkontrolujte připojení k internetu a zkuste to znovu později. Pokud chyba přetrvává, kontaktujte podporu.";
+"alert_upgrade_view_early_adopter_offer_title" = "Nabídka pro první uživatele";
+"upgrade_early_adopter_offer_message" = "Jako jeden z prvních uživatelů můžete nyní využívat všechny funkce zdarma ✨\n\nPokud se vám Budget Flow líbí, budu moc rád za vaši podporu. Plná verze je nyní dostupná za zvýhodněnou zaváděcí cenu jako jednorázový nákup nebo předplatné.\n\nPomůžete mi tak Budget Flow neustále zlepšovat a dál rozvíjet 😊";
 "alert_upgrade_view_load_products_error_message" = "Produkty nelze načíst. Zkontrolujte připojení k internetu a zkuste to znovu později. Pokud chyba přetrvává, kontaktujte podporu.";
 
 "alert_upgrade_view_restore_success_title" = "Nákupy obnoveny";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Ano, plnou verzi Budget Flow můžete používat na všech svých Apple zařízeních se stejným účtem Apple. Protože je aplikace synchronizována přes iCloud, můžete bez problémů přepínat mezi svými zařízeními a mít vždy přístup ke svým finančním údajům a nastavení.";
 "upgrade_faq_multiple_people_title" = "Mohu používat plnou verzi pro více lidí?";
 "upgrade_faq_multiple_people_value" = "Ano, jednorázový nákup i předplatné plné verze můžete sdílet až s pěti lidmi v rámci rodinné skupiny. Jediné, co musíte udělat, je zapnout rodinné sdílení v nastavení systému a pozvat ostatní lidi do skupiny.";
+"upgrade_faq_cross_platform_purchase_title" = "Platí můj nákup pro verzi pro Apple i Android?";
+"upgrade_faq_cross_platform_purchase_value" = "Jednorázový nákup nebo předplatné zatím platí jen v obchodě, kde jste ho pořídili, tedy v App Storu nebo na Google Play. Plánovaná synchronizace mezi platformami má v budoucnu umožnit přístup k plné verzi na zařízeních Apple i Android s jedním nákupem nebo předplatným.";
 "upgrade_faq_cancel_subscription_title" = "Jak zruším své předplatné?";
 "upgrade_faq_cancel_subscription_value" = "Své předplatné můžete kdykoli zrušit pomocí svého účtu %@ v Předvolbách systému.";
 "upgrade_faq_subscription_data_loss_title" = "Budou při zrušení předplatného ztracena má data?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Nová rozpočtová kniha";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Přenést";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Zkopírují se účty, kategorie, příjemci a štítky. Aktuální zůstatky se nastaví jako počáteční. Transakce a rozpočty zůstanou v původní rozpočtové knize.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Měna";
+"form_budgetbook_copy_setup_title" = "Účty a základní údaje";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – kopie";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Smazat rozpočtovou knihu";

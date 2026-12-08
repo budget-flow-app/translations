@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Hay ${count} opciones que coinciden con 'año actual'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Abre Budget Flow una vez para completar la actualización y vuelve a ejecutar este atajo.";
+
 /* Types */
 "PrcHew" = "Libro de presupuesto";
 "RfTeQa" = "Cuenta";
@@ -159,6 +162,8 @@
 "lTy5qN" = "¿La transacción debe incluirse en las estadísticas?";
 "zZSQvt" = "¿Qué libro de presupuesto se debe utilizar?";
 "Y5Nex5" = "¿Qué cuenta se debe usar?";
+"tFc3Pa" = "¿Desde qué cuenta quieres hacer la transferencia?";
+"tTc3Pa" = "¿A qué cuenta quieres hacer la transferencia?";
 "0HLNLH" = "¿Qué categoría debe utilizarse?";
 "wqsAJE" = "¿Qué beneficiario debe asignarse?";
 "X8ocGF" = "¿Qué etiquetas se deben utilizar?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Repetir";
 "aXdf7M" = "Libro de presupuesto";
 "ozYI0G" = "Cuenta";
+"bF7F2a" = "De";
+"bF7T2a" = "Para";
 "tBBc2U" = "Categoría";
 "8zofwJ" = "Beneficiario";
 "QLnzaL" = "Etiquetas";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Ingresos";
 "KDwsQL" = "Gastos";
+"bF7T3r" = "Transferencia";
 
 "EmPlTq" = "Nunca";
 "yNgckQ" = "Diariamente";

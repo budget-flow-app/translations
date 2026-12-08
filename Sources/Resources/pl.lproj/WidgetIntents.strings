@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Istnieje ${count} opcji pasujących do 'bieżącego roku'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Otwórz raz aplikację Budget Flow, aby dokończyć aktualizację, a następnie uruchom ponownie ten skrót.";
+
 /* Types */
 "PrcHew" = "Księga budżetowa";
 "RfTeQa" = "Konto";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Czy transakcja powinna być uwzględniana w statystykach?";
 "zZSQvt" = "Której księgi budżetowej należy użyć?";
 "Y5Nex5" = "Którego konta należy użyć?";
+"tFc3Pa" = "Z którego konta chcesz przelać środki?";
+"tTc3Pa" = "Na które konto chcesz przelać środki?";
 "0HLNLH" = "Której kategorii należy użyć?";
 "wqsAJE" = "Którego odbiorcę należy przypisać?";
 "X8ocGF" = "Które tagi powinny być używane?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Powtórz";
 "aXdf7M" = "Księga budżetowa";
 "ozYI0G" = "Konto";
+"bF7F2a" = "Od";
+"bF7T2a" = "Do";
 "tBBc2U" = "Kategoria";
 "8zofwJ" = "Odbiorca płatności";
 "QLnzaL" = "Tagi";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Dochód";
 "KDwsQL" = "Wydatek";
+"bF7T3r" = "Przelew";
 
 "EmPlTq" = "Nigdy";
 "yNgckQ" = "Codziennie";

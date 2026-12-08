@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Existuje ${count} možností zodpovedajúcich 'aktuálnemu roku'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Raz otvorte Budget Flow, aby ste dokončili aktualizáciu, a potom znova spustite túto skratku.";
+
 /* Types */
 "PrcHew" = "Kniha rozpočtu";
 "RfTeQa" = "Účet";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Má byť transakcia zahrnutá do štatistiky?";
 "zZSQvt" = "Ktorá rozpočtová kniha sa má použiť?";
 "Y5Nex5" = "Ktorý účet by sa mal použiť?";
+"tFc3Pa" = "Z ktorého účtu chceš peniaze previesť?";
+"tTc3Pa" = "Na ktorý účet chceš peniaze previesť?";
 "0HLNLH" = "Ktorá kategória by sa mala použiť?";
 "wqsAJE" = "Ktorý príjemca by mal byť priradený?";
 "X8ocGF" = "Ktoré značky by sa mali použiť?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Opakovať";
 "aXdf7M" = "Kniha rozpočtu";
 "ozYI0G" = "Účet";
+"bF7F2a" = "Od";
+"bF7T2a" = "Komu";
 "tBBc2U" = "Kategória";
 "8zofwJ" = "Príjemca platby";
 "QLnzaL" = "Značky";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Príjem";
 "KDwsQL" = "Výdavky";
+"bF7T3r" = "Prevod";
 
 "EmPlTq" = "Nikdy";
 "yNgckQ" = "Denne";

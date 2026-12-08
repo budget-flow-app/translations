@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "合計";
 "total_sum_title" = "合計金額";
+
 "recurring_transactions_title" = "定期的";
 "upcoming_transactions_title" = "計画中";
 "reminded_transactions_title" = "リマインダー付き";
+
+"budget_transactions_available_subtitle" = "残り%@（予算%@）";
+"budget_transactions_exceeded_subtitle" = "%@超過（予算%@）";
 
 /* Info */
 "recurring_transactions_info_title" = "説明";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "新機能";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "ほかのデバイスでBudget Flowを使う";
+"join_beta_program_setting" = "ベータ版に参加";
 "apple_pay_setting" = " Pay 統合";
 "appearance_setting" = "パーソナライゼーション";
 "advanced_setting" = "詳細設定";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "初期ユーザー";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "ネットワーク";
 "cloud_setting_network_status_success_value" = "インターネット接続が利用可能";
 "cloud_setting_network_status_error_value" = "インターネット接続がありません";
+
 "cloud_setting_account_status_title" = "iCloud アカウント";
 "cloud_setting_account_status_success_value" = "iCloud にサインイン済み";
 "cloud_setting_account_status_error_value" = "iCloud にサインインしていません";
+
 "cloud_setting_low_power_mode_status_title" = "低電力モード";
 "cloud_setting_low_power_mode_status_enabled_value" = "有効（同期が一時停止する場合があります）";
 "cloud_setting_low_power_mode_status_disabled_value" = "無効";
+
 "cloud_setting_upload_status_title" = "最終アップロード";
 "cloud_setting_download_status_title" = "最終ダウンロード";
+
 "cloud_setting_number_of_transactions_title" = "トランザクション";
-"cloud_setting_number_of_transactions_value" = "デバイス上: %d\niCloud 内: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "お待ちください...";
+"cloud_setting_number_of_transactions_on_device_value" = "デバイス上: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "iCloud 内: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "更新日時：%1$@ %2$@";
 "cloud_setting_number_of_transactions_error_title" = "エラー";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "取引を再集計";
 "import_from_cloud_button" = "iCloudからダウンロード";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "リマインダーを有効化中";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "すべての機能をご利用いただけます";
+"onboarding_early_adopter_view_description" = "Android版の早期ユーザーとして、このデバイスでBudget Flowのすべての機能を無料でご利用いただけます。";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "新機能";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "フルバージョン";
+"upgrade_features_unlocked_title" = "すべての機能をご利用いただけます";
+"upgrade_early_adopter_access_title" = "初期ユーザー";
 
 /* Info */
 "upgrade_info_description" = "この機能はフルバージョンでのみ利用可能です:";
 "upgrade_sharing_info_text" = "Appleのファミリー共有に対応";
 "upgrade_sharing_info_highlighted_text" = "Appleのファミリー共有";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "特別オファー 🌟";
+"upgrade_welcome_offer_title" = "ウェルカムオファー 🌟";
+"upgrade_early_adopter_offer_title" = "初期ユーザー向けオファー 🌟";
+"upgrade_early_adopter_offer_subtitle" = "特別価格で完全版をご購入いただけます！";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "最大 %@ 割引!";
 "upgrade_discount_montly_subscription_title" = "月額サブスクリプションが %@ 割引!";
 "upgrade_discount_yearly_subscription_title" = "年間サブスクリプションが %@ 節約!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "購入";
 "upgrade_subscribe_button" = "購読";
 "upgrade_free_trial_button" = "無料トライアル";
+"upgrade_continue_for_free_button" = "無料で続ける";
+"upgrade_support_development_button" = "開発を支援する";
 "upgrade_restore_button" = "購入を復元";
 "upgrade_restore_in_progress_button" = "お待ちください...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "このデバイスでは購入が許可されていません。";
 "alert_upgrade_view_purchase_error_invalid_message" = "お支払い方法を確認し、後でもう一度お試しください。エラーが解決しない場合は、サポートにお問い合わせください。";
 "alert_upgrade_view_purchase_error_network_message" = "インターネット接続を確認し、後でもう一度お試しください。エラーが解決しない場合は、サポートにお問い合わせください。";
+"alert_upgrade_view_early_adopter_offer_title" = "初期ユーザー向けオファー";
+"upgrade_early_adopter_offer_message" = "早期ユーザーの方は、現在すべての機能を無料でご利用いただけます ✨\n\nBudget Flow を気に入っていただけたら、応援してくださるととてもうれしいです。完全版は現在、買い切り購入とサブスクリプションのどちらも、リリース記念の割引価格でご利用いただけます。\n\n皆さんの応援が Budget Flow の継続的な改善と開発の支えになります 😊";
 "alert_upgrade_view_load_products_error_message" = "購入を読み込めませんでした。インターネット接続を確認して、後でもう一度お試しください。エラーが解決しない場合は、サポートにお問い合わせください。";
 
 "alert_upgrade_view_restore_success_title" = "購入が復元されました";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "はい、同じ Apple Account を持つすべての Apple デバイスで Budget Flow のフルバージョンを使用できます。アプリは iCloud 経由で同期されているため、デバイス間をシームレスに切り替えて、財務データと設定に常にアクセスできます。";
 "upgrade_faq_multiple_people_title" = "フルバージョンを複数人で使用できますか?";
 "upgrade_faq_multiple_people_value" = "はい、一度限りの購入と完全版のサブスクリプションをファミリー グループ内の最大 5 人と共有できます。システム設定でファミリー共有をオンにして追加するだけです。他の人をグループに招待します。";
+"upgrade_faq_cross_platform_purchase_title" = "購入はApple版とAndroid版の両方に適用されますか？";
+"upgrade_faq_cross_platform_purchase_value" = "現在、買い切り購入やサブスクリプションは、購入したストア（App StoreまたはGoogle Play）でのみ有効です。プラットフォーム間の同期機能の一環として、今後は同じ買い切り購入やサブスクリプションで、AppleとAndroidの両方のデバイスから完全版を使えるようにする予定です。";
 "upgrade_faq_cancel_subscription_title" = "サブスクリプションをキャンセルするにはどうすればよいですか?";
 "upgrade_faq_cancel_subscription_value" = "システム環境設定で %@ Account を使用していつでもサブスクリプションをキャンセルできます。";
 "upgrade_faq_subscription_data_loss_title" = "サブスクリプションをキャンセルするとデータは失われますか?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "新しい予算書";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "設定をコピー";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "口座、カテゴリ、取引先、タグをコピーします。現在の口座残高は開始残高になります。取引と予算は元の家計簿に残ります。";
+
 /* Items */
 "form_budgetbook_currency_title" = "通貨";
+"form_budgetbook_copy_setup_title" = "口座と基本データ";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@のコピー";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "帳簿を削除";

@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Hi ha ${count} opcions que coincideixen amb 'any actual'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Obre Budget Flow una vegada per completar l’actualització i torna a executar aquesta drecera.";
+
 /* Types */
 "PrcHew" = "Llibre de pressupost";
 "RfTeQa" = "Compte";
@@ -159,6 +162,8 @@
 "lTy5qN" = "La transacció s'ha d'incloure a les estadístiques?";
 "zZSQvt" = "Quin llibre de pressupost s'ha d'utilitzar?";
 "Y5Nex5" = "Quin compte s'ha d'utilitzar?";
+"tFc3Pa" = "Des de quin compte vols fer la transferència?";
+"tTc3Pa" = "A quin compte vols fer la transferència?";
 "0HLNLH" = "Quina categoria s'ha d'utilitzar?";
 "wqsAJE" = "Quin beneficiari s'ha d'assignar?";
 "X8ocGF" = "Quines etiquetes s'han d'utilitzar?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Repetir";
 "aXdf7M" = "Llibre de pressupost";
 "ozYI0G" = "Compte";
+"bF7F2a" = "De";
+"bF7T2a" = "Per a";
 "tBBc2U" = "Categoria";
 "8zofwJ" = "Beneficiari";
 "QLnzaL" = "Etiquetes";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Ingressos";
 "KDwsQL" = "Despeses";
+"bF7T3r" = "Transferència";
 
 "EmPlTq" = "Mai";
 "yNgckQ" = "Diàriament";

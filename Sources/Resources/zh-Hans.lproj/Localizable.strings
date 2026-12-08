@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "总计";
 "total_sum_title" = "总和";
+
 "recurring_transactions_title" = "定期";
 "upcoming_transactions_title" = "计划中";
 "reminded_transactions_title" = "带提醒";
+
+"budget_transactions_available_subtitle" = "剩余 %@，预算 %@";
+"budget_transactions_exceeded_subtitle" = "超出预算 %@（预算 %@）";
 
 /* Info */
 "recurring_transactions_info_title" = "描述";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "新功能";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "在其他设备上使用 Budget Flow";
+"join_beta_program_setting" = "加入 Beta 测试";
 "apple_pay_setting" = " Pay 集成";
 "appearance_setting" = "个性化";
 "advanced_setting" = "高级设置";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "早期用户";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "网络";
 "cloud_setting_network_status_success_value" = "可用的互联网连接";
 "cloud_setting_network_status_error_value" = "没有互联网连接";
+
 "cloud_setting_account_status_title" = "iCloud 账户";
 "cloud_setting_account_status_success_value" = "已登录 iCloud";
 "cloud_setting_account_status_error_value" = "未登录 iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "低电量模式";
 "cloud_setting_low_power_mode_status_enabled_value" = "已启用（同步可能暂停）";
 "cloud_setting_low_power_mode_status_disabled_value" = "已停用";
+
 "cloud_setting_upload_status_title" = "上次上传";
 "cloud_setting_download_status_title" = "上次下载";
+
 "cloud_setting_number_of_transactions_title" = "交易";
-"cloud_setting_number_of_transactions_value" = "在设备上：%d\n在 iCloud 中：%d";
-"cloud_setting_number_of_transactions_in_progress_title" = "请稍候...";
+"cloud_setting_number_of_transactions_on_device_value" = "在设备上：%@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "在 iCloud 中：%@";
+"cloud_setting_number_of_transactions_as_of_value" = "更新于：%1$@ %2$@";
 "cloud_setting_number_of_transactions_error_title" = "错误";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "重新统计交易";
 "import_from_cloud_button" = "从 iCloud 下载";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "正在启用提醒";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "所有功能均已解锁";
+"onboarding_early_adopter_view_description" = "作为 Android 版的早期用户，你可以在这台设备上免费使用 Budget Flow 的所有功能。";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "新功能";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "完整版";
+"upgrade_features_unlocked_title" = "所有功能均已解锁";
+"upgrade_early_adopter_access_title" = "早期用户";
 
 /* Info */
 "upgrade_info_description" = "以下功能仅在完整版中可用：";
 "upgrade_sharing_info_text" = "支持 Apple 家庭共享";
 "upgrade_sharing_info_highlighted_text" = "Apple 家庭共享";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "特别优惠 🌟";
+"upgrade_welcome_offer_title" = "新人优惠 🌟";
+"upgrade_early_adopter_offer_title" = "早期用户优惠 🌟";
+"upgrade_early_adopter_offer_subtitle" = "以首发价解锁完整版！";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "最高节省 %@！";
 "upgrade_discount_montly_subscription_title" = "月订阅节省 %@！";
 "upgrade_discount_yearly_subscription_title" = "年订阅节省 %@！";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "购买";
 "upgrade_subscribe_button" = "订阅";
 "upgrade_free_trial_button" = "免费试用";
+"upgrade_continue_for_free_button" = "免费继续";
+"upgrade_support_development_button" = "支持开发";
 "upgrade_restore_button" = "恢复购买";
 "upgrade_restore_in_progress_button" = "请稍候...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "此设备不允许购买";
 "alert_upgrade_view_purchase_error_invalid_message" = "检查您的支付方式并稍后重试。如果问题仍然存在，请联系支持人员。";
 "alert_upgrade_view_purchase_error_network_message" = "检查您的互联网连接并稍后重试。如果问题仍然存在，请联系支持人员。";
+"alert_upgrade_view_early_adopter_offer_title" = "早期用户优惠";
+"upgrade_early_adopter_offer_message" = "作为首批用户，你目前可以免费使用所有功能 ✨\n\n如果你喜欢 Budget Flow，我会很高兴得到你的支持。完整版目前提供首发优惠价，可以一次性购买，也可以订阅。\n\n你的支持能帮助我不断改进和开发 Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "无法加载产品。检查您的互联网连接并稍后重试。如果问题仍然存在，请联系支持人员。";
 
 "alert_upgrade_view_restore_success_title" = "恢复购买";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "是的，您可以在所有登录相同 Apple 账户 的 Apple 设备上使用 Budget Flow 的完整版。因为该应用通过 iCloud 同步，您可以在您的设备之间无缝切换，并随时访问您的财务数据和设置。";
 "upgrade_faq_multiple_people_title" = "我可以与其他人一起使用完整版吗？";
 "upgrade_faq_multiple_people_value" = "是的，您可以在\"家人共享\"中与最多五人共享一次性购买和完整版的订阅。您所需要做的就是在系统设置中打开家庭共享，并将其他人添加进其中";
+"upgrade_faq_cross_platform_purchase_title" = "我的购买同时适用于 Apple 版和 Android 版吗？";
+"upgrade_faq_cross_platform_purchase_value" = "目前，一次性购买或订阅仅在购买时使用的商店有效，也就是 App Store 或 Google Play。未来计划通过跨平台同步功能支持使用同一次性购买或同一订阅，在 Apple 和 Android 设备上解锁完整版。";
 "upgrade_faq_cancel_subscription_title" = "我如何取消我的订阅？";
 "upgrade_faq_cancel_subscription_value" = "您可以随时使用您的 %@ 账户 在系统首选项中取消您的订阅。";
 "upgrade_faq_subscription_data_loss_title" = "如果我取消我的订阅，我的数据会丢失吗？";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "新预算账本";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "复制设置";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "复制账户、类别、交易对象和标签。当前账户余额将用作期初余额。交易和预算保留在原账本中。";
+
 /* Items */
 "form_budgetbook_currency_title" = "货币";
+"form_budgetbook_copy_setup_title" = "账户和基础数据";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@的副本";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "删除预算账本";

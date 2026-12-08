@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Som";
 "total_sum_title" = "Totale som";
+
 "recurring_transactions_title" = "Terugkerend";
 "upcoming_transactions_title" = "Gepland";
 "reminded_transactions_title" = "Met herinnering";
+
+"budget_transactions_available_subtitle" = "%@ van %@ beschikbaar";
+"budget_transactions_exceeded_subtitle" = "%@ boven budget (limiet: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Beschrijving";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Nieuwe functies";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow op andere apparaten";
+"join_beta_program_setting" = "Deelnemen aan de bèta";
 "apple_pay_setting" = " Pay integratie";
 "appearance_setting" = "Personalisatie";
 "advanced_setting" = "Geavanceerde instellingen";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Vroege gebruiker";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Netwerk";
 "cloud_setting_network_status_success_value" = "Internetverbinding beschikbaar";
 "cloud_setting_network_status_error_value" = "Geen internetverbinding";
+
 "cloud_setting_account_status_title" = "iCloud-account";
 "cloud_setting_account_status_success_value" = "Ingelogd op iCloud";
 "cloud_setting_account_status_error_value" = "Niet ingelogd op iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Energiezuinige modus";
 "cloud_setting_low_power_mode_status_enabled_value" = "Ingeschakeld (Synchronisatie kan gepauzeerd zijn)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Uitgeschakeld";
+
 "cloud_setting_upload_status_title" = "Laatst geüpload";
 "cloud_setting_download_status_title" = "Laatst gedownload";
+
 "cloud_setting_number_of_transactions_title" = "Transacties";
-"cloud_setting_number_of_transactions_value" = "Op apparaat: %d\nIn iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Even geduld...";
+"cloud_setting_number_of_transactions_on_device_value" = "Op apparaat: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "In iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Bijgewerkt: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Fout";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Transacties opnieuw tellen";
 "import_from_cloud_button" = "Download van iCloud";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Herinneringen activeren";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Alle functies zijn ontgrendeld";
+"onboarding_early_adopter_view_description" = "Als een van de eerste gebruikers van de Android-versie kun je alle functies van Budget Flow gratis gebruiken op dit apparaat.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Nieuwe functies";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Volledige versie";
+"upgrade_features_unlocked_title" = "Alle functies zijn ontgrendeld";
+"upgrade_early_adopter_access_title" = "Vroege gebruiker";
 
 /* Info */
 "upgrade_info_description" = "Deze functie is alleen beschikbaar in de volledige versie:";
 "upgrade_sharing_info_text" = "Ondersteunt Apple Delen met gezin";
 "upgrade_sharing_info_highlighted_text" = "Apple Delen met gezin";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Speciale aanbieding 🌟";
+"upgrade_welcome_offer_title" = "Welkomstaanbieding 🌟";
+"upgrade_early_adopter_offer_title" = "Aanbieding voor vroege gebruikers 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Ontgrendel de volledige versie voor de introductieprijs!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Bespaar tot %@!";
 "upgrade_discount_montly_subscription_title" = "Bespaar %@ op het maandabonnement!";
 "upgrade_discount_yearly_subscription_title" = "Bespaar %@ op het jaarabonnement!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Kopen";
 "upgrade_subscribe_button" = "Abonneren";
 "upgrade_free_trial_button" = "Gratis proefversie";
+"upgrade_continue_for_free_button" = "Gratis doorgaan";
+"upgrade_support_development_button" = "Steun de ontwikkeling";
 "upgrade_restore_button" = "Aankopen herstellen";
 "upgrade_restore_in_progress_button" = "Een ogenblik geduld...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Aankopen zijn niet toegestaan ​​op dit apparaat.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Controleer je betaalmethode en probeer het later opnieuw. Als de fout zich blijft voordoen, neem dan contact op met de ondersteuning.";
 "alert_upgrade_view_purchase_error_network_message" = "Controleer je internetverbinding en probeer het later opnieuw. Als de fout zich blijft voordoen, neem dan contact op met de ondersteuning.";
+"alert_upgrade_view_early_adopter_offer_title" = "Aanbieding voor vroege gebruikers";
+"upgrade_early_adopter_offer_message" = "Als een van de eerste gebruikers kun je voorlopig alle functies gratis gebruiken ✨\n\nAls Budget Flow je bevalt, zou ik je steun enorm waarderen. De volledige versie is momenteel voor een verlaagde introductieprijs verkrijgbaar als eenmalige aankoop of abonnement.\n\nZo help je me Budget Flow steeds te verbeteren en verder te ontwikkelen 😊";
 "alert_upgrade_view_load_products_error_message" = "De producten konden niet worden geladen. Controleer je internetverbinding en probeer het later opnieuw. Als de fout zich blijft voordoen, neem dan contact op met de ondersteuning.";
 
 "alert_upgrade_view_restore_success_title" = "Aankopen hersteld";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Ja, je kunt de volledige versie van Budget Flow gebruiken op al je Apple-apparaten met dezelfde Apple account. Omdat de app via iCloud wordt gesynchroniseerd, kun je naadloos schakelen tussen je apparaten en heb je altijd toegang tot je financiële gegevens en instellingen.";
 "upgrade_faq_multiple_people_title" = "Kan ik de volledige versie met meerdere mensen gebruiken?";
 "upgrade_faq_multiple_people_value" = "Ja, je kunt zowel de eenmalige aankoop als het abonnement op de volledige versie delen met maximaal vijf personen binnen een gezinsgroep. Het enige wat je hoeft te doen is delen met gezin inschakelen in de systeeminstellingen en toevoegen de andere mensen voor de groep uitnodigen.";
+"upgrade_faq_cross_platform_purchase_title" = "Geldt mijn aankoop voor zowel de Apple- als de Android-versie?";
+"upgrade_faq_cross_platform_purchase_value" = "Je eenmalige aankoop of abonnement geldt voorlopig alleen in de winkel waar je die hebt afgesloten, de App Store of Google Play. Het plan is om in de toekomst met synchronisatie tussen platforms de volledige versie op Apple- en Android-apparaten beschikbaar te maken met dezelfde eenmalige aankoop of hetzelfde abonnement.";
 "upgrade_faq_cancel_subscription_title" = "Hoe zeg ik mijn abonnement op?";
 "upgrade_faq_cancel_subscription_value" = "Je kunt je abonnement op elk moment annuleren via je %@ account in de systeeminstellingen.";
 "upgrade_faq_subscription_data_loss_title" = "Gaan mijn gegevens verloren als ik mijn abonnement opzeg?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Nieuw budgetboek";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Gegevens overnemen";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Rekeningen, categorieën, begunstigden en tags worden gekopieerd. De huidige saldi worden de beginsaldi. Transacties en budgetten blijven in het oorspronkelijke budgetboek.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Valuta";
+"form_budgetbook_copy_setup_title" = "Rekeningen en basisgegevens";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Kopie van %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Budgetboek verwijderen";

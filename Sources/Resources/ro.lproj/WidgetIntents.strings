@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Există ${count} opțiuni care se potrivesc cu 'anul curent'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Deschide Budget Flow o dată pentru a finaliza actualizarea, apoi rulează din nou această scurtătură.";
+
 /* Types */
 "PrcHew" = "Cartea bugetului";
 "RfTeQa" = "Cont";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Ar trebui ca tranzacția să fie inclusă în statistici?";
 "zZSQvt" = "Ce carte bugetară ar trebui utilizată?";
 "Y5Nex5" = "Ce cont ar trebui utilizat?";
+"tFc3Pa" = "Din ce cont vrei să transferi banii?";
+"tTc3Pa" = "În ce cont vrei să transferi banii?";
 "0HLNLH" = "Ce categorie ar trebui utilizată?";
 "wqsAJE" = "Ce beneficiar ar trebui să fie atribuit?";
 "X8ocGF" = "Ce etichete ar trebui utilizate?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Repetați";
 "aXdf7M" = "Cartea bugetului";
 "ozYI0G" = "Cont";
+"bF7F2a" = "De la";
+"bF7T2a" = "Către";
 "tBBc2U" = "Categorie";
 "8zofwJ" = "Beneficiar";
 "QLnzaL" = "Etichete";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Venit";
 "KDwsQL" = "Cheltuieli";
+"bF7T3r" = "Transfer";
 
 "EmPlTq" = "Niciodată";
 "yNgckQ" = "Zilnic";

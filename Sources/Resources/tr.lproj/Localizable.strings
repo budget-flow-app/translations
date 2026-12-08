@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Toplam";
 "total_sum_title" = "Toplam Toplam";
+
 "recurring_transactions_title" = "Yinelenen";
 "upcoming_transactions_title" = "Planlanan";
 "reminded_transactions_title" = "Hatırlatıcılı";
+
+"budget_transactions_available_subtitle" = "%@ kullanılabilir (bütçe: %@)";
+"budget_transactions_exceeded_subtitle" = "Bütçe %@ aşıldı (limit: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Açıklama";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Yeni Özellikler";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Diğer cihazlarda Budget Flow";
+"join_beta_program_setting" = "Betaya katıl";
 "apple_pay_setting" = " Pay entegrasyon";
 "appearance_setting" = "Kişiselleştirme";
 "advanced_setting" = "Gelişmiş Ayarlar";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Erken kullanıcı";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Ağ";
 "cloud_setting_network_status_success_value" = "İnternet bağlantısı mevcut";
 "cloud_setting_network_status_error_value" = "İnternet bağlantısı yok";
+
 "cloud_setting_account_status_title" = "iCloud Hesabı";
 "cloud_setting_account_status_success_value" = "iCloud'a giriş yapıldı";
 "cloud_setting_account_status_error_value" = "iCloud'a giriş yapılmadı";
+
 "cloud_setting_low_power_mode_status_title" = "Düşük Güç Modu";
 "cloud_setting_low_power_mode_status_enabled_value" = "Etkin (Senkronizasyon duraklatılabilir)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Devre Dışı";
+
 "cloud_setting_upload_status_title" = "Son yüklenen";
 "cloud_setting_download_status_title" = "Son indirilen";
+
 "cloud_setting_number_of_transactions_title" = "İşlemler";
-"cloud_setting_number_of_transactions_value" = "Cihazda: %d\niCloud'da: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Lütfen bekleyin...";
+"cloud_setting_number_of_transactions_on_device_value" = "Cihazda: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "iCloud'da: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Güncellendi: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Hata";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "İşlemleri yeniden say";
 "import_from_cloud_button" = "iCloud'dan indir";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Anımsatıcılar etkinleştiriliyor";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Tüm özelliklerin kilidi açıldı";
+"onboarding_early_adopter_view_description" = "Android sürümünün ilk kullanıcılarından biri olarak Budget Flow’un tüm özelliklerini bu cihazda ücretsiz kullanabilirsin.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Yeni Özellikler";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Tam Sürüm";
+"upgrade_features_unlocked_title" = "Tüm özelliklerin kilidi açıldı";
+"upgrade_early_adopter_access_title" = "Erken kullanıcı";
 
 /* Info */
 "upgrade_info_description" = "Bu özellik yalnızca tam sürümde mevcuttur:";
 "upgrade_sharing_info_text" = "Apple Aile Paylaşımı'nı destekler";
 "upgrade_sharing_info_highlighted_text" = "Apple Aile Paylaşımı";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Özel Teklif 🌟";
+"upgrade_welcome_offer_title" = "Hoş geldin teklifi 🌟";
+"upgrade_early_adopter_offer_title" = "Erken kullanıcı teklifi 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Tam sürümün kilidini tanıtım fiyatıyla aç!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "%@'ye varan indirim kazanın!";
 "upgrade_discount_montly_subscription_title" = "Aylık abonelikte %@ tasarruf edin!";
 "upgrade_discount_yearly_subscription_title" = "Yıllık abonelikte %@ tasarruf edin!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Satın Al";
 "upgrade_subscribe_button" = "Abone Ol";
 "upgrade_free_trial_button" = "Ücretsiz Deneme";
+"upgrade_continue_for_free_button" = "Ücretsiz devam et";
+"upgrade_support_development_button" = "Geliştirmeyi destekle";
 "upgrade_restore_button" = "Satın alınanları geri yükle";
 "upgrade_restore_in_progress_button" = "Lütfen bekleyin...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Bu cihazda satın alma işlemlerine izin verilmez.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Ödeme yönteminizi kontrol edin ve daha sonra tekrar deneyin. Hata devam ederse, lütfen destek ile iletişime geçin.";
 "alert_upgrade_view_purchase_error_network_message" = "İnternet bağlantınızı kontrol edin ve daha sonra tekrar deneyin. Hata devam ederse, lütfen destek ile iletişime geçin.";
+"alert_upgrade_view_early_adopter_offer_title" = "Erken kullanıcı teklifi";
+"upgrade_early_adopter_offer_message" = "İlk kullanıcılardan biri olarak şu anda tüm özellikleri ücretsiz kullanabilirsin ✨\n\nBudget Flow’u beğendiysen desteğin beni çok mutlu eder. Tam sürüm şu anda indirimli tanıtım fiyatıyla tek seferlik satın alım veya abonelik olarak sunuluyor.\n\nBöylece Budget Flow’u sürekli iyileştirmeme ve geliştirmeme yardımcı olursun 😊";
 "alert_upgrade_view_load_products_error_message" = "Ürünler yüklenemedi. İnternet bağlantınızı kontrol edin ve daha sonra tekrar deneyin. Hata devam ederse, lütfen destek ile iletişime geçin.";
 
 "alert_upgrade_view_restore_success_title" = "Satın Alınanlar Geri Yüklendi";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Evet, aynı Apple kimliğine sahip tüm Apple aygıtlarınızda Budget Flow'un tam sürümünü kullanabilirsiniz. Uygulama iCloud üzerinden eşzamanlandığı için, aygıtlarınız arasında sorunsuz bir şekilde geçiş yapabilir ve mali verilerinize her zaman erişebilirsiniz ve ayarlar.";
 "upgrade_faq_multiple_people_title" = "Tam sürümü birden fazla kişiyle kullanabilir miyim?";
 "upgrade_faq_multiple_people_value" = "Evet, tek seferlik satın almanın yanı sıra tam sürüm aboneliğini bir aile grubunda en fazla beş kişiyle paylaşabilirsiniz. Tek yapmanız gereken sistem ayarlarında aile paylaşımını açmak ve eklemek diğer kişileri gruba davet edin.";
+"upgrade_faq_cross_platform_purchase_title" = "Satın alımım hem Apple hem de Android sürümü için geçerli mi?";
+"upgrade_faq_cross_platform_purchase_value" = "Tek seferlik satın alımın veya aboneliğin şu anda yalnızca işlemi yaptığın mağazada, yani App Store’da veya Google Play’de geçerli. İleride platformlar arası senkronizasyonla, aynı tek seferlik satın alım veya abonelikle tam sürümü hem Apple hem de Android cihazlarda kullanabilmen hedefleniyor.";
 "upgrade_faq_cancel_subscription_title" = "Aboneliğimi nasıl iptal edebilirim?";
 "upgrade_faq_cancel_subscription_value" = "Sistem Tercihlerinde %@ Kimliğinizi kullanarak aboneliğinizi istediğiniz zaman iptal edebilirsiniz.";
 "upgrade_faq_subscription_data_loss_title" = "Aboneliğimi iptal edersem verilerim kaybolur mu?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Yeni Bütçe Defteri";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Verileri kopyala";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Hesaplar, kategoriler, alıcılar ve etiketler kopyalanır. Mevcut bakiyeler açılış bakiyesi olarak kullanılır. İşlemler ve bütçeler orijinal bütçe defterinde kalır.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Para Birimi";
+"form_budgetbook_copy_setup_title" = "Hesaplar ve temel veriler";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ kopyası";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Bütçe defterini sil";

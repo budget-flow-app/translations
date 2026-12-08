@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Tổng";
 "total_sum_title" = "Tổng số tiền";
+
 "recurring_transactions_title" = "Định kỳ";
 "upcoming_transactions_title" = "Đã lên kế hoạch";
 "reminded_transactions_title" = "Kèm nhắc nhở";
+
+"budget_transactions_available_subtitle" = "Còn %@ trên tổng số %@";
+"budget_transactions_exceeded_subtitle" = "Vượt ngân sách %@ (giới hạn: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Mô tả";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Tính năng mới";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow trên thiết bị khác";
+"join_beta_program_setting" = "Tham gia chương trình beta";
 "apple_pay_setting" = " Pay tích hợp";
 "appearance_setting" = "Cá nhân hoá";
 "advanced_setting" = "Cài đặt khác";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Người dùng sớm";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Mạng";
 "cloud_setting_network_status_success_value" = "Kết nối Internet có sẵn";
 "cloud_setting_network_status_error_value" = "Không có kết nối Internet";
+
 "cloud_setting_account_status_title" = "Tài khoản iCloud";
 "cloud_setting_account_status_success_value" = "Đã đăng nhập vào iCloud";
 "cloud_setting_account_status_error_value" = "Chưa đăng nhập vào iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Chế độ tiết kiệm pin";
 "cloud_setting_low_power_mode_status_enabled_value" = "Đã bật (Đồng bộ có thể tạm dừng)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Đã tắt";
+
 "cloud_setting_upload_status_title" = "Tải lên lần cuối";
 "cloud_setting_download_status_title" = "Tải xuống lần cuối";
+
 "cloud_setting_number_of_transactions_title" = "Giao dịch";
-"cloud_setting_number_of_transactions_value" = "Trên thiết bị: %d\nTrong iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Vui lòng đợi...";
+"cloud_setting_number_of_transactions_on_device_value" = "Trên thiết bị: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "Trong iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Cập nhật: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Lỗi";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Đếm lại giao dịch";
 "import_from_cloud_button" = "Tải xuống từ iCloud";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Đang kích hoạt lời nhắc";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Tất cả tính năng đã được mở khóa";
+"onboarding_early_adopter_view_description" = "Là một trong những người dùng đầu tiên của phiên bản Android, bạn có thể sử dụng miễn phí tất cả tính năng của Budget Flow trên thiết bị này.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Tính năng mới";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Tài khoản Premium";
+"upgrade_features_unlocked_title" = "Tất cả tính năng đã được mở khóa";
+"upgrade_early_adopter_access_title" = "Người dùng sớm";
 
 /* Info */
 "upgrade_info_description" = "Các tính năng này chỉ có ở Tài khoản Premium";
 "upgrade_sharing_info_text" = "Hỗ trợ Chia sẻ Gia đình của Apple";
 "upgrade_sharing_info_highlighted_text" = "Chia sẻ Gia đình của Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Ưu đãi đặc biệt 🌟";
+"upgrade_welcome_offer_title" = "Ưu đãi chào mừng 🌟";
+"upgrade_early_adopter_offer_title" = "Ưu đãi cho người dùng sớm 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Mở khóa phiên bản đầy đủ với giá ưu đãi ra mắt!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Tiết kiệm đến %@!";
 "upgrade_discount_montly_subscription_title" = "Tiết kiệm %@ khi đăng ký hàng tháng.";
 "upgrade_discount_yearly_subscription_title" = "Tiết kiệm %@ khi đăng ký hàng năm.";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Mua";
 "upgrade_subscribe_button" = "Đăng ký";
 "upgrade_free_trial_button" = "Dùng thử";
+"upgrade_continue_for_free_button" = "Tiếp tục miễn phí";
+"upgrade_support_development_button" = "Ủng hộ phát triển";
 "upgrade_restore_button" = "Khôi phục đăng ký";
 "upgrade_restore_in_progress_button" = "Vui lòng chờ...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Đăng ký không được phép trên thiết bị này.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Hãy kiểm tra phương thức thanh toán của bạn và thử lại sau. Nếu lỗi vẫn tiếp diễn, vui lòng liên hệ với chúng tôi.";
 "alert_upgrade_view_purchase_error_network_message" = "Hãy kiểm tra kết nối Internet của bạn và thử lại sau. Nếu lỗi vẫn tiếp diễn, vui lòng liên hệ với chúng tôi.";
+"alert_upgrade_view_early_adopter_offer_title" = "Ưu đãi cho người dùng sớm";
+"upgrade_early_adopter_offer_message" = "Là một trong những người dùng đầu tiên, hiện tại bạn có thể sử dụng miễn phí tất cả tính năng ✨\n\nNếu bạn thích Budget Flow, mình sẽ rất vui khi nhận được sự ủng hộ của bạn. Phiên bản đầy đủ hiện có giá ưu đãi ra mắt cho cả hình thức mua một lần và đăng ký.\n\nSự ủng hộ của bạn giúp mình không ngừng cải thiện và phát triển Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Không thể tải các đăng ký. Hãy kiểm tra kết nối Internet của bạn và thử lại sau. Nếu lỗi vẫn tiếp diễn, vui lòng liên hệ với chúng tôi.";
 
 "alert_upgrade_view_restore_success_title" = "Khôi phục đăng ký";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Có, bạn có thể sử dụng phiên bản Premium của Budget Flow trên tất cả các thiết bị Apple có cùng ID Apple. Vì ứng dụng được đồng bộ hóa qua iCloud nên bạn có thể tương tác giữa các thiết bị của mình và luôn có quyền truy cập vào dữ liệu cũng như cài đặt tài chính của mình.";
 "upgrade_faq_multiple_people_title" = "Tôi có thể sử dụng phiên bản Premium với nhiều người không?";
 "upgrade_faq_multiple_people_value" = "Có, bạn có thể chia sẻ giao dịch mua một lần cũng như đăng ký phiên bản Premium với tối đa năm người trong một nhóm gia đình. Tất cả những gì bạn phải làm là bật tính năng chia sẻ gia đình trong cài đặt hệ thống và thêm những người khác vào nhóm.";
+"upgrade_faq_cross_platform_purchase_title" = "Giao dịch mua của tôi có áp dụng cho cả phiên bản Apple và Android không?";
+"upgrade_faq_cross_platform_purchase_value" = "Gói mua một lần hoặc gói đăng ký hiện chỉ có hiệu lực tại cửa hàng nơi bạn mua, tức App Store hoặc Google Play. Trong tương lai, tính năng đồng bộ giữa các nền tảng dự kiến sẽ cho phép bạn dùng cùng một gói mua một lần hoặc gói đăng ký để mở khóa phiên bản đầy đủ trên cả thiết bị Apple và Android.";
 "upgrade_faq_cancel_subscription_title" = "Làm cách nào để hủy đăng ký của tôi?";
 "upgrade_faq_cancel_subscription_value" = "Bạn có thể hủy đăng ký của mình bất kỳ lúc nào bằng cách sử dụng ID %1$@ trong ứng dụng Cài đặt của thiết bị %1$@.";
 "upgrade_faq_subscription_data_loss_title" = "Dữ liệu của tôi có bị mất nếu tôi hủy đăng ký không?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Sổ ngân sách mới";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Sao chép dữ liệu";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Sao chép tài khoản, danh mục, bên nhận thanh toán và thẻ. Số dư hiện tại trở thành số dư đầu kỳ. Giao dịch và ngân sách vẫn nằm trong sổ ngân sách ban đầu.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Tiền tệ";
+"form_budgetbook_copy_setup_title" = "Tài khoản và dữ liệu cơ bản";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Bản sao của %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Xóa Sổ ngân sách";

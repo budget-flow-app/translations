@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Сума";
 "total_sum_title" = "Загальна сума";
+
 "recurring_transactions_title" = "Повторювані";
 "upcoming_transactions_title" = "Заплановано";
 "reminded_transactions_title" = "З нагадуванням";
+
+"budget_transactions_available_subtitle" = "Доступно %@ з %@";
+"budget_transactions_exceeded_subtitle" = "Бюджет перевищено на %@ (ліміт: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Опис";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Нові функції";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow на інших пристроях";
+"join_beta_program_setting" = "Долучитися до бета-тестування";
 "apple_pay_setting" = " Pay інтеграція";
 "appearance_setting" = "Персоналізація";
 "advanced_setting" = "Додаткові налаштування";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Ранній користувач";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Мережа";
 "cloud_setting_network_status_success_value" = "Доступне підключення до Інтернету";
 "cloud_setting_network_status_error_value" = "Немає підключення до Інтернету";
+
 "cloud_setting_account_status_title" = "Обліковий запис iCloud";
 "cloud_setting_account_status_success_value" = "Увійшли в iCloud";
 "cloud_setting_account_status_error_value" = "Не увійшли в iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Режим енергозбереження";
 "cloud_setting_low_power_mode_status_enabled_value" = "Увімкнено (синхронізація може бути призупинена)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Вимкнено";
+
 "cloud_setting_upload_status_title" = "Останнє вивантаження";
 "cloud_setting_download_status_title" = "Останнє завантаження";
+
 "cloud_setting_number_of_transactions_title" = "Трансакції";
-"cloud_setting_number_of_transactions_value" = "На пристрої: %d\nВ iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Будь ласка, зачекайте...";
+"cloud_setting_number_of_transactions_on_device_value" = "На пристрої: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "В iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Оновлено: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Помилка";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Перерахувати транзакції";
 "import_from_cloud_button" = "Завантажити з iCloud";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Увімкнення нагадувань";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Усі функції розблоковано";
+"onboarding_early_adopter_view_description" = "Ви серед перших користувачів версії для Android, тому можете безкоштовно користуватися всіма функціями Budget Flow на цьому пристрої.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Нові функції";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Повна версія";
+"upgrade_features_unlocked_title" = "Усі функції розблоковано";
+"upgrade_early_adopter_access_title" = "Ранній користувач";
 
 /* Info */
 "upgrade_info_description" = "Ця функція доступна лише в повній версії:";
 "upgrade_sharing_info_text" = "Підтримує сімейний доступ Apple";
 "upgrade_sharing_info_highlighted_text" = "Сімейний доступ Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Спеціальна пропозиція 🌟";
+"upgrade_welcome_offer_title" = "Вітальна пропозиція 🌟";
+"upgrade_early_adopter_offer_title" = "Пропозиція для перших користувачів 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Розблокуйте повну версію за стартовою ціною!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Заощаджуйте до %@!";
 "upgrade_discount_montly_subscription_title" = "Заощаджуйте %@ на місячній підписці!";
 "upgrade_discount_yearly_subscription_title" = "Заощаджуйте %@ на річній підписці!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Купити";
 "upgrade_subscribe_button" = "Підписатися";
 "upgrade_free_trial_button" = "Безкоштовний тест";
+"upgrade_continue_for_free_button" = "Продовжити безкоштовно";
+"upgrade_support_development_button" = "Підтримати розробку";
 "upgrade_restore_button" = "Відновити покупки";
 "upgrade_restore_in_progress_button" = "Будь ласка, зачекайте...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Покупки не дозволені на цьому пристрої.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Перевірте спосіб оплати та повторіть спробу пізніше. Якщо помилка не зникне, зверніться до служби підтримки.";
 "alert_upgrade_view_purchase_error_network_message" = "Перевірте підключення до Інтернету та повторіть спробу пізніше. Якщо помилка не зникне, зверніться до служби підтримки.";
+"alert_upgrade_view_early_adopter_offer_title" = "Пропозиція для перших користувачів";
+"upgrade_early_adopter_offer_message" = "Ви серед перших користувачів Budget Flow, тож поки що можете безкоштовно користуватися всіма функціями ✨\n\nЯкщо вам подобається Budget Flow, я буду дуже радий вашій підтримці. Повна версія зараз доступна за зниженою стартовою ціною як разова покупка або підписка.\n\nТак ви допомагаєте мені постійно вдосконалювати й розвивати Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Не вдалося завантажити продукти. Перевірте підключення до Інтернету та повторіть спробу пізніше. Якщо помилка не зникне, зверніться до служби підтримки.";
 
 "alert_upgrade_view_restore_success_title" = "Покупки відновлено";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Так, ви можете використовувати повну версію Budget Flow на всіх своїх пристроях Apple з однаковим обліковим записом Apple. Оскільки програма синхронізується через iCloud, ви можете легко перемикатися між своїми пристроями та завжди мати доступ до своїх фінансових даних і налаштувань.";
 "upgrade_faq_multiple_people_title" = "Чи можу я використовувати повну версію з кількома людьми?";
 "upgrade_faq_multiple_people_value" = "Так, ви можете поділитися одноразовою покупкою, а також підпискою на повну версію з п'ятьма людьми в сімейній групі. Все, що вам потрібно зробити, це ввімкнути спільний доступ до сім'ї в налаштуваннях системи та запросити інших людей до групи.";
+"upgrade_faq_cross_platform_purchase_title" = "Чи поширюється моя покупка на версії для Apple та Android?";
+"upgrade_faq_cross_platform_purchase_value" = "Разова покупка або підписка поки що діє лише в магазині, де її оформлено, тобто в App Store або Google Play. Запланована синхронізація між платформами має в майбутньому дати змогу користуватися повною версією на пристроях Apple і Android з тією самою разовою покупкою або підпискою.";
 "upgrade_faq_cancel_subscription_title" = "Як мені скасувати підписку?";
 "upgrade_faq_cancel_subscription_value" = "Ви можете будь-коли скасувати свою підписку, використовуючи свій обліковий запис %@ у системних налаштуваннях.";
 "upgrade_faq_subscription_data_loss_title" = "Чи будуть мої дані втрачені, якщо я скасую свою підписку?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Нова бюджетна книга";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Копіювати дані";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Копіюються рахунки, категорії, одержувачі та мітки. Поточні залишки стають початковими. Операції та бюджети залишаються в початковій бюджетній книзі.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Валюта";
+"form_budgetbook_copy_setup_title" = "Рахунки й основні дані";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Копія «%@»";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Видалити бюджетну книгу";

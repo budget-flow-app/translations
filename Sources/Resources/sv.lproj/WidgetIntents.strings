@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Det finns ${count} alternativ som matchar 'aktuellt år'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Öppna Budget Flow en gång för att slutföra uppdateringen och kör sedan det här kortkommandot igen.";
+
 /* Types */
 "PrcHew" = "Budgetbok";
 "RfTeQa" = "Konto";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Ska transaktionen inkluderas i statistiken?";
 "zZSQvt" = "Vilken budgetbok ska användas?";
 "Y5Nex5" = "Vilket konto ska användas?";
+"tFc3Pa" = "Vilket konto vill du överföra från?";
+"tTc3Pa" = "Vilket konto vill du överföra till?";
 "0HLNLH" = "Vilken kategori ska användas?";
 "wqsAJE" = "Vilken betalningsmottagare ska tilldelas?";
 "X8ocGF" = "Vilka taggar ska användas?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Upprepa";
 "aXdf7M" = "Budgetbok";
 "ozYI0G" = "Konto";
+"bF7F2a" = "Från";
+"bF7T2a" = "Till";
 "tBBc2U" = "Kategori";
 "8zofwJ" = "Betalningsmottagare";
 "QLnzaL" = "Taggar";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Inkomst";
 "KDwsQL" = "Utgift";
+"bF7T3r" = "Överföring";
 
 "EmPlTq" = "Aldrig";
 "yNgckQ" = "Dagligen";

@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Có ${count} tuỳ chọn phù hợp với 'năm nay'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Mở Budget Flow một lần để hoàn tất cập nhật, sau đó chạy lại phím tắt này.";
+
 /* Types */
 "PrcHew" = "Sổ ngân sách";
 "RfTeQa" = "Ví";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Giao dịch có nên được đưa vào thống kê không?";
 "zZSQvt" = "Bạn muốn sử dụng Sổ ngân sách nào?";
 "Y5Nex5" = "Bạn đã sử dụng Ví nào?";
+"tFc3Pa" = "Bạn muốn chuyển tiền từ tài khoản nào?";
+"tTc3Pa" = "Bạn muốn chuyển tiền đến tài khoản nào?";
 "0HLNLH" = "Bạn muốn sử dụng danh mục nào?";
 "wqsAJE" = "Nên chỉ định người nhận thanh toán nào?";
 "X8ocGF" = "Nên sử dụng thẻ nào?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Lặp lại";
 "aXdf7M" = "Sổ ngân sách";
 "ozYI0G" = "Ví";
+"bF7F2a" = "Từ";
+"bF7T2a" = "Đến";
 "tBBc2U" = "Danh mục";
 "8zofwJ" = "Người nhận";
 "QLnzaL" = "Thẻ";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Khoản thu";
 "KDwsQL" = "Khoản chi";
+"bF7T3r" = "Chuyển khoản";
 
 "EmPlTq" = "Không bao giờ";
 "yNgckQ" = "Hằng ngày";

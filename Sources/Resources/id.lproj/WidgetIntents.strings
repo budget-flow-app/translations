@@ -137,6 +137,9 @@
 "2bSbou-OjUmV9" = "Ada ${count} opsi yang cocok dengan 'tahun ini'.";
 
 /* MARK: - Siri Intents */
+/* Database Migration */
+"K7eH4q" = "Buka Budget Flow sekali untuk menyelesaikan pembaruan, lalu jalankan pintasan ini lagi.";
+
 /* Types */
 "PrcHew" = "Buku Anggaran";
 "RfTeQa" = "Akun";
@@ -159,6 +162,8 @@
 "lTy5qN" = "Haruskah transaksi dimasukkan dalam statistik?";
 "zZSQvt" = "Buku anggaran manakah yang sebaiknya digunakan?";
 "Y5Nex5" = "Akun manakah yang harus digunakan?";
+"tFc3Pa" = "Dari akun mana kamu ingin mentransfer dana?";
+"tTc3Pa" = "Ke akun mana kamu ingin mentransfer dana?";
 "0HLNLH" = "Kategori manakah yang harus digunakan?";
 "wqsAJE" = "Penerima pembayaran mana yang harus ditetapkan?";
 "X8ocGF" = "Tag mana yang harus digunakan?";
@@ -180,6 +185,8 @@
 "v08W8X" = "Ulangi";
 "aXdf7M" = "Buku Anggaran";
 "ozYI0G" = "Akun";
+"bF7F2a" = "Dari";
+"bF7T2a" = "Ke";
 "tBBc2U" = "Kategori";
 "8zofwJ" = "Penerima Pembayaran";
 "QLnzaL" = "Tag";
@@ -195,6 +202,7 @@
 
 "jDpx7J" = "Pendapatan";
 "KDwsQL" = "Beban";
+"bF7T3r" = "Transfer";
 
 "EmPlTq" = "Tidak Pernah";
 "yNgckQ" = "Harian";

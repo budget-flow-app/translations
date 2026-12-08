@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Összeg";
 "total_sum_title" = "Teljes összeg";
+
 "recurring_transactions_title" = "Ismétlődő";
 "upcoming_transactions_title" = "Tervezett";
 "reminded_transactions_title" = "Emlékeztetővel";
+
+"budget_transactions_available_subtitle" = "%@ áll rendelkezésre (keret: %@)";
+"budget_transactions_exceeded_subtitle" = "A keretet %@ összeggel túllépted (keret: %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Leírás";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Új szolgáltatások";
-"testflight_beta_setting" = "TestFlight Beta";
+"other_devices_setting" = "Budget Flow más eszközökön";
+"join_beta_program_setting" = "Csatlakozás a bétaprogramhoz";
 "apple_pay_setting" = " Pay Integráció";
 "appearance_setting" = "Személyre szabás";
 "advanced_setting" = "Speciális beállítások";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Korai felhasználó";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Hálózat";
 "cloud_setting_network_status_success_value" = "Internetkapcsolat elérhető";
 "cloud_setting_network_status_error_value" = "Nincs internetkapcsolat";
+
 "cloud_setting_account_status_title" = "iCloud-fiók";
 "cloud_setting_account_status_success_value" = "Bejelentkezve az iCloudba";
 "cloud_setting_account_status_error_value" = "Nincs bejelentkezve az iCloudba";
+
 "cloud_setting_low_power_mode_status_title" = "Energiatakarékos mód";
 "cloud_setting_low_power_mode_status_enabled_value" = "Bekapcsolva (Szinkronizálás szünetelhet)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Kikapcsolva";
+
 "cloud_setting_upload_status_title" = "Utoljára feltöltve";
 "cloud_setting_download_status_title" = "Utolsó letöltés";
+
 "cloud_setting_number_of_transactions_title" = "Tranzakciók";
-"cloud_setting_number_of_transactions_value" = "Eszközön: %d\nAz iCloudban: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Kérjük, várjon...";
+"cloud_setting_number_of_transactions_on_device_value" = "Eszközön: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "Az iCloudban: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Frissítve: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Hiba";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Tranzakciók újraszámlálása";
 "import_from_cloud_button" = "Letöltés iCloudból";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Emlékeztetők aktiválása";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Minden funkció fel van oldva";
+"onboarding_early_adopter_view_description" = "Az Android-verzió első felhasználói közé tartozol, így ezen az eszközön ingyen használhatod a Budget Flow összes funkcióját.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Új funkciók";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Teljes verzió";
+"upgrade_features_unlocked_title" = "Minden funkció fel van oldva";
+"upgrade_early_adopter_access_title" = "Korai felhasználó";
 
 /* Info */
 "upgrade_info_description" = "Ez a funkció csak a teljes verzióban érhető el:";
 "upgrade_sharing_info_text" = "Támogatja az Apple Családi megosztást";
 "upgrade_sharing_info_highlighted_text" = "Apple Családi megosztás";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Különleges ajánlat 🌟";
+"upgrade_welcome_offer_title" = "Üdvözlő ajánlat 🌟";
+"upgrade_early_adopter_offer_title" = "Ajánlat korai felhasználóknak 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Oldd fel a teljes verziót bevezető áron!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Akár %@ megtakarítás!";
 "upgrade_discount_montly_subscription_title" = "%@ megtakarítás a havi előfizetésen!";
 "upgrade_discount_yearly_subscription_title" = "%@ megtakarítás az éves előfizetésen!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Vásárlás";
 "upgrade_subscribe_button" = "Feliratkozás";
 "upgrade_free_trial_button" = "Ingyenes próbaverzió";
+"upgrade_continue_for_free_button" = "Folytatás ingyen";
+"upgrade_support_development_button" = "A fejlesztés támogatása";
 "upgrade_restore_button" = "Vásárlások visszaállítása";
 "upgrade_restore_in_progress_button" = "Kérjük, várjon...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "A vásárlás nem engedélyezett ezen az eszközön.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Ellenőrizze fizetési módját, és próbálja újra később. Ha a hiba továbbra is fennáll, forduljon az ügyfélszolgálathoz.";
 "alert_upgrade_view_purchase_error_network_message" = "Ellenőrizze internetkapcsolatát, és próbálja újra később. Ha a hiba továbbra is fennáll, forduljon az ügyfélszolgálathoz.";
+"alert_upgrade_view_early_adopter_offer_title" = "Ajánlat korai felhasználóknak";
+"upgrade_early_adopter_offer_message" = "Az elsők között használod a Budget Flow-t, így jelenleg minden funkció ingyen elérhető számodra ✨\n\nHa tetszik a Budget Flow, nagyon örülnék a támogatásodnak. A teljes verzió jelenleg kedvezményes bevezető áron érhető el egyszeri vásárlással vagy előfizetéssel.\n\nEzzel segítesz a Budget Flow folyamatos javításában és továbbfejlesztésében 😊";
 "alert_upgrade_view_load_products_error_message" = "A termékeket nem lehetett betölteni. Ellenőrizze az internetkapcsolatot, és próbálja újra később. Ha a hiba továbbra is fennáll, forduljon a támogatáshoz.";
 
 "alert_upgrade_view_restore_success_title" = "A vásárlások visszaállítva";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Igen, használhatja a Budget Flow teljes verzióját az összes Apple-eszközén ugyanazzal az Apple-fiókkal. Mivel az alkalmazás az iCloudon keresztül szinkronizálva van, zökkenőmentesen válthat eszközei között, és mindig hozzáférhet pénzügyi adataihoz és beállításaihoz.";
 "upgrade_faq_multiple_people_title" = "Használhatom a teljes verziót több személlyel?";
 "upgrade_faq_multiple_people_value" = "Igen, az egyszeri vásárlást, valamint a teljes verzió előfizetését egy családi csoporton belül legfeljebb öt személlyel megoszthatja. Csak annyit kell tennie, hogy bekapcsolja a családi megosztást a rendszerbeállításokban, és meghívja a többi személyt a csoportba.";
+"upgrade_faq_cross_platform_purchase_title" = "A vásárlásom az Apple- és az Android-verzióra is érvényes?";
+"upgrade_faq_cross_platform_purchase_value" = "Az egyszeri vásárlás vagy előfizetés jelenleg csak abban az áruházban érvényes, ahol megvetted, vagyis az App Store-ban vagy a Google Playen. A tervezett platformok közötti szinkronizálás célja, hogy ugyanazzal az egyszeri vásárlással vagy előfizetéssel a jövőben Apple- és Android-eszközökön is használhasd a teljes verziót.";
 "upgrade_faq_cancel_subscription_title" = "Hogyan mondhatom le az előfizetésemet?";
 "upgrade_faq_cancel_subscription_value" = "Bármikor lemondhatja előfizetését az %@-fiókja használatával a Rendszerbeállításokban.";
 "upgrade_faq_subscription_data_loss_title" = "Elvesznek az adataim, ha lemondok előfizetésemről?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Új költségvetési könyv";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Adatok másolása";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Másolja a számlákat, kategóriákat, kedvezményezetteket és címkéket. Az aktuális egyenlegek lesznek a nyitóegyenlegek. A tranzakciók és a költségvetések az eredeti könyvben maradnak.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Pénznem";
+"form_budgetbook_copy_setup_title" = "Számlák és alapadatok";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – másolat";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Költségvetési könyv törlése";

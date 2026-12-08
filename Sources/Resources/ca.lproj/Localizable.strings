@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Suma";
 "total_sum_title" = "Suma total";
+
 "recurring_transactions_title" = "Recurrent";
 "upcoming_transactions_title" = "Planificat";
 "reminded_transactions_title" = "Amb recordatori";
+
+"budget_transactions_available_subtitle" = "%@ de %@ disponibles";
+"budget_transactions_exceeded_subtitle" = "Pressupost superat en %@ (límit de %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Descripció";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Noves funcions";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow per a altres dispositius";
+"join_beta_program_setting" = "Participa en la beta";
 "apple_pay_setting" = "Integració  Pay";
 "appearance_setting" = "Personalització";
 "advanced_setting" = "Ajustos avançats";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Usuari inicial";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Xarxa";
 "cloud_setting_network_status_success_value" = "Connexió a Internet disponible";
 "cloud_setting_network_status_error_value" = "Sense connexió a Internet";
+
 "cloud_setting_account_status_title" = "Compte d'iCloud";
 "cloud_setting_account_status_success_value" = "Connectat a iCloud";
 "cloud_setting_account_status_error_value" = "No connectat a iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Mode de baix consum";
 "cloud_setting_low_power_mode_status_enabled_value" = "Activat (la sincronització pot estar en pausa)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Desactivat";
+
 "cloud_setting_upload_status_title" = "Última càrrega";
 "cloud_setting_download_status_title" = "Última descàrrega";
+
 "cloud_setting_number_of_transactions_title" = "Transaccions";
-"cloud_setting_number_of_transactions_value" = "Al dispositiu: %d\nA iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Si us plau, espereu...";
+"cloud_setting_number_of_transactions_on_device_value" = "Al dispositiu: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "A iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Actualitzat: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Error";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Torna a comptar les transaccions";
 "import_from_cloud_button" = "Descarregar des d'iCloud";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "S'estan activant els recordatoris";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Totes les funcions estan desbloquejades";
+"onboarding_early_adopter_view_description" = "Com que ets un dels primers usuaris de la versió per a Android, pots fer servir totes les funcions de Budget Flow de manera gratuïta en aquest dispositiu.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Noves funcions";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Versió completa";
+"upgrade_features_unlocked_title" = "Totes les funcions estan desbloquejades";
+"upgrade_early_adopter_access_title" = "Usuari inicial";
 
 /* Info */
 "upgrade_info_description" = "Aquesta funció només està disponible a la versió completa:";
 "upgrade_sharing_info_text" = "Compatible amb Compartir en Família d'Apple";
 "upgrade_sharing_info_highlighted_text" = "Compartir en Família d'Apple";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Oferta Especial 🌟";
+"upgrade_welcome_offer_title" = "Oferta de benvinguda 🌟";
+"upgrade_early_adopter_offer_title" = "Oferta de llançament 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Desbloqueja la versió completa al preu de llançament!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Estalvia fins a %@!";
 "upgrade_discount_montly_subscription_title" = "Estalvia %@ en la subscripció mensual!";
 "upgrade_discount_yearly_subscription_title" = "Estalvia %@ en la subscripció anual!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Compra";
 "upgrade_subscribe_button" = "Subscriu-te";
 "upgrade_free_trial_button" = "Prova gratuïta";
+"upgrade_continue_for_free_button" = "Continua gratis";
+"upgrade_support_development_button" = "Dona suport al desenvolupament";
 "upgrade_restore_button" = "Restaurar compres";
 "upgrade_restore_in_progress_button" = "Si us plau, espera...";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "No es permeten compres en aquest dispositiu.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Comprova el teu mètode de pagament i torna-ho a intentar més tard. Si l'error persisteix, contacta amb el servei d'assistència.";
 "alert_upgrade_view_purchase_error_network_message" = "Comprova la teva connexió a Internet i torna-ho a intentar més tard. Si l'error persisteix, contacta amb el servei d'assistència.";
+"alert_upgrade_view_early_adopter_offer_title" = "Oferta de llançament";
+"upgrade_early_adopter_offer_message" = "Si ets dels primers a fer servir Budget Flow, ara pots utilitzar totes les funcions gratuïtament ✨\n\nSi t’agrada Budget Flow, em faria molta il·lusió comptar amb el teu suport. Ara pots obtenir la versió completa a un preu de llançament reduït amb una compra única o una subscripció.\n\nAixí m’ajudes a seguir millorant i desenvolupant Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "No s'han pogut carregar els productes. Comprova la teva connexió a Internet i torna-ho a intentar més tard. Si l'error persisteix, contacta amb el servei d'assistència.";
 
 "alert_upgrade_view_restore_success_title" = "Compres restaurades";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Sí, pots utilitzar la versió completa de Budget Flow a tots els teus dispositius Apple amb el mateix ID d'Apple. Com que l'app es sincronitza a través d'iCloud, pots canviar sense problemes entre els teus dispositius i tenir sempre accés a les teves dades i configuracions financeres.";
 "upgrade_faq_multiple_people_title" = "Puc utilitzar la versió completa amb diverses persones?";
 "upgrade_faq_multiple_people_value" = "Sí, pots compartir la compra única, així com la subscripció de la versió completa amb fins a cinc persones dins d'un grup familiar. Tot el que has de fer és activar el compartir en família a la configuració del sistema i afegir les altres persones al grup.";
+"upgrade_faq_cross_platform_purchase_title" = "La meva compra és vàlida tant per a la versió d’Apple com per a la d’Android?";
+"upgrade_faq_cross_platform_purchase_value" = "La compra única o la subscripció només és vàlida, ara per ara, a la botiga on l’has feta, l’App Store o Google Play. Amb la sincronització entre plataformes es preveu que en el futur puguis accedir a la versió completa en dispositius Apple i Android amb la mateixa compra única o subscripció.";
 "upgrade_faq_cancel_subscription_title" = "Com cancel·lo la meva subscripció?";
 "upgrade_faq_cancel_subscription_value" = "Pots cancel·lar la teva subscripció en qualsevol moment utilitzant el teu ID d'%@ a les preferències del sistema.";
 "upgrade_faq_subscription_data_loss_title" = "Perdré les meves dades si cancel·lo la subscripció?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Nou llibre de pressupostos";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Copia les dades";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Es copien els comptes, les categories, els beneficiaris i les etiquetes. Els saldos actuals es fan servir com a saldos inicials. Les transaccions i els pressupostos es queden al llibre original.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Moneda";
+"form_budgetbook_copy_setup_title" = "Comptes i dades bàsiques";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "Còpia de %@";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Eliminar llibre de pressupost";

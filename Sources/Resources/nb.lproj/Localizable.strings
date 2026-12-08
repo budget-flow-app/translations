@@ -442,9 +442,13 @@
 /* Titles */
 "sum_title" = "Sum";
 "total_sum_title" = "Total sum";
+
 "recurring_transactions_title" = "Gjentakende";
 "upcoming_transactions_title" = "Kommende";
 "reminded_transactions_title" = "Med påminnelse";
+
+"budget_transactions_available_subtitle" = "%@ av %@ tilgjengelig";
+"budget_transactions_exceeded_subtitle" = "Budsjettet er overskredet med %@ (grense på %@)";
 
 /* Info */
 "recurring_transactions_info_title" = "Beskrivelse";
@@ -605,7 +609,8 @@
 
 /* Miscellaneous Settings */
 "new_features_setting" = "Nye funksjoner";
-"testflight_beta_setting" = "TestFlight beta";
+"other_devices_setting" = "Budget Flow på andre enheter";
+"join_beta_program_setting" = "Bli med i betaprogrammet";
 "apple_pay_setting" = " Pay integrasjon";
 "appearance_setting" = "Personliggjøring";
 "advanced_setting" = "Avanserte innstillinger";
@@ -628,6 +633,7 @@
 
 "contact_developer_mail_subject" = "%@: %@%@";
 "contact_developer_mail_subject_full_version" = "full version";
+"contact_developer_mail_subject_early_adopter" = "Tidlig bruker";
 
 
 /* MARK: - Appearance Settings View */
@@ -771,20 +777,26 @@
 "cloud_setting_network_status_title" = "Nettverk";
 "cloud_setting_network_status_success_value" = "Internettforbindelse tilgjengelig";
 "cloud_setting_network_status_error_value" = "Ingen internettforbindelse";
+
 "cloud_setting_account_status_title" = "iCloud-konto";
 "cloud_setting_account_status_success_value" = "Pålogget i iCloud";
 "cloud_setting_account_status_error_value" = "Ikke pålogget på iCloud";
+
 "cloud_setting_low_power_mode_status_title" = "Strømsparingsmodus";
 "cloud_setting_low_power_mode_status_enabled_value" = "Aktivert (synkronisering kan være midlertidig stoppet)";
 "cloud_setting_low_power_mode_status_disabled_value" = "Deaktivert";
+
 "cloud_setting_upload_status_title" = "Sist lastet opp";
 "cloud_setting_download_status_title" = "Sist nedlastet";
+
 "cloud_setting_number_of_transactions_title" = "Transaksjoner";
-"cloud_setting_number_of_transactions_value" = "På enheten: %d\nI iCloud: %d";
-"cloud_setting_number_of_transactions_in_progress_title" = "Vennligst vent…";
+"cloud_setting_number_of_transactions_on_device_value" = "På enheten: %@";
+"cloud_setting_number_of_transactions_in_cloud_value" = "I iCloud: %@";
+"cloud_setting_number_of_transactions_as_of_value" = "Oppdatert: %1$@, %2$@";
 "cloud_setting_number_of_transactions_error_title" = "Feil";
 
 /* Buttons */
+"cloud_setting_number_of_transactions_reload_button" = "Tell transaksjonene på nytt";
 "import_from_cloud_button" = "Last ned fra iCloud";
 
 /* Footer */
@@ -1020,6 +1032,11 @@
 "onboarding_setup_view_reminders_item_title" = "Påminnelser aktiveres";
 
 
+/* MARK: - Onboarding Early Adopter View */
+"onboarding_early_adopter_view_title" = "Alle funksjoner er låst opp";
+"onboarding_early_adopter_view_description" = "Som en av de første brukerne av Android-versjonen kan du bruke alle funksjonene i Budget Flow gratis på denne enheten.";
+
+
 /* MARK: - New Features View */
 /* Titles */
 "new_features_view_title" = "Nye funksjoner";
@@ -1032,14 +1049,21 @@
 /* MARK: - Upgrade View */
 /* Titles */
 "upgrade_view_title" = "Fullversjon";
+"upgrade_features_unlocked_title" = "Alle funksjoner er låst opp";
+"upgrade_early_adopter_access_title" = "Tidlig bruker";
 
 /* Info */
 "upgrade_info_description" = "Denne funksjonen er kun tilgjengelig i fullversjonen:";
 "upgrade_sharing_info_text" = "Støtter Apples familiedeling";
 "upgrade_sharing_info_highlighted_text" = "Apples familiedeling";
 
-/* Discount */
+/* Offers */
 "upgrade_discount_title" = "Spesialtilbud 🌟";
+"upgrade_welcome_offer_title" = "Velkomsttilbud 🌟";
+"upgrade_early_adopter_offer_title" = "Tilbud til tidlige brukere 🌟";
+"upgrade_early_adopter_offer_subtitle" = "Lås opp fullversjonen til introduksjonspris!";
+
+/* Discount */
 "upgrade_discount_multiple_title" = "Spar opptil %@!";
 "upgrade_discount_montly_subscription_title" = "Spar %@ på det månedlige abonnementet!";
 "upgrade_discount_yearly_subscription_title" = "Spar %@ på det årlige abonnementet!";
@@ -1127,6 +1151,8 @@
 "upgrade_purchase_button" = "Kjøp";
 "upgrade_subscribe_button" = "Abonner";
 "upgrade_free_trial_button" = "Gratis prøveversjon";
+"upgrade_continue_for_free_button" = "Fortsett gratis";
+"upgrade_support_development_button" = "Støtt utviklingen";
 "upgrade_restore_button" = "Gjenopprett kjøp";
 "upgrade_restore_in_progress_button" = "Vennligst vent…";
 
@@ -1145,6 +1171,8 @@
 "alert_upgrade_view_purchase_error_not_allowed_message" = "Kjøp er ikke tillatt på denne enheten.";
 "alert_upgrade_view_purchase_error_invalid_message" = "Sjekk betalingsmåten din og prøv igjen senere. Hvis feilen vedvarer, vennligst kontakt kundestøtte.";
 "alert_upgrade_view_purchase_error_network_message" = "Sjekk Internett-tilkoblingen din og prøv igjen senere. Hvis feilen vedvarer, vennligst kontakt kundestøtte.";
+"alert_upgrade_view_early_adopter_offer_title" = "Tilbud til tidlige brukere";
+"upgrade_early_adopter_offer_message" = "Som en av de første brukerne kan du foreløpig bruke alle funksjonene gratis ✨\n\nHvis du liker Budget Flow, ville jeg satt stor pris på støtten din. Fullversjonen er akkurat nå tilgjengelig til en rabattert introduksjonspris som engangskjøp eller abonnement.\n\nSlik hjelper du meg med å fortsette å forbedre og videreutvikle Budget Flow 😊";
 "alert_upgrade_view_load_products_error_message" = "Produktene kunne ikke lastes. Sjekk Internett-tilkoblingen og prøv igjen senere. Hvis feilen vedvarer, vennligst kontakt kundestøtte.";
 
 "alert_upgrade_view_restore_success_title" = "Kjøp gjenopprettet";
@@ -1178,6 +1206,8 @@
 "upgrade_faq_multiple_devices_value" = "Ja, du kan bruke fullversjonen av Budget Flow på alle Apple-enhetene dine med samme Apple-ID. Fordi appen er synkronisert via iCloud, kan du sømløst bytte mellom enhetene dine og alltid ha tilgang til dine økonomiske data og innstillinger.";
 "upgrade_faq_multiple_people_title" = "Kan jeg bruke fullversjonen med flere personer?";
 "upgrade_faq_multiple_people_value" = "Ja, du kan dele engangskjøpet og abonnementet på fullversjonen med opptil fem personer i en familiegruppe. Slå på Familiedeling i systeminnstillingene og inviter de andre personene til gruppen.";
+"upgrade_faq_cross_platform_purchase_title" = "Gjelder kjøpet mitt for både Apple- og Android-versjonen?";
+"upgrade_faq_cross_platform_purchase_value" = "Engangskjøpet eller abonnementet ditt gjelder foreløpig bare i butikken der du kjøpte det, enten App Store eller Google Play. Planen er at synkronisering på tvers av plattformer etter hvert skal gi deg tilgang til fullversjonen på både Apple- og Android-enheter med samme engangskjøp eller abonnement.";
 "upgrade_faq_cancel_subscription_title" = "Hvordan kansellerer jeg abonnementet?";
 "upgrade_faq_cancel_subscription_value" = "Du kan kansellere abonnementet ditt når som helst ved å bruke din %@-ID i Systemvalg.";
 "upgrade_faq_subscription_data_loss_title" = "Går dataene mine tapt hvis jeg kansellerer abonnementet?";
@@ -1483,8 +1513,18 @@
 /* Titles */
 "form_title_new_budgetbook" = "Ny budsjettbok";
 
+/* Sections */
+"form_budgetbook_copy_section_title" = "Overfør";
+
+/* Footer */
+"form_budgetbook_copy_footer" = "Kontoer, kategorier, betalingsmottakere og etiketter kopieres. Gjeldende saldoer blir startsaldoer. Transaksjoner og budsjetter blir værende i den opprinnelige budsjettboken.";
+
 /* Items */
 "form_budgetbook_currency_title" = "Valuta";
+"form_budgetbook_copy_setup_title" = "Kontoer og grunndata";
+
+/* Formats */
+"form_budgetbook_copy_name_format" = "%@ – kopi";
 
 /* Buttons */
 "form_button_delete_budgetbook" = "Slett budsjettbok";
