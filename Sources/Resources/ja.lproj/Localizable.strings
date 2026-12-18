@@ -797,6 +797,7 @@
 
 /* Buttons */
 "cloud_setting_number_of_transactions_reload_button" = "取引を再集計";
+"cloud_setting_share_diagnostic_report_button" = "診断レポートを共有";
 "import_from_cloud_button" = "iCloudからダウンロード";
 
 /* Footer */

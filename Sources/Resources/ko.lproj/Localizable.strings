@@ -797,6 +797,7 @@
 
 /* Buttons */
 "cloud_setting_number_of_transactions_reload_button" = "거래 다시 집계";
+"cloud_setting_share_diagnostic_report_button" = "진단 보고서 공유";
 "import_from_cloud_button" = "iCloud에서 다운로드";
 
 /* Footer */

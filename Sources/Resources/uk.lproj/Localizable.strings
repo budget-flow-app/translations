@@ -797,6 +797,7 @@
 
 /* Buttons */
 "cloud_setting_number_of_transactions_reload_button" = "Перерахувати транзакції";
+"cloud_setting_share_diagnostic_report_button" = "Поділитися звітом про діагностику";
 "import_from_cloud_button" = "Завантажити з iCloud";
 
 /* Footer */
