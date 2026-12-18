@@ -797,6 +797,7 @@
 
 /* Buttons */
 "cloud_setting_number_of_transactions_reload_button" = "Επαναμέτρηση συναλλαγών";
+"cloud_setting_share_diagnostic_report_button" = "Κοινοποίηση διαγνωστικής αναφοράς";
 "import_from_cloud_button" = "Λήψη από iCloud";
 
 /* Footer */

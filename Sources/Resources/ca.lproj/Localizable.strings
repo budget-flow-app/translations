@@ -797,6 +797,7 @@
 
 /* Buttons */
 "cloud_setting_number_of_transactions_reload_button" = "Torna a comptar les transaccions";
+"cloud_setting_share_diagnostic_report_button" = "Comparteix l’informe de diagnòstic";
 "import_from_cloud_button" = "Descarregar des d'iCloud";
 
 /* Footer */
