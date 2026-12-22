@@ -1223,10 +1223,12 @@
 "user_feedback" = "geri bildirimde";
 
 /* Buttons */
-"user_feedback_message_title" = "Merhaba, ben Budget Flow'un geliştiricisi Fabian. Uygulama hakkında geri bildirimde bulunmak için biraz vaktiniz var mı? 😊";
+"user_feedback_message_title" = "Merhaba, ben Budget Flow’un geliştiricisi Fabian! 👋 Uygulamayı beğendiysen bir değerlendirme bırakırsan çok sevinirim. Soruların veya önerilerin için istediğin zaman bana ulaşabilirsin 😊";
+"user_feedback_message_review" = "değerlendirme";
+"user_feedback_message_contact" = "bana ulaşabilirsin";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Uygulamayı beğendiniz mi?";
+"alert_user_feedback_title" = "Geri Bildirim";
 
 "alert_user_feedback_like_title" = "Teşekkürler! 🎉";
 "alert_user_feedback_like_message" = "Uygulamayı beğendiyseniz, lütfen %@'da olumlu bir eleştiri yazın. Bu gerçekten çok yardımcı oluyor ve uygulamayı sürekli geliştirmek için motive ediyor. 😊";

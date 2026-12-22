@@ -1223,10 +1223,12 @@
 "user_feedback" = "visszajelzést";
 
 /* Buttons */
-"user_feedback_message_title" = "Szia, itt Fabian, a Budget Flow fejlesztője. Van egy pillanata, hogy visszajelzést adjon az alkalmazásról? 😊";
+"user_feedback_message_title" = "Szia, Fabian vagyok, a Budget Flow fejlesztője! 👋 Ha tetszik az alkalmazás, nagyon örülnék egy értékelésnek. Ha kérdésed vagy javaslatod van, bármikor írhatsz nekem 😊";
+"user_feedback_message_review" = "értékelésnek";
+"user_feedback_message_contact" = "írhatsz nekem";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Tetszik az alkalmazás?";
+"alert_user_feedback_title" = "Visszajelzés";
 
 "alert_user_feedback_like_title" = "Köszönjük! 🎉";
 "alert_user_feedback_like_message" = "Ha tetszik az alkalmazás, kérjük, írjon pozitív véleményt az %@-ban. Ez valóban sokat segít és motivál az alkalmazás folyamatos fejlesztésére. 😊";

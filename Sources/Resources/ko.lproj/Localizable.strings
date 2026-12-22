@@ -1223,10 +1223,12 @@
 "user_feedback" = "피드백";
 
 /* Buttons */
-"user_feedback_message_title" = "안녕하세요, Budget Flow 개발사 Fabian 입니다. 잠시 시간을 내어 앱에 대한 피드백을 제공해주시겠습니까? 😊";
+"user_feedback_message_title" = "안녕하세요, Budget Flow 개발자 Fabian입니다! 👋 앱이 마음에 드셨다면 리뷰를 남겨 주시면 정말 감사하겠습니다. 질문이나 제안이 있으시면 언제든지 연락해 주세요 😊";
+"user_feedback_message_review" = "리뷰";
+"user_feedback_message_contact" = "연락해 주세요";
 
 /* Alert Views */
-"alert_user_feedback_title" = "앱이 마음에 드십니까?";
+"alert_user_feedback_title" = "피드백";
 
 "alert_user_feedback_like_title" = "감사합니다! 🎉";
 "alert_user_feedback_like_message" = "앱이 마음에 들면 %@에서 리뷰를 작성해 주세요. 정말 많은 도움이 되며 앱을 지속적으로 개선하는 데 동기를 부여합니다. 😊";

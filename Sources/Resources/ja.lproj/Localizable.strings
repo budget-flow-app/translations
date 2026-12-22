@@ -1223,10 +1223,12 @@
 "user_feedback" = "フィードバック";
 
 /* Buttons */
-"user_feedback_message_title" = "こんにちは、Budget Flow開発者の Fabian です。アプリについてフィードバックの時間をいただけますか? 😊";
+"user_feedback_message_title" = "こんにちは、Budget Flow の開発者の Fabian です！👋 アプリを気に入っていただけたら、レビューを書いていただけるとうれしいです。ご質問やご提案がありましたら、いつでもお気軽にご連絡ください 😊";
+"user_feedback_message_review" = "レビュー";
+"user_feedback_message_contact" = "ご連絡ください";
 
 /* Alert Views */
-"alert_user_feedback_title" = "このアプリは気に入っていますか?";
+"alert_user_feedback_title" = "フィードバック";
 
 "alert_user_feedback_like_title" = "ありがとうございます! 🎉";
 "alert_user_feedback_like_message" = "アプリが気に入ったら、%@ にポジティブなレビューを書いてください。本当に役立ちますし、アプリを継続的に改善するモチベーションになります。😊";

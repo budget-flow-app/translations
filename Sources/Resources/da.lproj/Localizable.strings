@@ -1223,10 +1223,12 @@
 "user_feedback" = "feedback";
 
 /* Buttons */
-"user_feedback_message_title" = "Hej, det er Fabian, udvikleren af Budget Flow. Har du et øjeblik til at give feedback om appen? 😊";
+"user_feedback_message_title" = "Hej, jeg hedder Fabian og har udviklet Budget Flow! 👋 Hvis du kan lide appen, ville jeg sætte stor pris på en anmeldelse. Du er altid velkommen til at kontakte mig med spørgsmål eller forslag 😊";
+"user_feedback_message_review" = "anmeldelse";
+"user_feedback_message_contact" = "kontakte mig";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Kan du lide appen?";
+"alert_user_feedback_title" = "Feedback";
 
 "alert_user_feedback_like_title" = "Tak! 🎉";
 "alert_user_feedback_like_message" = "Hvis du kan lide appen, så skriv en positiv anmeldelse i %@. Det hjælper virkelig meget og motiverer til løbende at forbedre appen. 😊";

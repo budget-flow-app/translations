@@ -1223,10 +1223,12 @@
 "user_feedback" = "反馈";
 
 /* Buttons */
-"user_feedback_message_title" = "大家好，我是 Fabian，Budget Flow 的开发者。请问您有时间给应用提供一些反馈吗? 😊";
+"user_feedback_message_title" = "你好，我是 Budget Flow 的开发者 Fabian！👋 如果你喜欢这款应用，欢迎留下评价，我会非常感谢。如果有任何问题或建议，随时都可以联系我 😊";
+"user_feedback_message_review" = "评价";
+"user_feedback_message_contact" = "联系我";
 
 /* Alert Views */
-"alert_user_feedback_title" = "您喜欢这款应用吗？";
+"alert_user_feedback_title" = "意见反馈";
 
 "alert_user_feedback_like_title" = "谢谢！🎉";
 "alert_user_feedback_like_message" = "如果您喜欢这款应用，拜托在 %@ 中写一篇积极的评论，这对我真的很重要！并且，这能够激励我们不断改进该应用程序 😊";

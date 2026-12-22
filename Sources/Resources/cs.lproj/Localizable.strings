@@ -1223,10 +1223,12 @@
 "user_feedback" = "zpětné vazby";
 
 /* Buttons */
-"user_feedback_message_title" = "Ahoj, tady Fabian, vývojář Budget Flow. Máte chvilku na zaslání zpětné vazby k aplikaci? 😊";
+"user_feedback_message_title" = "Ahoj, tady Fabian, vývojář aplikace Budget Flow! 👋 Pokud se ti aplikace líbí, budu moc rád za hodnocení. S dotazy a návrhy mě můžeš kdykoli kontaktovat 😊";
+"user_feedback_message_review" = "hodnocení";
+"user_feedback_message_contact" = "kontaktovat";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Líbí se vám aplikace?";
+"alert_user_feedback_title" = "Zpětná vazba";
 
 "alert_user_feedback_like_title" = "Děkuji! 🎉";
 "alert_user_feedback_like_message" = "Pokud se vám aplikace líbí, napište prosím kladnou recenzi do %@. Opravdu to hodně pomáhá a motivuje aplikaci neustále vylepšovat. 😊";

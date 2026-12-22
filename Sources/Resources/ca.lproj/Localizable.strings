@@ -1223,10 +1223,12 @@
 "user_feedback" = "opinió";
 
 /* Buttons */
-"user_feedback_message_title" = "Hola, sóc Fabian, el desenvolupador de Budget Flow. Tens un moment per donar la teva opinió sobre l'app? 😊";
+"user_feedback_message_title" = "Hola, soc en Fabian, el desenvolupador de Budget Flow! 👋 Si t’agrada l’app, t’agrairia molt que deixessis una ressenya. Si tens preguntes o suggeriments, pots escriure’m quan vulguis 😊";
+"user_feedback_message_review" = "ressenya";
+"user_feedback_message_contact" = "escriure’m";
 
 /* Alert Views */
-"alert_user_feedback_title" = "T'agrada l'app?";
+"alert_user_feedback_title" = "Comentaris";
 
 "alert_user_feedback_like_title" = "Gràcies! 🎉";
 "alert_user_feedback_like_message" = "Si t'agrada l'app, escriu una ressenya positiva a l'%@. Realment ajuda molt i motiva a millorar contínuament l'app. 😊";

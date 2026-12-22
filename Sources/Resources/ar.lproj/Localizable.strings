@@ -1223,10 +1223,12 @@
 "user_feedback" = "التعليقات";
 
 /* Buttons */
-"user_feedback_message_title" = "مرحبًا، أنا فابيان، مطور Budget Flow. هل لديك دقيقة لترك تعليق حول التطبيق؟ 😊";
+"user_feedback_message_title" = "مرحبًا، أنا فابيان، مطوّر Budget Flow! 👋 إذا أعجبك التطبيق، فسيسعدني كثيرًا أن تترك تقييمًا. إذا كانت لديك أي أسئلة أو اقتراحات، يمكنك التواصل معي في أي وقت 😊";
+"user_feedback_message_review" = "تقييمًا";
+"user_feedback_message_contact" = "التواصل معي";
 
 /* Alert Views */
-"alert_user_feedback_title" = "هل أعجبك التطبيق؟";
+"alert_user_feedback_title" = "الملاحظات";
 
 "alert_user_feedback_like_title" = "شكرًا لك! 🎉";
 "alert_user_feedback_like_message" = "إذا أعجبك التطبيق، فاكتب تقييمًا إيجابيًا في %@. إنه يساعدنا كثيرًا حقًا ويحفزنا على تحسين التطبيق باستمرار. 😊";

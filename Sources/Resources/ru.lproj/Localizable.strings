@@ -1223,10 +1223,12 @@
 "user_feedback" = "отзыв";
 
 /* Buttons */
-"user_feedback_message_title" = "Привет, это Фабиан, разработчик Budget Flow. У вас есть минутка, чтобы оставить отзыв о приложении? 😊";
+"user_feedback_message_title" = "Привет, я Фабиан, разработчик Budget Flow! 👋 Если вам нравится приложение, буду очень рад вашему отзыву. Если у вас есть вопросы или предложения, вы всегда можете написать мне 😊";
+"user_feedback_message_review" = "отзыву";
+"user_feedback_message_contact" = "написать мне";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Вам нравится приложение?";
+"alert_user_feedback_title" = "Отзыв";
 
 "alert_user_feedback_like_title" = "Спасибо! 🎉";
 "alert_user_feedback_like_message" = "Если вам понравилось приложение, напишите положительный отзыв в %@. Это действительно очень помогает и мотивирует постоянно улучшать приложение. 😊";

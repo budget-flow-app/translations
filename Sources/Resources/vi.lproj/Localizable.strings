@@ -1223,10 +1223,12 @@
 "user_feedback" = "phản hồi";
 
 /* Buttons */
-"user_feedback_message_title" = "Xin chào, đây là Fabian, nhà phát triển Budget Flow. Bạn có thể dành chút thời gian để đưa ra một số phản hồi về ứng dụng không? 😊";
+"user_feedback_message_title" = "Xin chào, mình là Fabian, nhà phát triển Budget Flow! 👋 Nếu bạn thích ứng dụng, mình rất mong nhận được đánh giá của bạn. Nếu có câu hỏi hoặc góp ý, bạn có thể liên hệ với mình bất cứ lúc nào 😊";
+"user_feedback_message_review" = "đánh giá";
+"user_feedback_message_contact" = "liên hệ với mình";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Bạn có thích ứng dụng này không?";
+"alert_user_feedback_title" = "Phản hồi";
 
 "alert_user_feedback_like_title" = "Cảm ơn! 🎉";
 "alert_user_feedback_like_message" = "Nếu bạn thích ứng dụng này, vui lòng viết đánh giá tích cực trong %@. Nó thực sự giúp chúng tôi rất nhiều và tạo động lực để không ngừng cải tiến ứng dụng. 😊";

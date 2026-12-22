@@ -1223,10 +1223,12 @@
 "user_feedback" = "回饋";
 
 /* Buttons */
-"user_feedback_message_title" = "大家好，我是 Fabian，Budget Flow 的開發者。 請問您有時間給應用程式提供一些回饋嗎? 😊";
+"user_feedback_message_title" = "你好，我是 Budget Flow 的開發者 Fabian！👋 如果你喜歡這款 App，歡迎留下評價，我會非常感謝。如果有任何問題或建議，隨時都可以聯絡我 😊";
+"user_feedback_message_review" = "評價";
+"user_feedback_message_contact" = "聯絡我";
 
 /* Alert Views */
-"alert_user_feedback_title" = "您喜歡這款應用程式嗎？";
+"alert_user_feedback_title" = "意見回饋";
 
 "alert_user_feedback_like_title" = "謝謝！🎉";
 "alert_user_feedback_like_message" = "如果您喜歡這款應用，拜託在 %@ 中寫一篇積極的評論，這對我真的很重要！並且，這能夠激勵我們不斷改進該應用程序 😊";

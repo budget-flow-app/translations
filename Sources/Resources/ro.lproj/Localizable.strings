@@ -1223,10 +1223,12 @@
 "user_feedback" = "feedback";
 
 /* Buttons */
-"user_feedback_message_title" = "Bună, acesta este Fabian, dezvoltatorul Budget Flow. Aveți un moment pentru a oferi feedback despre aplicație? 😊";
+"user_feedback_message_title" = "Salut, sunt Fabian, dezvoltatorul aplicației Budget Flow! 👋 Dacă îți place aplicația, m-aș bucura mult să lași o recenzie. Dacă ai întrebări sau sugestii, îmi poți scrie oricând 😊";
+"user_feedback_message_review" = "recenzie";
+"user_feedback_message_contact" = "scrie";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Îți place aplicația?";
+"alert_user_feedback_title" = "Feedback";
 
 "alert_user_feedback_like_title" = "Mulțumesc! 🎉";
 "alert_user_feedback_like_message" = "Dacă vă place aplicația, vă rugăm să scrieți o recenzie pozitivă în %@. Chiar ajută foarte mult și motivează îmbunătățirea continuă a aplicației. 😊";

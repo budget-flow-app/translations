@@ -1223,10 +1223,12 @@
 "user_feedback" = "δώσεις σχόλια";
 
 /* Buttons */
-"user_feedback_message_title" = "Γεια, αυτός είναι ο Fabian, ο προγραμματιστής του Budget Flow. Έχετε λίγο χρόνο να μου πείτε κάποια σχόλια για την εφαρμογή; 😊";
+"user_feedback_message_title" = "Γεια σου, είμαι ο Fabian, ο δημιουργός του Budget Flow! 👋 Αν σου αρέσει η εφαρμογή, θα χαιρόμουν πολύ αν άφηνες μια αξιολόγηση. Για ερωτήσεις ή προτάσεις, μπορείς να επικοινωνήσεις μαζί μου όποτε θέλεις 😊";
+"user_feedback_message_review" = "αξιολόγηση";
+"user_feedback_message_contact" = "επικοινωνήσεις μαζί μου";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Σας αρέσει η εφαρμογή;";
+"alert_user_feedback_title" = "Σχόλια";
 
 "alert_user_feedback_like_title" = "Ευχαριστούμε! 🎉";
 "alert_user_feedback_like_message" = "Αν σας αρέσει η εφαρμογή, γράψτε μια θετική κριτική στο %@. Βοηθά πραγματικά πολύ και δίνει κίνητρο στη συνεχή βελτίωση της εφαρμογής. 😊";

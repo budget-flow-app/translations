@@ -1223,10 +1223,12 @@
 "user_feedback" = "palautetta";
 
 /* Buttons */
-"user_feedback_message_title" = "Hei, tässä Fabian, Budget Flow kehittäjä. Onko sinulla hetki aikaa antaa palautetta sovelluksesta? 😊";
+"user_feedback_message_title" = "Hei, olen Fabian, Budget Flow’n kehittäjä! 👋 Jos pidät sovelluksesta, arvostaisin kovasti arvosteluasi. Jos sinulla on kysyttävää tai ehdotuksia, voit aina ottaa yhteyttä 😊";
+"user_feedback_message_review" = "arvosteluasi";
+"user_feedback_message_contact" = "ottaa yhteyttä";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Pidätkö sovelluksesta?";
+"alert_user_feedback_title" = "Palaute";
 
 "alert_user_feedback_like_title" = "Kiitos! 🎉";
 "alert_user_feedback_like_message" = "Jos pidät sovelluksesta, kirjoita positiivinen arvostelu %@en. Se auttaa todella paljon ja motivoi sovelluksen jatkuvaan parantamiseen. 😊";

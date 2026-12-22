@@ -1223,10 +1223,12 @@
 "user_feedback" = "umpan balik";
 
 /* Buttons */
-"user_feedback_message_title" = "Hai, ini Fabian, pengembang Budget Flow. Apakah Anda punya waktu untuk memberikan umpan balik tentang aplikasi? 😊";
+"user_feedback_message_title" = "Hai, saya Fabian, pengembang Budget Flow! 👋 Jika kamu menyukai aplikasi ini, saya akan sangat menghargai ulasan darimu. Jika ada pertanyaan atau saran, silakan hubungi saya kapan saja 😊";
+"user_feedback_message_review" = "ulasan";
+"user_feedback_message_contact" = "hubungi saya";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Apakah Anda menyukai aplikasi ini?";
+"alert_user_feedback_title" = "Umpan Balik";
 
 "alert_user_feedback_like_title" = "Terima kasih! 🎉";
 "alert_user_feedback_like_message" = "Jika Anda menyukai aplikasi ini, silakan tulis ulasan positif di %@. Ini sangat membantu dan memotivasi untuk terus meningkatkan aplikasi. 😊";
