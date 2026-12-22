@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Sì, puoi passare da un abbonamento attivo all'acquisto una tantum in qualsiasi momento acquistando il prodotto corrispondente nell'app. Ricordati tuttavia di annullare l'abbonamento precedente per non pagare più di una volta.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "feedback";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Ciao, sono Fabian, lo sviluppatore di Budget Flow! 👋 Se ti piace l’app, mi farebbe molto piacere ricevere una recensione. Per domande o suggerimenti, puoi contattarmi quando vuoi 😊";
+"announcement_review_rate_app_action" = "recensione";
+"announcement_review_contact_developer_action" = "contattarmi";
 
-/* Buttons */
-"user_feedback_message_title" = "Ciao, sono Fabian, lo sviluppatore di Budget Flow! 👋 Se ti piace l’app, mi farebbe molto piacere ricevere una recensione. Per domande o suggerimenti, puoi contattarmi quando vuoi 😊";
-"user_feedback_message_review" = "recensione";
-"user_feedback_message_contact" = "contattarmi";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow è ora disponibile anche su Android! 🎉 Se l’app ti piace, mi farebbe molto piacere se la consigliassi ad amici e familiari 😊";
+"announcement_android_launch_action" = "consigliassi";
+
+/* User Survey */
+"announcement_user_survey_title" = "Ciao, sono di nuovo Fabian! 👋 Mi piacerebbe sapere come usi Budget Flow e cosa potrei migliorare. Hai 2 minuti per un breve sondaggio? 😊";
+"announcement_user_survey_action" = "breve sondaggio";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Recensisci";
-
-"alert_user_feedback_like_title" = "Grazie! 🎉";
-"alert_user_feedback_like_message" = "Se ti piace l'app, sarebbe fantastico se potessi lasciare una recensione positiva nell'%@. Il tuo feedback è prezioso e ci motiva a continuare a migliorare l'app. 😊";
 "alert_user_feedback_rate_app_button" = "Valuta l'app";
-"alert_user_feedback_maybe_later_button" = "Forse più tardi";
-
-"alert_user_feedback_dislike_title" = "Suggerimenti? 🤔";
-"alert_user_feedback_dislike_message" = "Siamo spiacenti di apprendere che l'app non ha soddisfatto le tue aspettative. Per cambiare la situazione, comunicami le tue idee e suggerimenti per migliorarla. 😊";
 "alert_user_feedback_contact_developer_button" = "Contatta lo sviluppatore";
 
 

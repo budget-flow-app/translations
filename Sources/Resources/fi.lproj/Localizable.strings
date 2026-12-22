@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Kyllä, voit vaihtaa aktiivisesta tilauksesta kertaostokseen milloin tahansa ostamalla vastaavan tuotteen sovelluksesta. Muista kuitenkin peruuttaa edellinen tilauksesi, jotta et maksa enempää kuin kerran.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "palautetta";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hei, olen Fabian, Budget Flow’n kehittäjä! 👋 Jos pidät sovelluksesta, arvostaisin kovasti arvosteluasi. Jos sinulla on kysyttävää tai ehdotuksia, voit aina ottaa yhteyttä 😊";
+"announcement_review_rate_app_action" = "arvosteluasi";
+"announcement_review_contact_developer_action" = "ottaa yhteyttä";
 
-/* Buttons */
-"user_feedback_message_title" = "Hei, olen Fabian, Budget Flow’n kehittäjä! 👋 Jos pidät sovelluksesta, arvostaisin kovasti arvosteluasi. Jos sinulla on kysyttävää tai ehdotuksia, voit aina ottaa yhteyttä 😊";
-"user_feedback_message_review" = "arvosteluasi";
-"user_feedback_message_contact" = "ottaa yhteyttä";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow on nyt saatavilla myös Androidille! 🎉 Jos pidät sovelluksesta, ilahdun kovasti, jos suosittelet sitä ystävillesi ja perheellesi 😊";
+"announcement_android_launch_action" = "suosittelet";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hei, täällä taas Fabian! 👋 Haluaisin kuulla, miten käytät Budget Flow’ta ja mitä voisin parantaa. Onko sinulla 2 minuuttia aikaa lyhyeen kyselyyn? 😊";
+"announcement_user_survey_action" = "lyhyeen kyselyyn";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Palaute";
-
-"alert_user_feedback_like_title" = "Kiitos! 🎉";
-"alert_user_feedback_like_message" = "Jos pidät sovelluksesta, kirjoita positiivinen arvostelu %@en. Se auttaa todella paljon ja motivoi sovelluksen jatkuvaan parantamiseen. 😊";
 "alert_user_feedback_rate_app_button" = "Arvioi sovellus";
-"alert_user_feedback_maybe_later_button" = "Ehkä myöhemmin";
-
-"alert_user_feedback_dislike_title" = "Ehdotuksia? 🤔";
-"alert_user_feedback_dislike_message" = "Ikävä kuulla, että et vielä pidä sovelluksesta. Muuttaaksesi tämän, kerro minulle ideasi ja parannusehdotuksesi. 😊";
 "alert_user_feedback_contact_developer_button" = "Ota yhteyttä kehittäjään";
 
 

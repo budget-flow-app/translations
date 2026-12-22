@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Áno, z aktívneho predplatného môžete kedykoľvek prejsť na jednorazový nákup zakúpením príslušného produktu v aplikácii. Nezabudnite však zrušiť svoje predchádzajúce predplatné, aby ste nezaplatili viac ako raz.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "spätnej väzby";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Ahoj, tu Fabian, vývojár aplikácie Budget Flow! 👋 Ak sa ti aplikácia páči, veľmi ma poteší tvoje hodnotenie. Ak máš otázky alebo návrhy, môžeš ma kedykoľvek kontaktovať 😊";
+"announcement_review_rate_app_action" = "hodnotenie";
+"announcement_review_contact_developer_action" = "kontaktovať";
 
-/* Buttons */
-"user_feedback_message_title" = "Ahoj, tu Fabian, vývojár aplikácie Budget Flow! 👋 Ak sa ti aplikácia páči, veľmi ma poteší tvoje hodnotenie. Ak máš otázky alebo návrhy, môžeš ma kedykoľvek kontaktovať 😊";
-"user_feedback_message_review" = "hodnotenie";
-"user_feedback_message_contact" = "kontaktovať";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow je už aj pre Android! 🎉 Ak sa ti aplikácia páči, veľmi ma poteší, ak ju odporučíš priateľom a rodine 😊";
+"announcement_android_launch_action" = "odporučíš";
+
+/* User Survey */
+"announcement_user_survey_title" = "Ahoj, tu je opäť Fabian! 👋 Rád by som vedel, ako používaš Budget Flow a čo môžem zlepšiť. Máš 2 minúty na krátky dotazník? 😊";
+"announcement_user_survey_action" = "krátky dotazník";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Spätná väzba";
-
-"alert_user_feedback_like_title" = "Ďakujem! 🎉";
-"alert_user_feedback_like_message" = "Ak sa vám aplikácia páči, napíšte kladnú recenziu do %@. Naozaj to veľmi pomáha a motivuje k neustálemu zlepšovaniu aplikácie. 😊";
 "alert_user_feedback_rate_app_button" = "Ohodnotiť aplikáciu";
-"alert_user_feedback_maybe_later_button" = "Možno neskôr";
-
-"alert_user_feedback_dislike_title" = "Návrhy? 🤔";
-"alert_user_feedback_dislike_message" = "Je mi ľúto, že sa vám aplikácia zatiaľ nepáči. Ak to chcete zmeniť, povedzte mi svoje nápady a návrhy na zlepšenie. 😊";
 "alert_user_feedback_contact_developer_button" = "Kontaktovať vývojára";
 
 

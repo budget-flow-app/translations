@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Da, puteți trece de la un abonament activ la achiziția unică în orice moment, cumpărând produsul corespunzător din aplicație. Totuși, vă rugăm să nu uitați să anulați abonamentul anterior, astfel încât să nu plătiți mai mult de o singura data.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "feedback";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Salut, sunt Fabian, dezvoltatorul aplicației Budget Flow! 👋 Dacă îți place aplicația, m-aș bucura mult să lași o recenzie. Dacă ai întrebări sau sugestii, îmi poți scrie oricând 😊";
+"announcement_review_rate_app_action" = "recenzie";
+"announcement_review_contact_developer_action" = "scrie";
 
-/* Buttons */
-"user_feedback_message_title" = "Salut, sunt Fabian, dezvoltatorul aplicației Budget Flow! 👋 Dacă îți place aplicația, m-aș bucura mult să lași o recenzie. Dacă ai întrebări sau sugestii, îmi poți scrie oricând 😊";
-"user_feedback_message_review" = "recenzie";
-"user_feedback_message_contact" = "scrie";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow este acum disponibilă și pe Android! 🎉 Dacă îți place aplicația, m-aș bucura mult să o recomanzi prietenilor și familiei 😊";
+"announcement_android_launch_action" = "recomanzi";
+
+/* User Survey */
+"announcement_user_survey_title" = "Salut, sunt din nou Fabian! 👋 Aș vrea să aflu cum folosești Budget Flow și ce aș putea îmbunătăți. Ai 2 minute pentru un scurt chestionar? 😊";
+"announcement_user_survey_action" = "scurt chestionar";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Feedback";
-
-"alert_user_feedback_like_title" = "Mulțumesc! 🎉";
-"alert_user_feedback_like_message" = "Dacă vă place aplicația, vă rugăm să scrieți o recenzie pozitivă în %@. Chiar ajută foarte mult și motivează îmbunătățirea continuă a aplicației. 😊";
 "alert_user_feedback_rate_app_button" = "Evaluați aplicația";
-"alert_user_feedback_maybe_later_button" = "Poate mai târziu";
-
-"alert_user_feedback_dislike_title" = "Sugestii? 🤔";
-"alert_user_feedback_dislike_message" = "Îmi pare rău să aud că încă nu vă place aplicația. Pentru a schimba asta, vă rugăm să-mi spuneți ideile și sugestiile dvs. de îmbunătățire. 😊";
 "alert_user_feedback_contact_developer_button" = "Contactați dezvoltatorul";
 
 

@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Ja, du kan när som helst byta från en aktiv prenumeration till engångsköpet genom att köpa motsvarande produkt i appen. Kom dock ihåg att säga upp din tidigare prenumeration så att du inte betalar mer än en gång.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "feedback";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hej, jag heter Fabian och har utvecklat Budget Flow! 👋 Om du gillar appen skulle jag uppskatta ett omdöme. Du får gärna kontakta mig när som helst om du har frågor eller förslag 😊";
+"announcement_review_rate_app_action" = "omdöme";
+"announcement_review_contact_developer_action" = "kontakta mig";
 
-/* Buttons */
-"user_feedback_message_title" = "Hej, jag heter Fabian och har utvecklat Budget Flow! 👋 Om du gillar appen skulle jag uppskatta ett omdöme. Du får gärna kontakta mig när som helst om du har frågor eller förslag 😊";
-"user_feedback_message_review" = "omdöme";
-"user_feedback_message_contact" = "kontakta mig";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow finns nu även för Android! 🎉 Om du gillar appen skulle jag bli väldigt glad om du tipsar vänner och familj om den 😊";
+"announcement_android_launch_action" = "tipsar";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hej, det är Fabian igen! 👋 Jag vill gärna veta hur du använder Budget Flow och vad jag kan förbättra. Har du 2 minuter för en kort enkät? 😊";
+"announcement_user_survey_action" = "kort enkät";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Feedback";
-
-"alert_user_feedback_like_title" = "Tack! 🎉";
-"alert_user_feedback_like_message" = "Om du gillar appen, skriv en positiv recension i %@. Den hjälper verkligen mycket och motiverar till att kontinuerligt förbättra appen. 😊";
 "alert_user_feedback_rate_app_button" = "Betygsätt app";
-"alert_user_feedback_maybe_later_button" = "Kanske senare";
-
-"alert_user_feedback_dislike_title" = "Förslag? 🤔";
-"alert_user_feedback_dislike_message" = "Jag är ledsen att höra att du inte gillar appen ännu. För att ändra det, berätta för mig dina idéer och förslag till förbättringar. 😊";
 "alert_user_feedback_contact_developer_button" = "Kontakta utvecklaren";
 
 

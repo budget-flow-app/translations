@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Так, ви можете переключитися з активної підписки на одноразову покупку в будь-який час, придбавши відповідний продукт у програмі. Однак не забувайте скасувати попередню підписку, щоб не заплатити більше ніж один раз.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "залишити відгук";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Привіт, я Фабіан, розробник Budget Flow! 👋 Якщо вам подобається застосунок, буду дуже вдячний за відгук. Якщо маєте запитання чи пропозиції, можете будь-коли написати мені 😊";
+"announcement_review_rate_app_action" = "відгук";
+"announcement_review_contact_developer_action" = "написати мені";
 
-/* Buttons */
-"user_feedback_message_title" = "Привіт, я Фабіан, розробник Budget Flow! 👋 Якщо вам подобається застосунок, буду дуже вдячний за відгук. Якщо маєте запитання чи пропозиції, можете будь-коли написати мені 😊";
-"user_feedback_message_review" = "відгук";
-"user_feedback_message_contact" = "написати мені";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow тепер доступний і на Android! 🎉 Якщо тобі подобається застосунок, буду дуже радий, якщо ти порадиш його друзям і рідним 😊";
+"announcement_android_launch_action" = "порадиш";
+
+/* User Survey */
+"announcement_user_survey_title" = "Привіт, це знову Фабіан! 👋 Хочу дізнатися, як ти користуєшся Budget Flow і що я можу покращити. Маєш 2 хвилини на коротке опитування? 😊";
+"announcement_user_survey_action" = "коротке опитування";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Відгук";
-
-"alert_user_feedback_like_title" = "Дякуємо! 🎉";
-"alert_user_feedback_like_message" = "Якщо вам подобається програма, будь ласка, напишіть позитивний відгук в %@. Це дійсно дуже допомагає та мотивує постійно вдосконалювати програму. 😊";
 "alert_user_feedback_rate_app_button" = "Оцініть додаток";
-"alert_user_feedback_maybe_later_button" = "Можливо пізніше";
-
-"alert_user_feedback_dislike_title" = "Пропозиції? 🤔";
-"alert_user_feedback_dislike_message" = "Мені прикро чути, що програма вам ще не подобається. Щоб це змінити, будь ласка, скажіть мені свої ідеї та пропозиції щодо покращення. 😊";
 "alert_user_feedback_contact_developer_button" = "Зв'язатися з розробником";
 
 

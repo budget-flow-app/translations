@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Ja, du kannst jederzeit von einem aktiven Abo zum Einmalkauf wechseln, indem du das entsprechende Produkt in der App erwirbst. Vergiss aber bitte nicht, dein vorheriges Abo danach zu kündigen, damit du nicht mehrfach bezahlst.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "Feedback";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hi, hier ist Fabian, der Entwickler von Budget Flow! 👋 Wenn dir die App gefällt, würde ich mich sehr über eine Bewertung freuen. Bei Fragen oder Anregungen kannst du mich jederzeit gerne kontaktieren 😊";
+"announcement_review_rate_app_action" = "Bewertung";
+"announcement_review_contact_developer_action" = "kontaktieren";
 
-/* Buttons */
-"user_feedback_message_title" = "Hi, hier ist Fabian, der Entwickler von Budget Flow! 👋 Wenn dir die App gefällt, würde ich mich sehr über eine Bewertung freuen. Bei Fragen oder Anregungen kannst du mich jederzeit gerne kontaktieren 😊";
-"user_feedback_message_review" = "Bewertung";
-"user_feedback_message_contact" = "kontaktieren";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow gibt es jetzt auch für Android! 🎉 Wenn dir die App gefällt, würde ich mich sehr freuen, wenn du sie deinen Freunden und deiner Familie weiterempfiehlst 😊";
+"announcement_android_launch_action" = "weiterempfiehlst";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hi, hier ist nochmal Fabian! 👋 Ich würde gerne erfahren, wie du Budget Flow nutzt und was ich noch verbessern kann. Hast du 2 Minuten Zeit für eine kurze Umfrage? 😊";
+"announcement_user_survey_action" = "kurze Umfrage";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Feedback";
-
-"alert_user_feedback_like_title" = "Vielen Dank! 🎉";
-"alert_user_feedback_like_message" = "Wenn dir die App gefällt, schreibe doch gerne eine positive Bewertung im %@. Das hilft wirklich sehr und motiviert die App kontinuierlich weiter zu verbessern. 😊";
 "alert_user_feedback_rate_app_button" = "App bewerten";
-"alert_user_feedback_maybe_later_button" = "Vielleicht später";
-
-"alert_user_feedback_dislike_title" = "Vorschläge? 🤔";
-"alert_user_feedback_dislike_message" = "Schade, dass dir die App noch nicht gefällt. Um das zu ändern, schreibe doch gerne eine Nachricht oder ergänze die Feature-Roadmap mit deinen Ideen und Verbesserungsvorschlägen. 😊";
 "alert_user_feedback_contact_developer_button" = "Entwickler kontaktieren";
 
 

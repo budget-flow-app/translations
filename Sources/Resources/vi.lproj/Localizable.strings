@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Có, bạn có thể chuyển từ đăng ký hàng tháng đang hoạt động sang mua một lần bất kỳ lúc nào bằng cách mua sản phẩm tương ứng trong ứng dụng. Tuy nhiên, hãy nhớ hủy đăng ký để không phải trả tiền nhiều lần sau này.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "phản hồi";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Xin chào, mình là Fabian, nhà phát triển Budget Flow! 👋 Nếu bạn thích ứng dụng, mình rất mong nhận được đánh giá của bạn. Nếu có câu hỏi hoặc góp ý, bạn có thể liên hệ với mình bất cứ lúc nào 😊";
+"announcement_review_rate_app_action" = "đánh giá";
+"announcement_review_contact_developer_action" = "liên hệ với mình";
 
-/* Buttons */
-"user_feedback_message_title" = "Xin chào, mình là Fabian, nhà phát triển Budget Flow! 👋 Nếu bạn thích ứng dụng, mình rất mong nhận được đánh giá của bạn. Nếu có câu hỏi hoặc góp ý, bạn có thể liên hệ với mình bất cứ lúc nào 😊";
-"user_feedback_message_review" = "đánh giá";
-"user_feedback_message_contact" = "liên hệ với mình";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow hiện đã có trên Android! 🎉 Nếu bạn thích ứng dụng, mình sẽ rất vui nếu bạn giới thiệu cho bạn bè và gia đình 😊";
+"announcement_android_launch_action" = "giới thiệu";
+
+/* User Survey */
+"announcement_user_survey_title" = "Chào bạn, lại là Fabian đây! 👋 Mình muốn biết bạn dùng Budget Flow như thế nào và mình có thể cải thiện điều gì. Bạn có 2 phút để làm một khảo sát ngắn không? 😊";
+"announcement_user_survey_action" = "khảo sát ngắn";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Phản hồi";
-
-"alert_user_feedback_like_title" = "Cảm ơn! 🎉";
-"alert_user_feedback_like_message" = "Nếu bạn thích ứng dụng này, vui lòng viết đánh giá tích cực trong %@. Nó thực sự giúp chúng tôi rất nhiều và tạo động lực để không ngừng cải tiến ứng dụng. 😊";
 "alert_user_feedback_rate_app_button" = "Đánh giá";
-"alert_user_feedback_maybe_later_button" = "Để sau";
-
-"alert_user_feedback_dislike_title" = "Đề xuất? 🤔";
-"alert_user_feedback_dislike_message" = "Tôi rất tiếc khi biết rằng bạn chưa thích ứng dụng này. Để thay đổi điều đó, vui lòng cho tôi biết ý tưởng và đề xuất cải tiến của bạn. 😊";
 "alert_user_feedback_contact_developer_button" = "Liên hệ với nhà phát triển";
 
 

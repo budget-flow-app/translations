@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Da, možete se prebaciti s aktivne pretplate na jednokratnu kupnju u bilo kojem trenutku kupnjom odgovarajućeg proizvoda u aplikaciji. Međutim, ne zaboravite otkazati prethodnu pretplatu kako ne biste platili više od jednom.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "povratne informacije";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Bok, ja sam Fabian, autor aplikacije Budget Flow! 👋 Ako ti se aplikacija sviđa, puno bi mi značila tvoja ocjena. Ako imaš pitanja ili prijedloge, slobodno mi se javi u bilo kojem trenutku 😊";
+"announcement_review_rate_app_action" = "ocjena";
+"announcement_review_contact_developer_action" = "javi";
 
-/* Buttons */
-"user_feedback_message_title" = "Bok, ja sam Fabian, autor aplikacije Budget Flow! 👋 Ako ti se aplikacija sviđa, puno bi mi značila tvoja ocjena. Ako imaš pitanja ili prijedloge, slobodno mi se javi u bilo kojem trenutku 😊";
-"user_feedback_message_review" = "ocjena";
-"user_feedback_message_contact" = "javi";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow sada je dostupan i za Android! 🎉 Ako ti se aplikacija sviđa, bilo bi mi jako drago da je preporučiš prijateljima i obitelji 😊";
+"announcement_android_launch_action" = "preporučiš";
+
+/* User Survey */
+"announcement_user_survey_title" = "Bok, opet Fabian! 👋 Volio bih znati kako koristiš Budget Flow i što mogu poboljšati. Imaš li 2 minute za kratku anketu? 😊";
+"announcement_user_survey_action" = "kratku anketu";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Povratne informacije";
-
-"alert_user_feedback_like_title" = "Hvala! 🎉";
-"alert_user_feedback_like_message" = "Ako vam se sviđa aplikacija, molimo vas da napišete pozitivnu recenziju u %@. Stvarno puno pomaže i motivira nas da stalno poboljšavamo aplikaciju. 😊";
 "alert_user_feedback_rate_app_button" = "Ocijenite aplikaciju";
-"alert_user_feedback_maybe_later_button" = "Možda kasnije";
-
-"alert_user_feedback_dislike_title" = "Prijedlozi? 🤔";
-"alert_user_feedback_dislike_message" = "Žao mi je čuti da vam se aplikacija još ne sviđa. Da biste to promijenili, recite mi svoje ideje i prijedloge za poboljšanje. 😊";
 "alert_user_feedback_contact_developer_button" = "Kontaktirajte programera";
 
 

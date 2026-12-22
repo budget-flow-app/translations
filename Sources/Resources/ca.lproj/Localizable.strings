@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Sí, pots canviar d'una subscripció activa a la compra única en qualsevol moment comprant el producte corresponent a l'app. No obstant això, recorda cancel·lar la teva subscripció anterior per no pagar més d'una vegada.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "opinió";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hola, soc en Fabian, el desenvolupador de Budget Flow! 👋 Si t’agrada l’app, t’agrairia molt que deixessis una ressenya. Si tens preguntes o suggeriments, pots escriure’m quan vulguis 😊";
+"announcement_review_rate_app_action" = "ressenya";
+"announcement_review_contact_developer_action" = "escriure’m";
 
-/* Buttons */
-"user_feedback_message_title" = "Hola, soc en Fabian, el desenvolupador de Budget Flow! 👋 Si t’agrada l’app, t’agrairia molt que deixessis una ressenya. Si tens preguntes o suggeriments, pots escriure’m quan vulguis 😊";
-"user_feedback_message_review" = "ressenya";
-"user_feedback_message_contact" = "escriure’m";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow ja està disponible també per a Android! 🎉 Si t’agrada l’app, m’encantaria que la recomanessis als teus amics i familiars 😊";
+"announcement_android_launch_action" = "recomanessis";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hola, torno a ser en Fabian! 👋 M’agradaria saber com fas servir Budget Flow i què podria millorar. Tens 2 minuts per a una enquesta breu? 😊";
+"announcement_user_survey_action" = "enquesta breu";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Comentaris";
-
-"alert_user_feedback_like_title" = "Gràcies! 🎉";
-"alert_user_feedback_like_message" = "Si t'agrada l'app, escriu una ressenya positiva a l'%@. Realment ajuda molt i motiva a millorar contínuament l'app. 😊";
 "alert_user_feedback_rate_app_button" = "Qualificar app";
-"alert_user_feedback_maybe_later_button" = "Potser més tard";
-
-"alert_user_feedback_dislike_title" = "Suggeriments? 🤔";
-"alert_user_feedback_dislike_message" = "Em sap greu saber que encara no t'agrada l'app. Per canviar això, explica'm les teves idees i suggeriments per millorar-la. 😊";
 "alert_user_feedback_contact_developer_button" = "Contactar amb el desenvolupador";
 
 

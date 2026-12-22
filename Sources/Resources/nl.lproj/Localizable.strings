@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Ja, je kunt op elk moment overstappen van een actief abonnement naar de eenmalige aankoop door het bijbehorende product in de app aan te schaffen. Vergeet echter niet je eerdere abonnement te annuleren, zodat je niet dubbel betaalt.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "feedback";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hoi, ik ben Fabian, de ontwikkelaar van Budget Flow! 👋 Als je de app fijn vindt, zou ik een beoordeling erg waarderen. Voor vragen of suggesties kun je altijd contact met me opnemen 😊";
+"announcement_review_rate_app_action" = "beoordeling";
+"announcement_review_contact_developer_action" = "contact met me opnemen";
 
-/* Buttons */
-"user_feedback_message_title" = "Hoi, ik ben Fabian, de ontwikkelaar van Budget Flow! 👋 Als je de app fijn vindt, zou ik een beoordeling erg waarderen. Voor vragen of suggesties kun je altijd contact met me opnemen 😊";
-"user_feedback_message_review" = "beoordeling";
-"user_feedback_message_contact" = "contact met me opnemen";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow is er nu ook voor Android! 🎉 Als je de app fijn vindt, zou ik het erg waarderen als je hem aanraadt aan je vrienden en familie 😊";
+"announcement_android_launch_action" = "aanraadt";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hoi, Fabian hier weer! 👋 Ik hoor graag hoe je Budget Flow gebruikt en wat ik kan verbeteren. Heb je 2 minuten voor een korte enquête? 😊";
+"announcement_user_survey_action" = "korte enquête";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Feedback";
-
-"alert_user_feedback_like_title" = "Bedankt! 🎉";
-"alert_user_feedback_like_message" = "Als de app je bevalt, schrijf dan een positieve recensie in de %@. Dat helpt enorm en motiveert om de app continu te verbeteren. 😊";
 "alert_user_feedback_rate_app_button" = "Beoordeel app";
-"alert_user_feedback_maybe_later_button" = "Misschien later";
-
-"alert_user_feedback_dislike_title" = "Suggesties? 🤔";
-"alert_user_feedback_dislike_message" = "Het spijt me te horen dat je de app nog niet leuk vindt. Als je dit wilt veranderen, vertel me dan je ideeën en suggesties voor verbetering. 😊";
 "alert_user_feedback_contact_developer_button" = "Neem contact op met ontwikkelaar";
 
 

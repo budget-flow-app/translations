@@ -1219,24 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Ya, Anda dapat beralih dari langganan aktif ke pembelian satu kali kapan saja dengan membeli produk yang sesuai di aplikasi. Namun, jangan lupa untuk membatalkan langganan Anda sebelumnya agar Anda tidak membayar lebih dari sekali.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "umpan balik";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hai, saya Fabian, pengembang Budget Flow! 👋 Jika kamu menyukai aplikasi ini, saya akan sangat menghargai ulasan darimu. Jika ada pertanyaan atau saran, silakan hubungi saya kapan saja 😊";
+"announcement_review_rate_app_action" = "ulasan";
+"announcement_review_contact_developer_action" = "hubungi saya";
 
-/* Buttons */
-"user_feedback_message_title" = "Hai, saya Fabian, pengembang Budget Flow! 👋 Jika kamu menyukai aplikasi ini, saya akan sangat menghargai ulasan darimu. Jika ada pertanyaan atau saran, silakan hubungi saya kapan saja 😊";
-"user_feedback_message_review" = "ulasan";
-"user_feedback_message_contact" = "hubungi saya";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow kini juga tersedia di Android! 🎉 Kalau kamu suka aplikasi ini, aku akan sangat senang kalau kamu merekomendasikannya kepada teman dan keluarga 😊";
+"announcement_android_launch_action" = "merekomendasikannya";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hai, ini Fabian lagi! 👋 Aku ingin tahu cara kamu menggunakan Budget Flow dan apa yang bisa aku tingkatkan. Ada 2 menit untuk survei singkat? 😊";
+"announcement_user_survey_action" = "survei singkat";
 
 /* Alert Views */
 "alert_user_feedback_title" = "Umpan Balik";
-
-"alert_user_feedback_like_title" = "Terima kasih! 🎉";
-"alert_user_feedback_like_message" = "Jika Anda menyukai aplikasi ini, silakan tulis ulasan positif di %@. Ini sangat membantu dan memotivasi untuk terus meningkatkan aplikasi. 😊";
 "alert_user_feedback_rate_app_button" = "Nilai Aplikasi";
-"alert_user_feedback_maybe_later_button" = "Mungkin nanti";
-
-"alert_user_feedback_dislike_title" = "Saran? 🤔";
-"alert_user_feedback_dislike_message" = "Mohon maaf atas ketidaknyamanan yang Anda alami karena belum menyukai aplikasi ini. Untuk mengubahnya, silakan hubungi saya secara langsung atau tambahkan ide dan saran Anda ke peta jalan fitur. 😊";
 "alert_user_feedback_contact_developer_button" = "Hubungi pengembang";
 
 
