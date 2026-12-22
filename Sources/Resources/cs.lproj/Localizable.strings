@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Ano, z aktivního předplatného můžete kdykoli přejít na jednorázový nákup zakoupením odpovídajícího produktu v aplikaci. Nezapomeňte však zrušit své předchozí předplatné, abyste nezaplatili více než jednou.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "zpětné vazby";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Ahoj, tady Fabian, vývojář aplikace Budget Flow! 👋 Pokud se ti aplikace líbí, budu moc rád za hodnocení. S dotazy a návrhy mě můžeš kdykoli kontaktovat 😊";
+"announcement_review_rate_app_action" = "hodnocení";
+"announcement_review_contact_developer_action" = "kontaktovat";
 
-/* Buttons */
-"user_feedback_message_title" = "Ahoj, tady Fabian, vývojář Budget Flow. Máte chvilku na zaslání zpětné vazby k aplikaci? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow je teď i pro Android! 🎉 Pokud se ti aplikace líbí, budu moc rád, když ji doporučíš přátelům a rodině 😊";
+"announcement_android_launch_action" = "doporučíš";
+
+/* User Survey */
+"announcement_user_survey_title" = "Ahoj, tady zase Fabian! 👋 Rád bych věděl, jak Budget Flow používáš a co bych mohl vylepšit. Máš 2 minuty na krátký dotazník? 😊";
+"announcement_user_survey_action" = "krátký dotazník";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Líbí se vám aplikace?";
-
-"alert_user_feedback_like_title" = "Děkuji! 🎉";
-"alert_user_feedback_like_message" = "Pokud se vám aplikace líbí, napište prosím kladnou recenzi do %@. Opravdu to hodně pomáhá a motivuje aplikaci neustále vylepšovat. 😊";
+"alert_user_feedback_title" = "Zpětná vazba";
 "alert_user_feedback_rate_app_button" = "Hodnocení aplikace";
-"alert_user_feedback_maybe_later_button" = "Možná později";
-
-"alert_user_feedback_dislike_title" = "Návrhy? 🤔";
-"alert_user_feedback_dislike_message" = "Je nám líto, že se vám aplikace zatím nelíbí. Chcete-li to změnit, řekněte mi své nápady a návrhy na zlepšení. 😊";
 "alert_user_feedback_contact_developer_button" = "Kontaktovat vývojáře";
 
 

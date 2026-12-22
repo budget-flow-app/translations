@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Tak, w każdej chwili możesz przejść z aktywnej subskrypcji na jednorazowy zakup, kupując odpowiedni produkt w aplikacji. Pamiętaj jednak, aby anulować poprzednią subskrypcję, aby nie zapłacić więcej niż raz.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "opinią";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Cześć, tu Fabian, twórca Budget Flow! 👋 Jeśli podoba Ci się aplikacja, będę bardzo wdzięczny za ocenę. Jeśli masz pytania lub sugestie, możesz do mnie napisać w każdej chwili 😊";
+"announcement_review_rate_app_action" = "ocenę";
+"announcement_review_contact_developer_action" = "napisać";
 
-/* Buttons */
-"user_feedback_message_title" = "Cześć, tu Fabian, programista Budget Flow. Czy masz chwilę, aby podzielić się swoją opinią na temat aplikacji? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow jest już dostępny także na Androidzie! 🎉 Jeśli podoba Ci się aplikacja, będzie mi bardzo miło, jeśli polecisz ją znajomym i rodzinie 😊";
+"announcement_android_launch_action" = "polecisz";
+
+/* User Survey */
+"announcement_user_survey_title" = "Cześć, tu znowu Fabian! 👋 Chętnie dowiem się, jak korzystasz z Budget Flow i co mogę poprawić. Masz 2 minuty na krótką ankietę? 😊";
+"announcement_user_survey_action" = "krótką ankietę";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Czy podoba Ci się ta aplikacja?";
-
-"alert_user_feedback_like_title" = "Dziękujemy! 🎉";
-"alert_user_feedback_like_message" = "Jeśli podoba Ci się aplikacja, napisz pozytywną recenzję w %@. To naprawdę bardzo pomaga i motywuje do ciągłego ulepszania aplikacji. 😊";
+"alert_user_feedback_title" = "Opinia";
 "alert_user_feedback_rate_app_button" = "Oceń aplikację";
-"alert_user_feedback_maybe_later_button" = "Może później";
-
-"alert_user_feedback_dislike_title" = "Sugestie? 🤔";
-"alert_user_feedback_dislike_message" = "Przykro mi, że jeszcze nie podoba Ci się ta aplikacja. Aby to zmienić, podziel się ze mną swoimi pomysłami i sugestiami dotyczącymi ulepszeń. 😊";
 "alert_user_feedback_contact_developer_button" = "Skontaktuj się z programistą";
 
 

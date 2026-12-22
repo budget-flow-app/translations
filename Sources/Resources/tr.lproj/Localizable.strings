@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Evet, uygulamada ilgili ürünü satın alarak etkin abonelikten tek seferlik satın almaya istediğiniz zaman geçebilirsiniz. Ancak birden fazla ödeme yapmamak için önceki aboneliğinizi iptal etmeyi unutmayın.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "geri bildirimde";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Merhaba, ben Budget Flow’un geliştiricisi Fabian! 👋 Uygulamayı beğendiysen bir değerlendirme bırakırsan çok sevinirim. Soruların veya önerilerin için istediğin zaman bana ulaşabilirsin 😊";
+"announcement_review_rate_app_action" = "değerlendirme";
+"announcement_review_contact_developer_action" = "bana ulaşabilirsin";
 
-/* Buttons */
-"user_feedback_message_title" = "Merhaba, ben Budget Flow'un geliştiricisi Fabian. Uygulama hakkında geri bildirimde bulunmak için biraz vaktiniz var mı? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow artık Android’de de var! 🎉 Uygulamayı beğendiysen arkadaşlarına ve ailene önerirsen çok sevinirim 😊";
+"announcement_android_launch_action" = "önerirsen";
+
+/* User Survey */
+"announcement_user_survey_title" = "Merhaba, yine ben Fabian! 👋 Budget Flow’u nasıl kullandığını ve neleri iyileştirebileceğimi öğrenmek isterim. Kısa bir anket için 2 dakikan var mı? 😊";
+"announcement_user_survey_action" = "Kısa bir anket";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Uygulamayı beğendiniz mi?";
-
-"alert_user_feedback_like_title" = "Teşekkürler! 🎉";
-"alert_user_feedback_like_message" = "Uygulamayı beğendiyseniz, lütfen %@'da olumlu bir eleştiri yazın. Bu gerçekten çok yardımcı oluyor ve uygulamayı sürekli geliştirmek için motive ediyor. 😊";
+"alert_user_feedback_title" = "Geri Bildirim";
 "alert_user_feedback_rate_app_button" = "Uygulamayı Derecelendir";
-"alert_user_feedback_maybe_later_button" = "Belki daha sonra";
-
-"alert_user_feedback_dislike_title" = "Öneriler mi? 🤔";
-"alert_user_feedback_dislike_message" = "Uygulamayı henüz beğenmediğinizi duyduğuma üzüldüm. Bunu değiştirmek için lütfen fikirlerinizi ve iyileştirme önerilerinizi bana bildirin. 😊";
 "alert_user_feedback_contact_developer_button" = "Geliştiriciyle iletişime geçin";
 
 

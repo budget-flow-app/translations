@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Yes, you can switch from an active subscription to the one-time purchase at any time by purchasing the corresponding product in the app. However, please remember to cancel your previous subscription so that you don't pay more than once.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "feedback";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hi, I’m Fabian, the developer of Budget Flow! 👋 If you’re enjoying the app, I’d really appreciate a review. If you have any questions or suggestions, feel free to contact me anytime 😊";
+"announcement_review_rate_app_action" = "review";
+"announcement_review_contact_developer_action" = "contact me";
 
-/* Buttons */
-"user_feedback_message_title" = "Hi, this is Fabian, the developer of Budget Flow. Do you have a moment to give me some feedback on the app? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow is now available on Android too! 🎉 If you’re enjoying the app, I’d really appreciate it if you shared it with your friends and family 😊";
+"announcement_android_launch_action" = "shared it";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hi, it’s Fabian again! 👋 I’d love to know how you use Budget Flow and what I could improve. Do you have 2 minutes for a short survey? 😊";
+"announcement_user_survey_action" = "short survey";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Do you like the app?";
-
-"alert_user_feedback_like_title" = "Thank you! 🎉";
-"alert_user_feedback_like_message" = "If you like the app, please write a positive review in the %@. It really helps a lot and motivates me to continuously improve the app. 😊";
+"alert_user_feedback_title" = "Feedback";
 "alert_user_feedback_rate_app_button" = "Rate App";
-"alert_user_feedback_maybe_later_button" = "Maybe later";
-
-"alert_user_feedback_dislike_title" = "Suggestions? 🤔";
-"alert_user_feedback_dislike_message" = "I'm sorry to hear that you don't like the app yet. To change that, please contact me directly or add your ideas and suggestions to the feature roadmap. 😊";
 "alert_user_feedback_contact_developer_button" = "Contact developer";
 
 

@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Ναι, μπορείτε να μεταβείτε από μια ενεργή συνδρομή στην εφάπαξ αγορά ανά πάσα στιγμή αγοράζοντας το αντίστοιχο προϊόν στην εφαρμογή. Ωστόσο, θυμηθείτε να ακυρώσετε την προηγούμενη συνδρομή σας για να μην πληρώσετε περισσότερα από μια φορά.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "δώσεις σχόλια";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Γεια σου, είμαι ο Fabian, ο δημιουργός του Budget Flow! 👋 Αν σου αρέσει η εφαρμογή, θα χαιρόμουν πολύ αν άφηνες μια αξιολόγηση. Για ερωτήσεις ή προτάσεις, μπορείς να επικοινωνήσεις μαζί μου όποτε θέλεις 😊";
+"announcement_review_rate_app_action" = "αξιολόγηση";
+"announcement_review_contact_developer_action" = "επικοινωνήσεις μαζί μου";
 
-/* Buttons */
-"user_feedback_message_title" = "Γεια, αυτός είναι ο Fabian, ο προγραμματιστής του Budget Flow. Έχετε λίγο χρόνο να μου πείτε κάποια σχόλια για την εφαρμογή; 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Το Budget Flow είναι πλέον διαθέσιμο και για Android! 🎉 Αν σου αρέσει η εφαρμογή, θα χαρώ πολύ αν τη συστήσεις στους φίλους και την οικογένειά σου 😊";
+"announcement_android_launch_action" = "συστήσεις";
+
+/* User Survey */
+"announcement_user_survey_title" = "Γεια, είμαι πάλι ο Fabian! 👋 Θα ήθελα να μάθω πώς χρησιμοποιείς το Budget Flow και τι μπορώ να βελτιώσω. Έχεις 2 λεπτά για μια σύντομη έρευνα; 😊";
+"announcement_user_survey_action" = "σύντομη έρευνα";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Σας αρέσει η εφαρμογή;";
-
-"alert_user_feedback_like_title" = "Ευχαριστούμε! 🎉";
-"alert_user_feedback_like_message" = "Αν σας αρέσει η εφαρμογή, γράψτε μια θετική κριτική στο %@. Βοηθά πραγματικά πολύ και δίνει κίνητρο στη συνεχή βελτίωση της εφαρμογής. 😊";
+"alert_user_feedback_title" = "Σχόλια";
 "alert_user_feedback_rate_app_button" = "Βαθμολογήστε την εφαρμογή";
-"alert_user_feedback_maybe_later_button" = "Ίσως αργότερα";
-
-"alert_user_feedback_dislike_title" = "Προτάσεις; 🤔";
-"alert_user_feedback_dislike_message" = "Λυπάμαι που δεν σας αρέσει ακόμα η εφαρμογή. Για να το αλλάξετε αυτό, πείτε μου τις ιδέες και τις προτάσεις σας για βελτίωση. 😊";
 "alert_user_feedback_contact_developer_button" = "Επικοινωνήστε με τον προγραμματιστή";
 
 

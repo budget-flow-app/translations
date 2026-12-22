@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "نعم، يمكنك التبديل من اشتراك نشط إلى شراء لمرة واحدة في أي وقت عن طريق شراء المنتج المقابل في التطبيق. ومع ذلك، تأكد من إلغاء اشتراكك السابق لتجنب الدفع أكثر من مرة.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "التعليقات";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "مرحبًا، أنا فابيان، مطوّر Budget Flow! 👋 إذا أعجبك التطبيق، فسيسعدني كثيرًا أن تترك تقييمًا. إذا كانت لديك أي أسئلة أو اقتراحات، يمكنك التواصل معي في أي وقت 😊";
+"announcement_review_rate_app_action" = "تقييمًا";
+"announcement_review_contact_developer_action" = "التواصل معي";
 
-/* Buttons */
-"user_feedback_message_title" = "مرحبًا، أنا فابيان، مطور Budget Flow. هل لديك دقيقة لترك تعليق حول التطبيق؟ 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "أصبح Budget Flow متاحًا الآن على Android أيضًا! 🎉 إذا أعجبك التطبيق، فسيسعدني كثيرًا أن توصي به أصدقاءك وأفراد عائلتك 😊";
+"announcement_android_launch_action" = "توصي به";
+
+/* User Survey */
+"announcement_user_survey_title" = "مرحبًا، أنا فابيان مجددًا! 👋 أود معرفة كيف تستخدم Budget Flow وما الذي يمكنني تحسينه. هل لديك دقيقتان للمشاركة في استبيان قصير؟ 😊";
+"announcement_user_survey_action" = "استبيان قصير";
 
 /* Alert Views */
-"alert_user_feedback_title" = "هل أعجبك التطبيق؟";
-
-"alert_user_feedback_like_title" = "شكرًا لك! 🎉";
-"alert_user_feedback_like_message" = "إذا أعجبك التطبيق، فاكتب تقييمًا إيجابيًا في %@. إنه يساعدنا كثيرًا حقًا ويحفزنا على تحسين التطبيق باستمرار. 😊";
+"alert_user_feedback_title" = "الملاحظات";
 "alert_user_feedback_rate_app_button" = "تقييم التطبيق";
-"alert_user_feedback_maybe_later_button" = "ربما لاحقًا";
-
-"alert_user_feedback_dislike_title" = "اقتراحات؟ 🤔";
-"alert_user_feedback_dislike_message" = "يؤسفني سماع أنك لم تحب التطبيق بعد. لتغيير هذا، يرجى مشاركة أفكارك واقتراحاتك للتحسين. 😊";
 "alert_user_feedback_contact_developer_button" = "اتصل بالمطور";
 
 

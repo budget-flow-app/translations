@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Sí, puedes cambiar de una suscripción activa a la compra única en cualquier momento comprando el producto correspondiente en la app. Sin embargo, recuerda cancelar tu suscripción anterior para no pagar más de una vez.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "opinión";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "¡Hola! Soy Fabian, el desarrollador de Budget Flow 👋 Si te gusta la app, te agradecería mucho que dejaras una reseña. Si tienes preguntas o sugerencias, puedes escribirme cuando quieras 😊";
+"announcement_review_rate_app_action" = "reseña";
+"announcement_review_contact_developer_action" = "escribirme";
 
-/* Buttons */
-"user_feedback_message_title" = "Hola, soy Fabian, el desarrollador de Budget Flow. ¿Tienes un momento para dar tu opinión sobre la app? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "¡Budget Flow ya está disponible también en Android! 🎉 Si te gusta la app, me encantaría que la recomendaras a tus amigos y familiares 😊";
+"announcement_android_launch_action" = "recomendaras";
+
+/* User Survey */
+"announcement_user_survey_title" = "¡Hola, soy Fabian de nuevo! 👋 Me gustaría saber cómo usas Budget Flow y qué podría mejorar. ¿Tienes 2 minutos para una breve encuesta? 😊";
+"announcement_user_survey_action" = "breve encuesta";
 
 /* Alert Views */
-"alert_user_feedback_title" = "¿Te gusta la app?";
-
-"alert_user_feedback_like_title" = "¡Gracias! 🎉";
-"alert_user_feedback_like_message" = "Si te gusta la app, escribe una reseña positiva en la %@. Realmente ayuda mucho y motiva a mejorar continuamente la app. 😊";
+"alert_user_feedback_title" = "Comentarios";
 "alert_user_feedback_rate_app_button" = "Calificar app";
-"alert_user_feedback_maybe_later_button" = "Tal vez más tarde";
-
-"alert_user_feedback_dislike_title" = "¿Sugerencias? 🤔";
-"alert_user_feedback_dislike_message" = "Lamento saber que todavía no te gusta la app. Para cambiar eso, cuéntame tus ideas y sugerencias para mejorar. 😊";
 "alert_user_feedback_contact_developer_button" = "Contactar al desarrollador";
 
 

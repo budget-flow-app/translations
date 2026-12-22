@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Ja, du kan når som helst bytte fra et aktivt abonnement til engangskjøpet ved å kjøpe det tilsvarende produktet i appen. Husk imidlertid å si opp ditt tidligere abonnement slik at du ikke betaler mer enn en gang.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "tilbakemelding";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Hei, jeg heter Fabian og har utviklet Budget Flow! 👋 Hvis du liker appen, setter jeg stor pris på en vurdering. Har du spørsmål eller forslag, kan du når som helst kontakte meg 😊";
+"announcement_review_rate_app_action" = "vurdering";
+"announcement_review_contact_developer_action" = "kontakte meg";
 
-/* Buttons */
-"user_feedback_message_title" = "Hei, dette er Fabian, utvikleren av Budget Flow. Har du et øyeblikk til å gi tilbakemelding om appen? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow finnes nå også for Android! 🎉 Hvis du liker appen, setter jeg stor pris på om du anbefaler den til venner og familie 😊";
+"announcement_android_launch_action" = "anbefaler";
+
+/* User Survey */
+"announcement_user_survey_title" = "Hei, det er Fabian igjen! 👋 Jeg vil gjerne høre hvordan du bruker Budget Flow, og hva jeg kan forbedre. Har du 2 minutter til en kort spørreundersøkelse? 😊";
+"announcement_user_survey_action" = "kort spørreundersøkelse";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Liker du appen?";
-
-"alert_user_feedback_like_title" = "Takk! 🎉";
-"alert_user_feedback_like_message" = "Hvis du liker appen, vennligst skriv en positiv anmeldelse i %@. Den hjelper virkelig mye og motiverer til kontinuerlig å forbedre appen. 😊";
+"alert_user_feedback_title" = "Tilbakemelding";
 "alert_user_feedback_rate_app_button" = "Vurder app";
-"alert_user_feedback_maybe_later_button" = "Kanskje senere";
-
-"alert_user_feedback_dislike_title" = "Forslag? 🤔";
-"alert_user_feedback_dislike_message" = "Jeg beklager å høre at du ikke liker appen ennå. For å endre det, vennligst fortell meg dine ideer og forslag til forbedringer. 😊";
 "alert_user_feedback_contact_developer_button" = "Kontakt utvikler";
 
 

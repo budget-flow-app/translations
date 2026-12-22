@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "ได้ คุณสามารถเปลี่ยนจากการสมัครสมาชิกที่ใช้งานอยู่เป็นการซื้อครั้งเดียวได้ทุกเมื่อโดยซื้อผลิตภัณฑ์ที่เกี่ยวข้องในแอป แต่อย่าลืมยกเลิกการสมัครสมาชิกเดิมเพื่อไม่ให้ชำระเงินซ้ำ";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "คำติชม";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "สวัสดีครับ ผม Fabian ผู้พัฒนา Budget Flow 👋 ถ้าคุณชอบแอปนี้ ผมจะดีใจมากหากคุณช่วย เขียนรีวิว หากมีคำถามหรือข้อเสนอแนะ สามารถ ติดต่อผม ได้เสมอครับ 😊";
+"announcement_review_rate_app_action" = "เขียนรีวิว";
+"announcement_review_contact_developer_action" = "ติดต่อผม";
 
-/* Buttons */
-"user_feedback_message_title" = "สวัสดี ฉันชื่อ Fabian ผู้พัฒนา Budget Flow. คุณมีเวลาแสดงความคิดเห็นเกี่ยวกับแอปสักครู่หรือไม่? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "ตอนนี้ Budget Flow มีให้ใช้บน Android แล้ว! 🎉 ถ้าคุณชอบแอปนี้ ผมจะดีใจมากหากคุณช่วย แนะนำ ให้เพื่อนและครอบครัวรู้จัก 😊";
+"announcement_android_launch_action" = "แนะนำ";
+
+/* User Survey */
+"announcement_user_survey_title" = "สวัสดีครับ ฟาเบียนเองอีกครั้ง! 👋 ผมอยากทราบว่าคุณใช้ Budget Flow อย่างไรและมีอะไรที่ผมปรับปรุงได้บ้าง พอมีเวลา 2 นาทีทำแบบสอบถามสั้น ๆ ไหมครับ 😊";
+"announcement_user_survey_action" = "แบบสอบถามสั้น ๆ";
 
 /* Alert Views */
-"alert_user_feedback_title" = "คุณชอบแอปนี้หรือไม่";
-
-"alert_user_feedback_like_title" = "ขอบคุณ! 🎉";
-"alert_user_feedback_like_message" = "หากคุณชอบแอปนี้ โปรดเขียนรีวิวเชิงบวกใน %@ มันช่วยได้มากจริงๆ และกระตุ้นให้ปรับปรุงแอปอย่างต่อเนื่อง 😊";
+"alert_user_feedback_title" = "คำติชม";
 "alert_user_feedback_rate_app_button" = "ให้คะแนนแอป";
-"alert_user_feedback_maybe_later_button" = "อาจจะภายหลัง";
-
-"alert_user_feedback_dislike_title" = "ข้อเสนอแนะ? 🤔";
-"alert_user_feedback_dislike_message" = "ฉันเสียใจที่ได้ทราบว่าคุณยังไม่ชอบแอป หากต้องการเปลี่ยนแปลง โปรดบอกแนวคิดและข้อเสนอแนะของคุณสำหรับการปรับปรุงให้ฉันทราบ 😊";
 "alert_user_feedback_contact_developer_button" = "ติดต่อผู้พัฒนา";
 
 

@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Da, z aktivne naročnine lahko kadarkoli preklopite na enkratni nakup z nakupom ustreznega izdelka v aplikaciji. Vendar ne pozabite preklicati svoje prejšnje naročnine, da ne boste plačali več kot enkrat.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "povratne informacije";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Živjo, sem Fabian, razvijalec aplikacije Budget Flow! 👋 Če ti je aplikacija všeč, bom zelo vesel tvoje ocene. Če imaš vprašanja ali predloge, mi lahko kadar koli pišeš 😊";
+"announcement_review_rate_app_action" = "ocene";
+"announcement_review_contact_developer_action" = "pišeš";
 
-/* Buttons */
-"user_feedback_message_title" = "Živjo, sem Fabian, razvijalec Budget Flow. Ali imate trenutek, da mi podate povratne informacije o aplikaciji? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow je zdaj na voljo tudi za Android! 🎉 Če ti je aplikacija všeč, bom zelo vesel, če jo priporočiš prijateljem in družini 😊";
+"announcement_android_launch_action" = "priporočiš";
+
+/* User Survey */
+"announcement_user_survey_title" = "Živjo, spet Fabian! 👋 Zanima me, kako uporabljaš Budget Flow in kaj lahko izboljšam. Imaš 2 minuti za kratko anketo? 😊";
+"announcement_user_survey_action" = "kratko anketo";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Vam je aplikacija všeč?";
-
-"alert_user_feedback_like_title" = "Hvala! 🎉";
-"alert_user_feedback_like_message" = "Če vam je aplikacija všeč, prosimo, napišite pozitivno oceno v %@. Res veliko pomaga in motivira za nenehno izboljševanje aplikacije. 😊";
+"alert_user_feedback_title" = "Povratne informacije";
 "alert_user_feedback_rate_app_button" = "Oceni aplikacijo";
-"alert_user_feedback_maybe_later_button" = "Mogoče kasneje";
-
-"alert_user_feedback_dislike_title" = "Predlogi? 🤔";
-"alert_user_feedback_dislike_message" = "Žal mi je, da vam aplikacija še ni všeč. Da to spremenimo, me prosimo kontaktirajte neposredno ali dodajte svoje ideje in predloge na seznam funkcij. 😊";
 "alert_user_feedback_contact_developer_button" = "Kontaktiraj razvijalca";
 
 

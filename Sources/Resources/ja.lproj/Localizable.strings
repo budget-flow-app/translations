@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "はい、アプリ内で対応する製品を購入すると、いつでもサブスクリプションから買い切り購入に切り替えられます。二重に支払わないよう、以前のサブスクリプションの解約を忘れないでください。";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "フィードバック";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "こんにちは、Budget Flow の開発者の Fabian です！👋 アプリを気に入っていただけたら、レビューを書いていただけるとうれしいです。ご質問やご提案がありましたら、いつでもお気軽にご連絡ください 😊";
+"announcement_review_rate_app_action" = "レビュー";
+"announcement_review_contact_developer_action" = "ご連絡ください";
 
-/* Buttons */
-"user_feedback_message_title" = "こんにちは、Budget Flow開発者の Fabian です。アプリについてフィードバックの時間をいただけますか? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow が Android にも登場しました！🎉 アプリを気に入っていただけたら、ご友人やご家族にもおすすめしていただけるとうれしいです 😊";
+"announcement_android_launch_action" = "おすすめ";
+
+/* User Survey */
+"announcement_user_survey_title" = "こんにちは、またまた Fabian です！👋 Budget Flow の使い方や改善できる点を教えてください。2 分ほどの簡単なアンケートにご協力いただけますか？😊";
+"announcement_user_survey_action" = "簡単なアンケート";
 
 /* Alert Views */
-"alert_user_feedback_title" = "このアプリは気に入っていますか?";
-
-"alert_user_feedback_like_title" = "ありがとうございます! 🎉";
-"alert_user_feedback_like_message" = "アプリが気に入ったら、%@ にポジティブなレビューを書いてください。本当に役立ちますし、アプリを継続的に改善するモチベーションになります。😊";
+"alert_user_feedback_title" = "フィードバック";
 "alert_user_feedback_rate_app_button" = "アプリを評価する";
-"alert_user_feedback_maybe_later_button" = "また後で";
-
-"alert_user_feedback_dislike_title" = "提案はありますか? 🤔";
-"alert_user_feedback_dislike_message" = "まだ気に入ってもらえてないみたいで残念です。もしよかったら、改善のためにご意見や機能の要望をロードマップに書き込んでください。😊";
 "alert_user_feedback_contact_developer_button" = "開発者に連絡する";
 
 

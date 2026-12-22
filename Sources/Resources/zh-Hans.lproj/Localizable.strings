@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "是的，您可以随时通过在应用中购买相应产品从活跃订阅转为一次性购买。然而，请记得取消您之前的订阅，以免多次支付。";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "反馈";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "你好，我是 Budget Flow 的开发者 Fabian！👋 如果你喜欢这款应用，欢迎留下评价，我会非常感谢。如果有任何问题或建议，随时都可以联系我 😊";
+"announcement_review_rate_app_action" = "评价";
+"announcement_review_contact_developer_action" = "联系我";
 
-/* Buttons */
-"user_feedback_message_title" = "大家好，我是 Fabian，Budget Flow 的开发者。请问您有时间给应用提供一些反馈吗? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow 现已推出 Android 版！🎉 如果你喜欢这款应用，欢迎把它推荐给亲朋好友，我会非常感谢 😊";
+"announcement_android_launch_action" = "推荐";
+
+/* User Survey */
+"announcement_user_survey_title" = "你好，又是我，Fabian！👋 我想了解你平时如何使用 Budget Flow，以及我还能改进哪些地方。可以花 2 分钟填写一份简短问卷吗？😊";
+"announcement_user_survey_action" = "简短问卷";
 
 /* Alert Views */
-"alert_user_feedback_title" = "您喜欢这款应用吗？";
-
-"alert_user_feedback_like_title" = "谢谢！🎉";
-"alert_user_feedback_like_message" = "如果您喜欢这款应用，拜托在 %@ 中写一篇积极的评论，这对我真的很重要！并且，这能够激励我们不断改进该应用程序 😊";
+"alert_user_feedback_title" = "意见反馈";
 "alert_user_feedback_rate_app_button" = "评价应用";
-"alert_user_feedback_maybe_later_button" = "稍后";
-
-"alert_user_feedback_dislike_title" = "有建议吗？🤔";
-"alert_user_feedback_dislike_message" = "很抱歉得知您还不喜欢该应用程序。要更改这一点，请发送一条消息，其中包含您的想法和改进建议 😊";
 "alert_user_feedback_contact_developer_button" = "联系开发者";
 
 

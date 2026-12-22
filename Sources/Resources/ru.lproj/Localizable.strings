@@ -1219,22 +1219,23 @@
 "upgrade_faq_switch_plan_value" = "Да, вы можете перейти с активной подписки на разовую покупку в любое время, купив соответствующий продукт в приложении. Однако не забудьте отменить предыдущую подписку, чтобы не платить больше, чем один раз.";
 
 
-/* MARK: - User Feedback */
-"user_feedback" = "отзыв";
+/* MARK: - Announcements */
+/* Review */
+"announcement_review_title" = "Привет, я Фабиан, разработчик Budget Flow! 👋 Если вам нравится приложение, буду очень рад вашему отзыву. Если у вас есть вопросы или предложения, вы всегда можете написать мне 😊";
+"announcement_review_rate_app_action" = "отзыву";
+"announcement_review_contact_developer_action" = "написать мне";
 
-/* Buttons */
-"user_feedback_message_title" = "Привет, это Фабиан, разработчик Budget Flow. У вас есть минутка, чтобы оставить отзыв о приложении? 😊";
+/* Android Launch */
+"announcement_android_launch_title" = "Budget Flow теперь доступен и на Android! 🎉 Если тебе нравится приложение, буду очень рад, если ты посоветуешь его друзьям и близким 😊";
+"announcement_android_launch_action" = "посоветуешь";
+
+/* User Survey */
+"announcement_user_survey_title" = "Привет, это снова Фабиан! 👋 Хочу узнать, как ты используешь Budget Flow и что я могу улучшить. Есть 2 минуты на короткий опрос? 😊";
+"announcement_user_survey_action" = "короткий опрос";
 
 /* Alert Views */
-"alert_user_feedback_title" = "Вам нравится приложение?";
-
-"alert_user_feedback_like_title" = "Спасибо! 🎉";
-"alert_user_feedback_like_message" = "Если вам понравилось приложение, напишите положительный отзыв в %@. Это действительно очень помогает и мотивирует постоянно улучшать приложение. 😊";
+"alert_user_feedback_title" = "Отзыв";
 "alert_user_feedback_rate_app_button" = "Оценить приложение";
-"alert_user_feedback_maybe_later_button" = "Может быть позже";
-
-"alert_user_feedback_dislike_title" = "Предложения? 🤔";
-"alert_user_feedback_dislike_message" = "Мне жаль слышать, что вам пока не нравится приложение. Чтобы изменить это, поделитесь своими идеями и предложениями по улучшению. 😊";
 "alert_user_feedback_contact_developer_button" = "Связаться с разработчиком";
 
 
