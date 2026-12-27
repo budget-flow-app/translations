@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "الدخل";
 "csv_transaction_type_expenses" = "النفقات";
 
-"passcode_type_four_digits" = "رمز مكون من 4 أرقام";
-"passcode_type_six_digits" = "رمز مكون من 6 أرقام";
-"passcode_type_custom_numeric" = "رمز مخصص";
-"passcode_type_custom_alphanumeric" = "كلمة المرور المخصصة";
-
 "auto_lock_time_type_immediately" = "فورًا";
 "auto_lock_time_type_after_one_minute" = "بعد دقيقة واحدة";
 "auto_lock_time_type_after_five_minutes" = "بعد 5 دقائق";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "الإصدار";
 "developed_by" = "تم التطوير بواسطة %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "أدخل كلمة المرور";
-"passcode_view_create_passcode_title" = "إنشاء كلمة مرور";
-"passcode_view_confirm_passcode_title" = "تأكيد كلمة المرور";
-"passcode_view_authenticate_reason" = "المصادقة مطلوبة";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "اختر نوع كلمة المرور";
 
 
 /* MARK: - Onboarding Welcome View */

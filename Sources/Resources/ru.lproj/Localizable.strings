@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Доходы";
 "csv_transaction_type_expenses" = "Расходы";
 
-"passcode_type_four_digits" = "4-значный код";
-"passcode_type_six_digits" = "6-значный код";
-"passcode_type_custom_numeric" = "Настраиваемый код";
-"passcode_type_custom_alphanumeric" = "Настраиваемый пароль";
-
 "auto_lock_time_type_immediately" = "Сразу";
 "auto_lock_time_type_after_one_minute" = "Через 1 минуту";
 "auto_lock_time_type_after_five_minutes" = "Через 5 минут";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Версия";
 "developed_by" = "Разработано %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Введите пароль";
-"passcode_view_create_passcode_title" = "Создать пароль";
-"passcode_view_confirm_passcode_title" = "Подтвердите пароль";
-"passcode_view_authenticate_reason" = "Требуется аутентификация";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Выберите тип пароля";
 
 
 /* MARK: - Onboarding Welcome View */

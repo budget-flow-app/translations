@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Venit";
 "csv_transaction_type_expenses" = "Cheltuieli";
 
-"passcode_type_four_digits" = "Cod de acces numeric din patru cifre";
-"passcode_type_six_digits" = "Cod de acces numeric din șase cifre";
-"passcode_type_custom_numeric" = "Cod numeric personalizat";
-"passcode_type_custom_alphanumeric" = "Cod alfanumeric personalizat";
-
 "auto_lock_time_type_immediately" = "Imediat";
 "auto_lock_time_type_after_one_minute" = "După 1 minut";
 "auto_lock_time_type_after_five_minutes" = "După 5 minute";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Versiune";
 "developed_by" = "Dezvoltat de %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Introduceți codul de acces";
-"passcode_view_create_passcode_title" = "Creează codul de acces";
-"passcode_view_confirm_passcode_title" = "Confirmați parola";
-"passcode_view_authenticate_reason" = "Autentificare necesară";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Alegeți opțiunea codului de acces";
 
 
 /* MARK: - Onboarding Welcome View */

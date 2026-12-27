@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "수입";
 "csv_transaction_type_expenses" = "비용";
 
-"passcode_type_four_digits" = "4자리 숫자 암호";
-"passcode_type_six_digits" = "6자리 숫자 암호";
-"passcode_type_custom_numeric" = "사용자 지정 숫자 코드";
-"passcode_type_custom_alphanumeric" = "사용자 지정 영숫자 코드";
-
 "auto_lock_time_type_immediately" = "즉시";
 "auto_lock_time_type_after_one_minute" = "1분 후";
 "auto_lock_time_type_after_five_minutes" = "5분 후";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "버전";
 "developed_by" = "%@ 에서 개발함 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "암호 입력";
-"passcode_view_create_passcode_title" = "암호 생성";
-"passcode_view_confirm_passcode_title" = "비밀번호 확인";
-"passcode_view_authenticate_reason" = "인증 필요";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "암호 옵션 선택";
 
 
 /* MARK: - Onboarding Welcome View */

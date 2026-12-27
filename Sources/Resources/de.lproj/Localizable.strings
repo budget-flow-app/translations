@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Einnahmen";
 "csv_transaction_type_expenses" = "Ausgaben";
 
-"passcode_type_four_digits" = "Vierstelliger numerischer Code";
-"passcode_type_six_digits" = "Sechsstelliger numerischer Code";
-"passcode_type_custom_numeric" = "Eigener numerischer Code";
-"passcode_type_custom_alphanumeric" = "Eigener alphanumerischer Code";
-
 "auto_lock_time_type_immediately" = "Sofort";
 "auto_lock_time_type_after_one_minute" = "Nach 1 Minute";
 "auto_lock_time_type_after_five_minutes" = "Nach 5 Minuten";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Version";
 "developed_by" = "Entwickelt von %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Code eingeben";
-"passcode_view_create_passcode_title" = "Code erstellen";
-"passcode_view_confirm_passcode_title" = "Code bestätigen";
-"passcode_view_authenticate_reason" = "Authentifizierung erforderlich";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Codeoption wählen";
 
 
 /* MARK: - Onboarding Welcome View */

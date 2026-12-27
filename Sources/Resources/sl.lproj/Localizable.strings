@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Dohodek";
 "csv_transaction_type_expenses" = "Stroški";
 
-"passcode_type_four_digits" = "Štirimestna številčna koda";
-"passcode_type_six_digits" = "Šestmestna številčna koda";
-"passcode_type_custom_numeric" = "Po meri številčna koda";
-"passcode_type_custom_alphanumeric" = "Po meri alfanumerična koda";
-
 "auto_lock_time_type_immediately" = "Takoj";
 "auto_lock_time_type_after_one_minute" = "Po 1 minuti";
 "auto_lock_time_type_after_five_minutes" = "Po 5 minutah";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Različica";
 "developed_by" = "Razvil %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Vnesite kodo";
-"passcode_view_create_passcode_title" = "Ustvari kodo";
-"passcode_view_confirm_passcode_title" = "Potrdi kodo";
-"passcode_view_authenticate_reason" = "Zahtevana je avtentikacija";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Izberite možnost kode";
 
 
 /* MARK: - Onboarding Welcome View */

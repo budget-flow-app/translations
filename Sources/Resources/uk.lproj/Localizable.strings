@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Дохід";
 "csv_transaction_type_expenses" = "Витрати";
 
-"passcode_type_four_digits" = "Чотиризначний цифровий пароль";
-"passcode_type_six_digits" = "Шестизначний числовий пароль";
-"passcode_type_custom_numeric" = "Користувацький числовий код";
-"passcode_type_custom_alphanumeric" = "Власний буквено-цифровий код";
-
 "auto_lock_time_type_immediately" = "Негайно";
 "auto_lock_time_type_after_one_minute" = "Через 1 хвилину";
 "auto_lock_time_type_after_five_minutes" = "Через 5 хвилин";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Версія";
 "developed_by" = "Розроблено %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Введіть пароль";
-"passcode_view_create_passcode_title" = "Створити пароль";
-"passcode_view_confirm_passcode_title" = "Підтвердити пароль";
-"passcode_view_authenticate_reason" = "Потрібна автентифікація";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Виберіть параметр пароля";
 
 
 /* MARK: - Onboarding Welcome View */

@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "收入";
 "csv_transaction_type_expenses" = "費用";
 
-"passcode_type_four_digits" = "4 位數密碼";
-"passcode_type_six_digits" = "6 位數密碼";
-"passcode_type_custom_numeric" = "自訂數字密碼";
-"passcode_type_custom_alphanumeric" = "自訂字母與數字密碼";
-
 "auto_lock_time_type_immediately" = "立即";
 "auto_lock_time_type_after_one_minute" = "1 分鐘後";
 "auto_lock_time_type_after_five_minutes" = "5 分鐘後";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "版本";
 "developed_by" = "由 %@ 👨🏻‍💻 開發";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "輸入密碼";
-"passcode_view_create_passcode_title" = "建立密碼";
-"passcode_view_confirm_passcode_title" = "確認密碼";
-"passcode_view_authenticate_reason" = "需要認證";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "選擇密碼選項";
 
 
 /* MARK: - Onboarding Welcome View */

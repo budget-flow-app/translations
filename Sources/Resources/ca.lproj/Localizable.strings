@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Ingressos";
 "csv_transaction_type_expenses" = "Despeses";
 
-"passcode_type_four_digits" = "Codi numèric de quatre dígits";
-"passcode_type_six_digits" = "Codi numèric de sis dígits";
-"passcode_type_custom_numeric" = "Codi numèric personalitzat";
-"passcode_type_custom_alphanumeric" = "Codi alfanumèric personalitzat";
-
 "auto_lock_time_type_immediately" = "Immediatament";
 "auto_lock_time_type_after_one_minute" = "Després d'1 minut";
 "auto_lock_time_type_after_five_minutes" = "Després de 5 minuts";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Versió";
 "developed_by" = "Desenvolupat per %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Introdueix el codi d'accés";
-"passcode_view_create_passcode_title" = "Crear codi d'accés";
-"passcode_view_confirm_passcode_title" = "Confirma el codi d'accés";
-"passcode_view_authenticate_reason" = "Cal autenticació";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Tria una opció de codi d'accés";
 
 
 /* MARK: - Onboarding Welcome View */

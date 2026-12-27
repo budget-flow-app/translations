@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "収入";
 "csv_transaction_type_expenses" = "支出";
 
-"passcode_type_four_digits" = "4桁の数字のパスコード";
-"passcode_type_six_digits" = "6桁の数字のパスコード";
-"passcode_type_custom_numeric" = "カスタム数字コード";
-"passcode_type_custom_alphanumeric" = "カスタム英数字コード";
-
 "auto_lock_time_type_immediately" = "即時";
 "auto_lock_time_type_after_one_minute" = "１分後";
 "auto_lock_time_type_after_five_minutes" = "５分後";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "バージョン";
 "developed_by" = "%@ 👨🏻‍💻によって開発されました";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "パスコードを入力してください";
-"passcode_view_create_passcode_title" = "パスコードを作成";
-"passcode_view_confirm_passcode_title" = "パスコードを確認";
-"passcode_view_authenticate_reason" = "認証が必要です";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "パスコードのオプションを選択してください";
 
 
 /* MARK: - Onboarding Welcome View */

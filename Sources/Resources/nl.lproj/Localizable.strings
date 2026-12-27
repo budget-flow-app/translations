@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Inkomen";
 "csv_transaction_type_expenses" = "Uitgaven";
 
-"passcode_type_four_digits" = "Viercijferige numerieke toegangscode";
-"passcode_type_six_digits" = "Zescijferige numerieke toegangscode";
-"passcode_type_custom_numeric" = "Aangepaste numerieke code";
-"passcode_type_custom_alphanumeric" = "Aangepaste alfanumerieke code";
-
 "auto_lock_time_type_immediately" = "Onmiddellijk";
 "auto_lock_time_type_after_one_minute" = "Na 1 minuut";
 "auto_lock_time_type_after_five_minutes" = "Na 5 minuten";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Versie";
 "developed_by" = "Ontwikkeld door %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Voer toegangscode in";
-"passcode_view_create_passcode_title" = "Toegangscode aanmaken";
-"passcode_view_confirm_passcode_title" = "Bevestig toegangscode";
-"passcode_view_authenticate_reason" = "Authenticatie vereist";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Kies toegangscode-optie";
 
 
 /* MARK: - Onboarding Welcome View */
