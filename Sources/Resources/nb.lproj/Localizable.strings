@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Inntekter";
 "csv_transaction_type_expenses" = "Utgifter";
 
-"passcode_type_four_digits" = "Firesifret numerisk passord";
-"passcode_type_six_digits" = "Sekssifret numerisk passord";
-"passcode_type_custom_numeric" = "Egendefinert numerisk kode";
-"passcode_type_custom_alphanumeric" = "Egendefinert alfanumerisk kode";
-
 "auto_lock_time_type_immediately" = "Umiddelbart";
 "auto_lock_time_type_after_one_minute" = "Etter 1 minutt";
 "auto_lock_time_type_after_five_minutes" = "Etter 5 minutter";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Versjon";
 "developed_by" = "Utviklet av %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Skriv inn passord";
-"passcode_view_create_passcode_title" = "Opprett passord";
-"passcode_view_confirm_passcode_title" = "Bekreft passord";
-"passcode_view_authenticate_reason" = "Autentisering kreves";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Velg passordalternativ";
 
 
 /* MARK: - Onboarding Welcome View */

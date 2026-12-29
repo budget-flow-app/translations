@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Príjmy";
 "csv_transaction_type_expenses" = "Výdavky";
 
-"passcode_type_four_digits" = "Štvorciferný číselný prístupový kód";
-"passcode_type_six_digits" = "Šesťmiestny číselný prístupový kód";
-"passcode_type_custom_numeric" = "Vlastný číselný kód";
-"passcode_type_custom_alphanumeric" = "Vlastný alfanumerický kód";
-
 "auto_lock_time_type_immediately" = "Ihneď";
 "auto_lock_time_type_after_one_minute" = "Po 1 minúte";
 "auto_lock_time_type_after_five_minutes" = "Po 5 minútach";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Verzia";
 "developed_by" = "Vyvinuté %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Zadajte prístupový kód";
-"passcode_view_create_passcode_title" = "Vytvoriť prístupový kód";
-"passcode_view_confirm_passcode_title" = "Potvrdiť prístupový kód";
-"passcode_view_authenticate_reason" = "Vyžaduje sa overenie";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Vyberte možnosť prístupového kódu";
 
 
 /* MARK: - Onboarding Welcome View */

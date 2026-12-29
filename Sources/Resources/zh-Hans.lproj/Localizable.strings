@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "收入";
 "csv_transaction_type_expenses" = "费用";
 
-"passcode_type_four_digits" = "4 位数字密码";
-"passcode_type_six_digits" = "6 位数字密码";
-"passcode_type_custom_numeric" = "自定义数字密码";
-"passcode_type_custom_alphanumeric" = "自定义字母和数字密码";
-
 "auto_lock_time_type_immediately" = "立即";
 "auto_lock_time_type_after_one_minute" = "1 分钟后";
 "auto_lock_time_type_after_five_minutes" = "5 分钟后";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "版本";
 "developed_by" = "由 %@ 👨🏻‍💻 开发";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "输入密码";
-"passcode_view_create_passcode_title" = "创建密码";
-"passcode_view_confirm_passcode_title" = "确认密码";
-"passcode_view_authenticate_reason" = "需要认证";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "选择密码选项";
 
 
 /* MARK: - Onboarding Welcome View */

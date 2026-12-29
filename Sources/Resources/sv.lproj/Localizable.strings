@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Inkomst";
 "csv_transaction_type_expenses" = "Utgifter";
 
-"passcode_type_four_digits" = "Fyrsiffrig numerisk kod";
-"passcode_type_six_digits" = "Sexsiffrig numerisk kod";
-"passcode_type_custom_numeric" = "Anpassad numerisk kod";
-"passcode_type_custom_alphanumeric" = "Anpassad alfanumerisk kod";
-
 "auto_lock_time_type_immediately" = "Omedelbart";
 "auto_lock_time_type_after_one_minute" = "Efter 1 minut";
 "auto_lock_time_type_after_five_minutes" = "Efter 5 minuter";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Version";
 "developed_by" = "Utvecklad av %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Ange lösenord";
-"passcode_view_create_passcode_title" = "Skapa lösenord";
-"passcode_view_confirm_passcode_title" = "Bekräfta lösenord";
-"passcode_view_authenticate_reason" = "Autentisering krävs";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Välj lösenordsalternativ";
 
 
 /* MARK: - Onboarding Welcome View */

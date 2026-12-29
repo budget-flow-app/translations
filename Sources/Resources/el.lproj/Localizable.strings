@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Έσοδα";
 "csv_transaction_type_expenses" = "Έξοδα";
 
-"passcode_type_four_digits" = "Τετραψήφιος αριθμητικός κωδικός πρόσβασης";
-"passcode_type_six_digits" = "Εξιψήφιος αριθμητικός κωδικός πρόσβασης";
-"passcode_type_custom_numeric" = "Προσαρμοσμένος αριθμητικός κωδικός";
-"passcode_type_custom_alphanumeric" = "Προσαρμοσμένος αλφαριθμητικός κωδικός";
-
 "auto_lock_time_type_immediately" = "Αμέσως";
 "auto_lock_time_type_after_one_minute" = "Μετά από 1 λεπτό";
 "auto_lock_time_type_after_five_minutes" = "Μετά από 5 λεπτά";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Εκδοχή";
 "developed_by" = "Αναπτύχθηκε από %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Εισαγάγετε τον κωδικό πρόσβασης";
-"passcode_view_create_passcode_title" = "Δημιουργία κωδικού πρόσβασης";
-"passcode_view_confirm_passcode_title" = "Επιβεβαίωση κωδικού πρόσβασης";
-"passcode_view_authenticate_reason" = "Απαιτείται έλεγχος ταυτότητας";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Επιλογή κωδικού πρόσβασης";
 
 
 /* MARK: - Onboarding Welcome View */

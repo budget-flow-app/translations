@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Thu nhập";
 "csv_transaction_type_expenses" = "Chi phí";
 
-"passcode_type_four_digits" = "Mật mã gồm 4 chữ số";
-"passcode_type_six_digits" = "Mật mã gồm 6 chữ số";
-"passcode_type_custom_numeric" = "Mã số tuỳ chỉnh";
-"passcode_type_custom_alphanumeric" = "Mã chữ và số tuỳ chỉnh";
-
 "auto_lock_time_type_immediately" = "Ngay lập tức";
 "auto_lock_time_type_after_one_minute" = "Sau mỗi 1 phút";
 "auto_lock_time_type_after_five_minutes" = "Sau mỗi 5 phút";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Phiên bản";
 "developed_by" = "Được phát triển bởi %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Nhập mật mã";
-"passcode_view_create_passcode_title" = "Tạo mật mã";
-"passcode_view_confirm_passcode_title" = "Xác nhận mật mã";
-"passcode_view_authenticate_reason" = "Yêu cầu xác thực";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Tuỳ chọn mật mã";
 
 
 /* MARK: - Onboarding Welcome View */

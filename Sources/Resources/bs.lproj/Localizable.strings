@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Prihod";
 "csv_transaction_type_expenses" = "Troškovi";
 
-"passcode_type_four_digits" = "Četveroznamenkasti numerički pin";
-"passcode_type_six_digits" = "Šesteroznamenkasti numerički pristupni pin";
-"passcode_type_custom_numeric" = "Prilagođeni numerički pin";
-"passcode_type_custom_alphanumeric" = "Prilagođena alfanumerička šifra";
-
 "auto_lock_time_type_immediately" = "Odmah";
 "auto_lock_time_type_after_one_minute" = "Nakon 1 minute";
 "auto_lock_time_type_after_five_minutes" = "Nakon 5 minuta";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Verzija";
 "developed_by" = "Razvio %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Unesite pin";
-"passcode_view_create_passcode_title" = "Stvori pin";
-"passcode_view_confirm_passcode_title" = "Potvrdi pin";
-"passcode_view_authenticate_reason" = "Potrebna je autentifikacija";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Odaberi opciju šifre";
 
 
 /* MARK: - Onboarding Welcome View */

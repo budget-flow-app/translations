@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Tulot";
 "csv_transaction_type_expenses" = "Kulut";
 
-"passcode_type_four_digits" = "Nelinumeroinen numeerinen salasana";
-"passcode_type_six_digits" = "Kuusinumeroinen numeerinen salasana";
-"passcode_type_custom_numeric" = "Muokattu numerokoodi";
-"passcode_type_custom_alphanumeric" = "Muokattu aakkosnumeerinen koodi";
-
 "auto_lock_time_type_immediately" = "Välittömästi";
 "auto_lock_time_type_after_one_minute" = "1 minuutin kuluttua";
 "auto_lock_time_type_after_five_minutes" = "5 minuutin kuluttua";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Versio";
 "developed_by" = "Kehittäjä %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Anna pääsykoodi";
-"passcode_view_create_passcode_title" = "Luo pääsykoodi";
-"passcode_view_confirm_passcode_title" = "Vahvista pääsykoodi";
-"passcode_view_authenticate_reason" = "Todennus vaaditaan";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Valitse pääsykoodivaihtoehto";
 
 
 /* MARK: - Onboarding Welcome View */

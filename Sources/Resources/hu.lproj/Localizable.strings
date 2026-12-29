@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Jövedelem";
 "csv_transaction_type_expenses" = "Kiadások";
 
-"passcode_type_four_digits" = "Négy számjegyű numerikus jelszó";
-"passcode_type_six_digits" = "Hatjegyű numerikus jelszó";
-"passcode_type_custom_numeric" = "Egyéni numerikus kód";
-"passcode_type_custom_alphanumeric" = "Egyéni alfanumerikus kód";
-
 "auto_lock_time_type_immediately" = "Azonnal";
 "auto_lock_time_type_after_one_minute" = "1 perc után";
 "auto_lock_time_type_after_five_minutes" = "5 perc után";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Verzió";
 "developed_by" = "Fejlesztő: %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Adja meg a jelszót";
-"passcode_view_create_passcode_title" = "Jelszó létrehozása";
-"passcode_view_confirm_passcode_title" = "Jelszó megerősítése";
-"passcode_view_authenticate_reason" = "Hitelesítés szükséges";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Jelszó opció kiválasztása";
 
 
 /* MARK: - Onboarding Welcome View */

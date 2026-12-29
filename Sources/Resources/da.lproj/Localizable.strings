@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Indkomst";
 "csv_transaction_type_expenses" = "Udgifter";
 
-"passcode_type_four_digits" = "Firecifret numerisk adgangskode";
-"passcode_type_six_digits" = "Sekscifret numerisk adgangskode";
-"passcode_type_custom_numeric" = "Brugerdefineret numerisk kode";
-"passcode_type_custom_alphanumeric" = "Brugerdefineret alfanumerisk kode";
-
 "auto_lock_time_type_immediately" = "Straks";
 "auto_lock_time_type_after_one_minute" = "Efter 1 minut";
 "auto_lock_time_type_after_five_minutes" = "Efter 5 minutter";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Version";
 "developed_by" = "Udviklet af %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Indtast adgangskode";
-"passcode_view_create_passcode_title" = "Opret adgangskode";
-"passcode_view_confirm_passcode_title" = "Bekræft adgangskode";
-"passcode_view_authenticate_reason" = "Godkendelse påkrævet";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Vælg adgangskodeindstilling";
 
 
 /* MARK: - Onboarding Welcome View */

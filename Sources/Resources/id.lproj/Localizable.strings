@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Pendapatan";
 "csv_transaction_type_expenses" = "Pengeluaran";
 
-"passcode_type_four_digits" = "Kode sandi numerik empat digit";
-"passcode_type_six_digits" = "Kode sandi numerik enam digit";
-"passcode_type_custom_numeric" = "Kode Numerik Khusus";
-"passcode_type_custom_alphanumeric" = "Kode alfanumerik kustom";
-
 "auto_lock_time_type_immediately" = "Segera";
 "auto_lock_time_type_after_one_minute" = "Setelah 1 menit";
 "auto_lock_time_type_after_five_minutes" = "Setelah 5 menit";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Versi";
 "developed_by" = "Dikembangkan oleh %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Masukkan Kode Sandi";
-"passcode_view_create_passcode_title" = "Buat Kode Sandi";
-"passcode_view_confirm_passcode_title" = "Konfirmasi Kode Sandi";
-"passcode_view_authenticate_reason" = "Autentikasi diperlukan";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Pilih opsi kode sandi";
 
 
 /* MARK: - Onboarding Welcome View */

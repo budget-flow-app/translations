@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "รายได้";
 "csv_transaction_type_expenses" = "ค่าใช้จ่าย";
 
-"passcode_type_four_digits" = "รหัสตัวเลขสี่หลัก";
-"passcode_type_six_digits" = "รหัสตัวเลขหกหลัก";
-"passcode_type_custom_numeric" = "รหัสตัวเลขแบบกำหนดเอง";
-"passcode_type_custom_alphanumeric" = "รหัสตัวอักษรและตัวเลขที่กำหนดเอง";
-
 "auto_lock_time_type_immediately" = "ทันที";
 "auto_lock_time_type_after_one_minute" = "หลังจาก 1 นาที";
 "auto_lock_time_type_after_five_minutes" = "หลังจาก 5 นาที";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "รุ่น";
 "developed_by" = "พัฒนาโดย %@ 👨🏻‍💻";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "ป้อนรหัสผ่าน";
-"passcode_view_create_passcode_title" = "สร้างรหัสผ่าน";
-"passcode_view_confirm_passcode_title" = "ยืนยันรหัสผ่าน";
-"passcode_view_authenticate_reason" = "ต้องยืนยันตัวตน";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "เลือกตัวเลือกรหัสผ่าน";
 
 
 /* MARK: - Onboarding Welcome View */

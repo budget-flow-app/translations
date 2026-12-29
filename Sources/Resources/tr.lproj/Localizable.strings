@@ -114,11 +114,6 @@
 "csv_transaction_type_income" = "Gelir";
 "csv_transaction_type_expenses" = "Giderler";
 
-"passcode_type_four_digits" = "Dört basamaklı sayısal parola";
-"passcode_type_six_digits" = "Altı basamaklı sayısal parola";
-"passcode_type_custom_numeric" = "Özel Sayısal Kod";
-"passcode_type_custom_alphanumeric" = "Özel alfasayısal kod";
-
 "auto_lock_time_type_immediately" = "Hemen";
 "auto_lock_time_type_after_one_minute" = "1 dakika sonra";
 "auto_lock_time_type_after_five_minutes" = "5 dakika sonra";
@@ -974,17 +969,6 @@
 /* Copyright */
 "version" = "Sürüm";
 "developed_by" = "%@ 👨🏻‍💻 tarafından geliştirildi";
-
-
-/* MARK: - Passcode View */
-/* Titles */
-"passcode_view_enter_passcode_title" = "Parolayı Girin";
-"passcode_view_create_passcode_title" = "Parola Oluştur";
-"passcode_view_confirm_passcode_title" = "Parolayı Onaylayın";
-"passcode_view_authenticate_reason" = "Kimlik doğrulama gerekli";
-
-/* Alert Views */
-"alert_set_passcode_type_title" = "Parola seçeneğini seçin";
 
 
 /* MARK: - Onboarding Welcome View */
