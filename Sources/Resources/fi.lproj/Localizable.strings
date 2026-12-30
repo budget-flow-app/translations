@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Sovelluskuvake";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Käytä kuvakkeisiin";
-"appearance_ui_style_apply_to_icons_description" = "Käytä valittua ulkoasua myös sovelluksen kaikkiin kuvakkeisiin.";
+"appearance_ui_style_apply_to_icons_title" = "Tummat kuvakkeet";
+"appearance_ui_style_apply_to_icons_description" = "Käyttää sovelluksen kuvakkeissa tummaa taustaa tummassa tilassa.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Käyttää järjestelmän värejä taustoissa, luetteloissa, korteissa ja välilehtipalkissa.";
+"appearance_use_system_accent_color_title" = "Käytä järjestelmän väriä";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Muuttaa painikkeiden ja muiden säätimien väriä sovelluksessa.";

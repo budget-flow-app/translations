@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "App Icon";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Apply to Icons";
-"appearance_ui_style_apply_to_icons_description" = "Apply the selected appearance to all icons within the app as well.";
+"appearance_ui_style_apply_to_icons_title" = "Dark Icons";
+"appearance_ui_style_apply_to_icons_description" = "Uses dark backgrounds for icons within the app in Dark Mode.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Uses system colors for backgrounds, lists, cards and the tab bar.";
+"appearance_use_system_accent_color_title" = "Use System Color";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Changes the color of buttons and other controls within the app.";

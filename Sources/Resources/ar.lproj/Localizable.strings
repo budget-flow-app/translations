@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "رمز التطبيق";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "تطبيق على الأيقونات";
-"appearance_ui_style_apply_to_icons_description" = "قم بتطبيق المظهر المحدد أيضًا على جميع الأيقونات داخل التطبيق.";
+"appearance_ui_style_apply_to_icons_title" = "أيقونات داكنة";
+"appearance_ui_style_apply_to_icons_description" = "يستخدم خلفيات داكنة للأيقونات داخل التطبيق في الوضع الداكن.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "يستخدم ألوان النظام للخلفيات والقوائم والبطاقات وشريط علامات التبويب.";
+"appearance_use_system_accent_color_title" = "استخدام لون النظام";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "تغيير لون الأزرار وعناصر التحكم الأخرى في التطبيق.";

@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Піктограма програми";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Застосувати до іконок";
-"appearance_ui_style_apply_to_icons_description" = "Також застосувати вибраний стиль до всіх іконок у додатку.";
+"appearance_ui_style_apply_to_icons_title" = "Темні іконки";
+"appearance_ui_style_apply_to_icons_description" = "У темному режимі використовує темне тло для іконок у застосунку.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Використовує системні кольори для тла, списків, карток і панелі вкладок.";
+"appearance_use_system_accent_color_title" = "Системний колір";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Змінює колір кнопок та інших елементів керування в програмі.";

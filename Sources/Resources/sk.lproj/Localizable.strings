@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Ikona aplikácie";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Použiť na ikony";
-"appearance_ui_style_apply_to_icons_description" = "Použiť vybraný vzhľad aj na všetky ikony v aplikácii.";
+"appearance_ui_style_apply_to_icons_title" = "Tmavé ikony";
+"appearance_ui_style_apply_to_icons_description" = "V tmavom režime používa tmavé pozadie ikon v aplikácii.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Používa systémové farby na pozadia, zoznamy, karty a panel kariet.";
+"appearance_use_system_accent_color_title" = "Použiť systémovú farbu";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Mení farbu tlačidiel a iných ovládacích prvkov v aplikácii.";

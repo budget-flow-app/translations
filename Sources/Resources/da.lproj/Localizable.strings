@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "App-ikon";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Anvend på ikoner";
-"appearance_ui_style_apply_to_icons_description" = "Anvend også det valgte udseende på alle ikoner i appen.";
+"appearance_ui_style_apply_to_icons_title" = "Mørke symboler";
+"appearance_ui_style_apply_to_icons_description" = "Bruger mørke baggrunde til symboler i appen i mørk tilstand.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Bruger systemfarver til baggrunde, lister, kort og fanelinjen.";
+"appearance_use_system_accent_color_title" = "Brug systemfarve";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Ændrer farven på knapper og andre kontroller i appen.";

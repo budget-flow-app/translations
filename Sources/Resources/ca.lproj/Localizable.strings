@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Icona de l'app";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Aplica a les icones";
-"appearance_ui_style_apply_to_icons_description" = "Aplica també l'aparença seleccionada a totes les icones de l'app.";
+"appearance_ui_style_apply_to_icons_title" = "Icones fosques";
+"appearance_ui_style_apply_to_icons_description" = "Utilitza fons foscos per a les icones de l’app en mode fosc.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Utilitza els colors del sistema per als fons, les llistes, les targetes i la barra de pestanyes.";
+"appearance_use_system_accent_color_title" = "Utilitza el color del sistema";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Canvia el color dels botons i altres controls dins de l'app.";

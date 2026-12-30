@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Ikona aplikacije";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Primijeni na ikone";
-"appearance_ui_style_apply_to_icons_description" = "Primijeni odabrani izgled i na sve ikone u aplikaciji.";
+"appearance_ui_style_apply_to_icons_title" = "Tamne ikone";
+"appearance_ui_style_apply_to_icons_description" = "Koristi tamne pozadine za ikone u aplikaciji u tamnom načinu rada.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Koristi sistemske boje za pozadine, liste, kartice i traku s karticama.";
+"appearance_use_system_accent_color_title" = "Koristi sistemsku boju";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Mijenja boju gumba i drugih kontrola unutar aplikacije.";

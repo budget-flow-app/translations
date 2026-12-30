@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "앱 아이콘";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "아이콘에 적용";
-"appearance_ui_style_apply_to_icons_description" = "선택한 외관을 앱의 모든 아이콘에 적용합니다.";
+"appearance_ui_style_apply_to_icons_title" = "어두운 아이콘";
+"appearance_ui_style_apply_to_icons_description" = "다크 모드에서 앱 내 아이콘에 어두운 배경을 사용합니다.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "배경, 목록, 카드 및 탭 막대에 시스템 색상을 사용합니다.";
+"appearance_use_system_accent_color_title" = "시스템 색상 사용";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "앱 내 버튼 및 기타 컨트롤의 색상을 변경합니다.";

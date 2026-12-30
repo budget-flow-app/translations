@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Pictogramă aplicație";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Aplică la pictograme";
-"appearance_ui_style_apply_to_icons_description" = "Aplică și stilul selectat tuturor pictogramelor din aplicație.";
+"appearance_ui_style_apply_to_icons_title" = "Pictograme întunecate";
+"appearance_ui_style_apply_to_icons_description" = "Folosește fundaluri întunecate pentru pictogramele din aplicație în modul întunecat.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Folosește culorile sistemului pentru fundaluri, liste, carduri și bara de file.";
+"appearance_use_system_accent_color_title" = "Folosește culoarea sistemului";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Modifică culoarea butoanelor și a altor comenzi din aplicație.";

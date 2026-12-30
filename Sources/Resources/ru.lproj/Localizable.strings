@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Значок приложения";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Применить к иконкам";
-"appearance_ui_style_apply_to_icons_description" = "Также применить выбранный стиль ко всем иконкам в приложении.";
+"appearance_ui_style_apply_to_icons_title" = "Тёмные иконки";
+"appearance_ui_style_apply_to_icons_description" = "В тёмном режиме использует тёмный фон для иконок в приложении.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Использует системные цвета для фона, списков, карточек и панели вкладок.";
+"appearance_use_system_accent_color_title" = "Системный цвет";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Изменяет цвет кнопок и других элементов управления в приложении.";

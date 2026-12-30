@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Icône de l'app";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Appliquer aux icônes";
-"appearance_ui_style_apply_to_icons_description" = "Appliquer également l’apparence sélectionnée à toutes les icônes de l’application.";
+"appearance_ui_style_apply_to_icons_title" = "Icônes sombres";
+"appearance_ui_style_apply_to_icons_description" = "Utilise des arrière-plans sombres pour les icônes de l’application en mode sombre.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Utilise les couleurs du système pour les arrière-plans, les listes, les cartes et la barre d’onglets.";
+"appearance_use_system_accent_color_title" = "Couleur du système";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Modifie la couleur des boutons et autres commandes de l'app.";

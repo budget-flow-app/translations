@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Icono de la app";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Aplicar a los iconos";
-"appearance_ui_style_apply_to_icons_description" = "Aplicar también la apariencia seleccionada a todos los iconos de la app.";
+"appearance_ui_style_apply_to_icons_title" = "Iconos oscuros";
+"appearance_ui_style_apply_to_icons_description" = "Usa fondos oscuros para los iconos de la app en el modo oscuro.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Usa los colores del sistema para los fondos, las listas, las tarjetas y la barra de pestañas.";
+"appearance_use_system_accent_color_title" = "Usar el color del sistema";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Cambia el color de los botones y otros controles dentro de la app.";

@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Alkalmazásikon";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Alkalmazás ikonokra";
-"appearance_ui_style_apply_to_icons_description" = "Alkalmazza a kiválasztott megjelenést az alkalmazás összes ikonjára is.";
+"appearance_ui_style_apply_to_icons_title" = "Sötét ikonok";
+"appearance_ui_style_apply_to_icons_description" = "Sötét módban sötét hátteret használ az alkalmazáson belüli ikonokhoz.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "A rendszer színeit használja a hátterekhez, listákhoz, kártyákhoz és a lapsávhoz.";
+"appearance_use_system_accent_color_title" = "Rendszerszín használata";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Módosítja a gombok és egyéb vezérlők színét az alkalmazáson belül.";

@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Ikona aplikacji";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Zastosuj do ikon";
-"appearance_ui_style_apply_to_icons_description" = "Zastosuj również wybrany wygląd do wszystkich ikon w aplikacji.";
+"appearance_ui_style_apply_to_icons_title" = "Ciemne ikony";
+"appearance_ui_style_apply_to_icons_description" = "W trybie ciemnym używa ciemnego tła dla ikon w aplikacji.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Używa kolorów systemowych dla tła, list, kart i paska kart.";
+"appearance_use_system_accent_color_title" = "Użyj koloru systemowego";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Zmienia kolor przycisków i innych elementów sterujących w aplikacji.";

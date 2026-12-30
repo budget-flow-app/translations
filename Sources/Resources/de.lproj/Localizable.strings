@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "App Icon";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Auf Symbole anwenden";
-"appearance_ui_style_apply_to_icons_description" = "Wende das gewählte Design auch auf sämtliche Symbole innerhalb der App an.";
+"appearance_ui_style_apply_to_icons_title" = "Dunkle Symbole";
+"appearance_ui_style_apply_to_icons_description" = "Verwendet im Dunkelmodus dunkle Hintergründe für Symbole innerhalb der App.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Verwendet die Systemfarben für Hintergründe, Listen, Karten und die Tabbar.";
+"appearance_use_system_accent_color_title" = "Systemfarbe benutzen";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Ändert die Farbe von Schaltflächen und anderen Steuerelementen innerhalb der App.";

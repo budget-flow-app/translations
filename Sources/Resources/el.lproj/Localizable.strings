@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Εικονίδιο εφαρμογής";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Εφαρμογή στα εικονίδια";
-"appearance_ui_style_apply_to_icons_description" = "Εφαρμόστε επίσης την επιλεγμένη εμφάνιση σε όλα τα εικονίδια της εφαρμογής.";
+"appearance_ui_style_apply_to_icons_title" = "Σκούρα εικονίδια";
+"appearance_ui_style_apply_to_icons_description" = "Χρησιμοποιεί σκούρο φόντο για τα εικονίδια της εφαρμογής στη σκούρα λειτουργία.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Χρησιμοποιεί τα χρώματα του συστήματος για το φόντο, τις λίστες, τις κάρτες και τη γραμμή καρτελών.";
+"appearance_use_system_accent_color_title" = "Χρήση χρώματος συστήματος";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Αλλάζει το χρώμα των κουμπιών και άλλων στοιχείων ελέγχου εντός της εφαρμογής.";

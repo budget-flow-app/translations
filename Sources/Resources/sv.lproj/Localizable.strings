@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Appikon";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Tillämpa på ikoner";
-"appearance_ui_style_apply_to_icons_description" = "Tillämpa även det valda utseendet på alla ikoner i appen.";
+"appearance_ui_style_apply_to_icons_title" = "Mörka symboler";
+"appearance_ui_style_apply_to_icons_description" = "Använder mörka bakgrunder för symboler i appen i mörkt läge.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Använder systemfärger för bakgrunder, listor, kort och flikfältet.";
+"appearance_use_system_accent_color_title" = "Använd systemfärg";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Ändrar färgen på knappar och andra kontroller i appen.";

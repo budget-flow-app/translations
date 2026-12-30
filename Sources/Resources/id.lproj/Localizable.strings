@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Ikon Aplikasi";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Terapkan ke Ikon";
-"appearance_ui_style_apply_to_icons_description" = "Terapkan tampilan yang dipilih ke semua ikon dalam aplikasi.";
+"appearance_ui_style_apply_to_icons_title" = "Ikon Gelap";
+"appearance_ui_style_apply_to_icons_description" = "Menggunakan latar belakang gelap untuk ikon di dalam aplikasi saat mode gelap aktif.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Menggunakan warna sistem untuk latar belakang, daftar, kartu, dan bilah tab.";
+"appearance_use_system_accent_color_title" = "Gunakan warna sistem";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Ubah warna tombol dan kontrol lainnya dalam aplikasi.";

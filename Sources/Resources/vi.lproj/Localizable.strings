@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Biểu tượng";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Áp dụng cho biểu tượng";
-"appearance_ui_style_apply_to_icons_description" = "Áp dụng giao diện đã chọn cho tất cả biểu tượng trong ứng dụng.";
+"appearance_ui_style_apply_to_icons_title" = "Biểu tượng tối";
+"appearance_ui_style_apply_to_icons_description" = "Dùng nền tối cho các biểu tượng trong ứng dụng ở chế độ tối.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Dùng màu hệ thống cho nền, danh sách, thẻ và thanh tab.";
+"appearance_use_system_accent_color_title" = "Dùng màu hệ thống";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Thay đổi màu của các nút trong ứng dụng.";

@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "應用程式圖示";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "套用至圖示";
-"appearance_ui_style_apply_to_icons_description" = "同時將所選外觀套用至應用程式中的所有圖示。";
+"appearance_ui_style_apply_to_icons_title" = "深色圖示";
+"appearance_ui_style_apply_to_icons_description" = "在深色模式下為 App 內的圖示使用深色背景。";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "為背景、列表、卡片和標籤列使用系統顏色。";
+"appearance_use_system_accent_color_title" = "使用系統顏色";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "更改應用程式內按鈕和其他控制項的顏色";

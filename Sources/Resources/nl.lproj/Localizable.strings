@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "App-pictogram";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Toepassen op pictogrammen";
-"appearance_ui_style_apply_to_icons_description" = "Pas het geselecteerde uiterlijk ook toe op alle pictogrammen in de app.";
+"appearance_ui_style_apply_to_icons_title" = "Donkere pictogrammen";
+"appearance_ui_style_apply_to_icons_description" = "Gebruikt in de donkere modus donkere achtergronden voor pictogrammen in de app.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Gebruikt systeemkleuren voor achtergronden, lijsten, kaarten en de tabbladbalk.";
+"appearance_use_system_accent_color_title" = "Systeemkleur gebruiken";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Wijzigt de kleur van knoppen en andere bedieningselementen in de app.";

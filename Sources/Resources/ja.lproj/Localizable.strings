@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "アプリアイコン";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "アイコンに適用";
-"appearance_ui_style_apply_to_icons_description" = "選択した外観をアプリ内のすべてのアイコンにも適用します。";
+"appearance_ui_style_apply_to_icons_title" = "ダークアイコン";
+"appearance_ui_style_apply_to_icons_description" = "ダークモードでは、アプリ内のアイコンに暗い背景を使用します。";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "背景、リスト、カード、タブバーにシステムカラーを使用します。";
+"appearance_use_system_accent_color_title" = "システムカラーを使用";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "アプリ内のボタンやその他のコントロールの色を変更します。";

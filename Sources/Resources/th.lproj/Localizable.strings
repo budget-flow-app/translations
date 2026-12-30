@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "ไอคอนแอป";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "ใช้กับไอคอน";
-"appearance_ui_style_apply_to_icons_description" = "ใช้ลักษณะที่เลือกกับไอคอนทั้งหมดในแอปด้วย";
+"appearance_ui_style_apply_to_icons_title" = "ไอคอนสีเข้ม";
+"appearance_ui_style_apply_to_icons_description" = "ใช้พื้นหลังสีเข้มสำหรับไอคอนในแอปเมื่อเปิดโหมดมืด";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "ใช้สีของระบบกับพื้นหลัง รายการ การ์ด และแถบแท็บ";
+"appearance_use_system_accent_color_title" = "ใช้สีของระบบ";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "เปลี่ยนสีของปุ่มและการควบคุมอื่นๆ ภายในแอป";

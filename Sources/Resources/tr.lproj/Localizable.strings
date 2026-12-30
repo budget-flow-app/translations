@@ -642,8 +642,11 @@
 "appearance_app_icon_setting_section_title" = "Uygulama Simgesi";
 
 /* Options */
-"appearance_ui_style_apply_to_icons_title" = "Simgelere Uygula";
-"appearance_ui_style_apply_to_icons_description" = "Seçilen görünümü uygulamadaki tüm simgelere de uygula.";
+"appearance_ui_style_apply_to_icons_title" = "Koyu Simgeler";
+"appearance_ui_style_apply_to_icons_description" = "Koyu modda uygulama içindeki simgeler için koyu arka planlar kullanır.";
+"appearance_material_you_title" = "Material You";
+"appearance_material_you_description" = "Arka planlarda, listelerde, kartlarda ve sekme çubuğunda sistem renklerini kullanır.";
+"appearance_use_system_accent_color_title" = "Sistem rengini kullan";
 
 /* Footer */
 "appearance_accent_color_setting_footer_title" = "Uygulama içindeki düğmelerin ve diğer kontrollerin rengini değiştirir.";
